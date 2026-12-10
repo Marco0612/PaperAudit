@@ -1,0 +1,1002 @@
+{
+  "paper_id": "04_Parsons_2008_Glioblastoma",
+  "main_pdf": "paper.pdf",
+  "title": "An Integrated Genomic Analysis of Human Glioblastoma Multiforme",
+  "summary": "Strausberg,8 Suely Kazue Nagahashi Marie,10 Sueli Mieko Oba Shinjo,10 Hai Yan,5 Gregory J. Glioblastoma multiforme (GBM) is the most common and lethal type of brain cancer. To identify the genetic alterations in GBMs, we sequenced 20,661 protein coding genes, determined the presence of amplifications and deletions using high-density oligonucleotide arrays, and performed gene expression analyses using next-generation sequencing technologies in 22 human tumor samples. This comprehensive analysis led to the discovery of a variety of genes that were not known to be altered in GBMs. Most notably, we found recurrent mutations in the active site of isocitrate dehydrogenase 1 (IDH1) in 12% of GBM patients. Mutations in IDH1 occurred in a large fraction of young patients and in most patients with secondary GBMs, and were associated with an increase in overall survival. These studies demonstrate the value of unbiased genomic analyses in the characterization of human brain cancer and identify…",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "To identify the genetic alterations in GBMs, we sequenced 20,661 protein coding genes, determined the presence of amplifications and deletions using high-density oligonucleotide arrays, and performed gene expression analyses using next-generation sequencing technologies in 22 human tumor samples.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 16,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "media",
+      "reason": "Los 2 valores del claim se reproducen en tablas/resultados del paper.",
+      "evidence": [
+        {
+          "kind": "table",
+          "loc": "paper.pdf p.8, tabla PDF 1 fila 2, columna 'col2'",
+          "quote": "Number of genes successfully analyzed 20,661 col2 → 20,661",
+          "supports": "20,661",
+          "source": "paper.pdf",
+          "page": 8,
+          "file": "paper.pdf p.8, tabla PDF 1",
+          "row": 2,
+          "col": "col2",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Front",
+          "quote": "Here, we have analyzed 20,661 protein coding genes in 22 human GBM samples.",
+          "supports": "20,661",
+          "sentence_id": 37,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Front",
+          "quote": "Here, we have analyzed 20,661 protein coding genes in 22 human GBM samples.",
+          "supports": "22",
+          "sentence_id": 37,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.2, Front",
+          "quote": "Finally, we have examined the expression profiles of these same samples using serial analysis of gene expression (SAGE) and next-generation sequencing technologies.",
+          "supports": "contexto",
+          "sentence_id": 39,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C2",
+      "claim": "Most notably, we found recurrent mutations in the active site of isocitrate dehydrogenase 1 (IDH1) in 12% of GBM patients.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 18,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "alta",
+      "reason": "Los 1 valores del claim se reproducen desde los datos/recálculo.",
+      "evidence": [
+        {
+          "kind": "data",
+          "loc": "data/table_2_frequently_altered_genes.csv fila 9, columna 'point_mutation_tumor_count'",
+          "quote": "12",
+          "supports": "12%",
+          "file": "data/table_2_frequently_altered_genes.csv",
+          "sheet": "",
+          "row": 9,
+          "col": "point_mutation_tumor_count",
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.4, Front",
+          "quote": "mutated of these genes, IDH1 on chromosome 2q33, encodes isocitrate dehydrogenase 1, which catalyzes the oxidative carboxylation of isocitrate to α-ketoglutarate, resulting in the production of NADPH.",
+          "supports": "contexto",
+          "sentence_id": 116,
+          "source": "paper.pdf",
+          "page": 4,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C3",
+      "claim": "Mutations in IDH1 occurred in a large fraction of young patients and in most patients with secondary GBMs, and were associated with an increase in overall survival.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 19,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.4, Front",
+          "quote": "Third, patients with IDH1 mutations had a significantly improved prognosis, with a median overall survival of 3.8 years as compared to 1.1 years for patients with wild-type IDH1 (Fig. 2, P < 0.001, log-rank test).",
+          "supports": "contexto",
+          "sentence_id": 131,
+          "source": "paper.pdf",
+          "page": 4,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C4",
+      "claim": "Clinical differences have been reported between the two groups, with secondary GBMs occurring less frequently (~5% of GBMs) and predominantly in younger patients (median age ~45 years vs. ~60 years for primary GBM) (5, 6).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 27,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "media",
+      "reason": "2/3 valores encontrados; sin evidencia para: 45.",
+      "evidence": [
+        {
+          "kind": "recalculated",
+          "loc": "data/table_2_frequently_altered_genes.csv (recalculado: 1/22 en fila 3 'deletion_tumor_count' = 4.5%)",
+          "quote": "1/22 en fila 3 'deletion_tumor_count' = 4.5%",
+          "supports": "5%",
+          "file": "data/table_2_frequently_altered_genes.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_2_frequently_altered_genes.csv (recalculado: 1/22 en fila 5 'deletion_tumor_count' = 4.5%)",
+          "quote": "1/22 en fila 5 'deletion_tumor_count' = 4.5%",
+          "supports": "5%",
+          "file": "data/table_2_frequently_altered_genes.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.4, Front",
+          "quote": "Second, mutations in IDH1 were found in nearly all of the patients with secondary GBMs (mutations in 5 of 6 secondary GBM patients, as compared to 7 of 99 patients with primary GBMs, P < 0.001, binomial test).",
+          "supports": "5%",
+          "sentence_id": 130,
+          "source": "paper.pdf",
+          "page": 4,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_2_frequently_altered_genes.csv (recalculado: porcentaje con 'deletion_tumor_count' = '0/22' → 60.0%)",
+          "quote": "porcentaje con 'deletion_tumor_count' = '0/22' → 60.0%",
+          "supports": "60",
+          "file": "data/table_2_frequently_altered_genes.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_2_frequently_altered_genes.csv (recalculado: porcentaje con 'passenger_probability' = '<0.01' → 60.0%)",
+          "quote": "porcentaje con 'passenger_probability' = '<0.01' → 60.0%",
+          "supports": "60",
+          "file": "data/table_2_frequently_altered_genes.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Historically, GBMs have been categorized into two groups (“primary” and “secondary”) on the basis of clinical presentation (3).",
+          "supports": "contexto",
+          "sentence_id": 25,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "data_code_check": {
+    "verified": [
+      "data/table_2_frequently_altered_genes.csv: 10 porcentajes recalculados desde 'point_mutation_tumor_count' coinciden con 'point_mutation_pct'",
+      "data/table_2_frequently_altered_genes.csv: 10 porcentajes recalculados desde 'amplification_tumor_count' coinciden con 'amplification_pct'",
+      "data/table_2_frequently_altered_genes.csv: 10 porcentajes recalculados desde 'deletion_tumor_count' coinciden con 'deletion_pct'",
+      "paper.pdf p.4, Front: 18/149 = 12.1% coincide con 12.0% reportado",
+      "6 figuras/tablas indexadas con su leyenda y página; 6 citadas en el texto",
+      "paper.pdf p.9, tabla PDF 2, fila 3: 0/22 = 0.0% ≈ 0.0% ✓",
+      "paper.pdf p.9, tabla PDF 2, fila 3: 0/22 = 0.0% ≈ 0.0% ✓",
+      "paper.pdf p.9, tabla PDF 2, fila 4: 37/105 = 35.2% ≈ 35.0% ✓",
+      "paper.pdf p.9, tabla PDF 2, fila 4: 0/22 = 0.0% ≈ 0.0% ✓",
+      "paper.pdf p.9, tabla PDF 2, fila 5: 15/105 = 14.3% ≈ 14.0% ✓",
+      "paper.pdf p.9, tabla PDF 2, fila 5: 5/22 = 22.7% ≈ 23.0% ✓",
+      "paper.pdf p.9, tabla PDF 2, fila 6: 27/105 = 25.7% ≈ 26.0% ✓",
+      "paper.pdf p.9, tabla PDF 2, fila 6: 0/22 = 0.0% ≈ 0.0% ✓",
+      "paper.pdf p.9, tabla PDF 2, fila 7: 16/105 = 15.2% ≈ 15.0% ✓",
+      "paper.pdf p.9, tabla PDF 2, fila 7: 0/22 = 0.0% ≈ 0.0% ✓",
+      "data/ParsonsGBM08.rda: objetos R leídos y re-analizados (ver re-análisis)"
+    ],
+    "failed": [],
+    "not_run": [],
+    "files": [
+      {
+        "file": "data/figure_2_idh1_survival_summary.csv",
+        "status": "leído",
+        "detail": "1 hoja(s), 2 filas"
+      },
+      {
+        "file": "data/table_2_frequently_altered_genes.csv",
+        "status": "leído",
+        "detail": "1 hoja(s), 10 filas"
+      },
+      {
+        "file": "data/ParsonsGBM08.rda",
+        "status": "leído (R)",
+        "detail": "BackRatesGBM 3×25, GeneAlterGBM 875×7, GeneCovGBM 372078×5, GeneSampGBM 41342×3"
+      }
+    ],
+    "reanalysis": [
+      "data/ParsonsGBM08.rda [GeneAlterGBM]: 875 alteraciones en 23 muestras; genes más alterados: TP53 11/23, CDKN2A 11/23, PTEN 6/23, EGFR 6/23, IDH1 4/23, NF1 3/23, FAM119B 3/23, METTL1 3/23"
+    ],
+    "pdf_tables": [
+      {
+        "where": "paper.pdf p.8, tabla PDF 1",
+        "rows": 27,
+        "cols": 2,
+        "bbox": [
+          107.0,
+          130.9,
+          493.6,
+          492.1
+        ]
+      },
+      {
+        "where": "paper.pdf p.9, tabla PDF 2",
+        "rows": 12,
+        "cols": 8,
+        "bbox": [
+          91.8,
+          115.2,
+          551.0,
+          268.0
+        ]
+      },
+      {
+        "where": "paper.pdf p.10, tabla PDF 3",
+        "rows": 25,
+        "cols": 16,
+        "bbox": [
+          93.9,
+          95.7,
+          551.5,
+          359.0
+        ]
+      },
+      {
+        "where": "paper.pdf p.11, tabla PDF 4",
+        "rows": 15,
+        "cols": 9,
+        "bbox": [
+          91.6,
+          107.8,
+          548.5,
+          314.2
+        ]
+      }
+    ]
+  },
+  "reporting_gaps": {
+    "documented_problems": [],
+    "missing_information": [
+      "Los datos provistos son transcripciones de tablas/figuras publicadas, no datos a nivel de participante: la reproducción es de consistencia, no un re-análisis completo.",
+      "No se proporcionó código de análisis.",
+      "El resumen no reporta intervalos de confianza para sus estimaciones principales."
+    ]
+  },
+  "questions": [
+    "Para el claim C3 (“Mutations in IDH1 occurred in a large fraction of young patients and in most patients with…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "¿Pueden publicar el código del análisis para permitir la reproducción completa?"
+  ],
+  "recommendation": {
+    "decision": "Minor revision",
+    "confidence": "Alta",
+    "reason": "3 claims verificados, 0 contradichos y 1 no evaluables de 4; 0 problemas de severidad alta; sin fe de erratas. La confianza refleja qué fracción de los claims se pudo comprobar con evidencia (75%)."
+  },
+  "datasets": [
+    {
+      "kind": "Recurso nombrado",
+      "id": "Bioconductor",
+      "url": "",
+      "where": "README.md"
+    }
+  ],
+  "citation_guard": {
+    "checked": 13,
+    "dropped": 0,
+    "kept": 13
+  },
+  "crossref": null,
+  "figures": [
+    {
+      "label": "Figura 1",
+      "page": 6,
+      "source": "paper.pdf",
+      "caption": "Fig. 1. Structure of the active site of IDH1. The crystal structure of the human cytosolic NADP(+)–dependent IDH is shown in ribbon format (PDBID: 1T0L) (44). The active cleft of IDH1 consists of a NADP-binding site and the isocitrate- metal ion-binding site. The alpha-carboxylate oxygen and the hydroxyl group of isocitrate chelate the Ca2+ ion. NADP is colored in orange, isocitrate in purple and Ca2+ in blue. The Arg132 residue, displayed in yellow, forms hydrophilic interactions, shown in red, with the alpha-carboxylate of",
+      "bbox": [
+        315.0,
+        604.7,
+        564.7,
+        719.8
+      ],
+      "image_bbox": [
+        108.0,
+        36.0,
+        499.5,
+        427.5
+      ],
+      "panels": [],
+      "cited": 1
+    },
+    {
+      "label": "Figura 2",
+      "page": 7,
+      "source": "paper.pdf",
+      "caption": "Fig. 2. Overall survival according to IDH1 mutation status. The hazard ratio for death among patients with wild-type IDH1 (n = 79), as compared to those with mutant IDH1 (n = 11), was 3.7 (95 percent confidence interval, 2.1 to 6.5; P < 0.001). The median survival was 3.8 years for patients with mutated IDH1, as compared to 1.1 years for patients with wild-type IDH1.",
+      "bbox": [
+        48.0,
+        81.7,
+        292.0,
+        170.8
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 1
+    },
+    {
+      "label": "Tabla 1",
+      "page": 8,
+      "source": "paper.pdf",
+      "caption": "Table 1. Summary of genomic analyses",
+      "bbox": [
+        107.6,
+        99.4,
+        372.0,
+        115.1
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 3
+    },
+    {
+      "label": "Tabla 2",
+      "page": 9,
+      "source": "paper.pdf",
+      "caption": "Table 2. Most frequently altered GBM CAN- genes",
+      "bbox": [
+        92.6,
+        84.2,
+        408.6,
+        99.1
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 1
+    },
+    {
+      "label": "Tabla 3",
+      "page": 10,
+      "source": "paper.pdf",
+      "caption": "Table 3. Mutations of the TP53, PI3K, and RB1 pathways in GBM samples",
+      "bbox": [
+        92.3,
+        71.9,
+        516.4,
+        85.6
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 1
+    },
+    {
+      "label": "Tabla 4",
+      "page": 11,
+      "source": "paper.pdf",
+      "caption": "Table 4. Characteristics of GBM patients with IDH1 mutations",
+      "bbox": [
+        92.3,
+        87.5,
+        442.5,
+        101.0
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 4
+    }
+  ],
+  "run": {
+    "seconds": 1.29,
+    "cost_usd": 0.0,
+    "llm_calls": 0,
+    "sentences": 163,
+    "data_cells_indexed": 78,
+    "recalculated_values": 180,
+    "seconds_with_annotated_pdf": 1.48
+  },
+  "annotated": [
+    {
+      "source": "paper.pdf",
+      "pages": [
+        {
+          "n": 1,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": [
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C1",
+              "ref": "C1",
+              "title": "C1 · Verificado",
+              "text": "Los 2 valores del claim se reproducen en tablas/resultados del paper.",
+              "rects": [
+                [
+                  165.2,
+                  429.1,
+                  263.0,
+                  440.2
+                ],
+                [
+                  48.0,
+                  442.0,
+                  292.0,
+                  453.1
+                ],
+                [
+                  48.0,
+                  455.1,
+                  275.8,
+                  466.1
+                ],
+                [
+                  48.0,
+                  468.1,
+                  287.2,
+                  479.2
+                ],
+                [
+                  48.0,
+                  481.0,
+                  298.6,
+                  492.1
+                ],
+                [
+                  48.0,
+                  494.1,
+                  273.8,
+                  505.1
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C1",
+              "label": "",
+              "title": "20,661 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  200.1,
+                  442.0,
+                  227.6,
+                  453.1
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C1",
+              "label": "",
+              "title": "22 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  163.2,
+                  494.1,
+                  173.2,
+                  505.1
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C2",
+              "ref": "C2",
+              "title": "C2 · Verificado",
+              "text": "Los 1 valores del claim se reproducen desde los datos/recálculo.",
+              "rects": [
+                [
+                  263.8,
+                  520.0,
+                  288.0,
+                  531.1
+                ],
+                [
+                  48.0,
+                  533.1,
+                  297.6,
+                  544.1
+                ],
+                [
+                  48.0,
+                  546.1,
+                  267.5,
+                  557.2
+                ],
+                [
+                  48.0,
+                  559.0,
+                  84.5,
+                  570.1
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C2",
+              "label": "",
+              "title": "12% · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  207.7,
+                  546.1,
+                  217.7,
+                  557.2
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C3",
+              "ref": "C3",
+              "title": "C3 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  86.9,
+                  559.0,
+                  290.2,
+                  570.1
+                ],
+                [
+                  48.0,
+                  572.1,
+                  280.0,
+                  583.1
+                ],
+                [
+                  48.0,
+                  585.1,
+                  283.0,
+                  596.2
+                ],
+                [
+                  48.0,
+                  598.0,
+                  85.0,
+                  609.1
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C4",
+              "ref": "C4",
+              "title": "C4 · Verificado",
+              "text": "2/3 valores encontrados; sin evidencia para: 45.",
+              "rects": [
+                [
+                  496.7,
+                  519.9,
+                  530.8,
+                  531.0
+                ],
+                [
+                  315.0,
+                  532.9,
+                  561.1,
+                  544.0
+                ],
+                [
+                  315.0,
+                  545.9,
+                  554.6,
+                  557.0
+                ],
+                [
+                  315.0,
+                  558.9,
+                  565.2,
+                  570.0
+                ],
+                [
+                  315.0,
+                  571.9,
+                  471.5,
+                  583.0
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C4",
+              "label": "",
+              "title": "5% · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  497.9,
+                  545.9,
+                  502.9,
+                  557.0
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C4",
+              "label": "",
+              "title": "60 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  334.3,
+                  571.9,
+                  344.3,
+                  583.0
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "na",
+              "ref": "C4",
+              "label": "",
+              "title": "45 · sin evidencia",
+              "text": "",
+              "rects": [
+                [
+                  529.1,
+                  558.9,
+                  539.1,
+                  570.0
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  363.6,
+                  441.9,
+                  551.9,
+                  453.0
+                ],
+                [
+                  315.0,
+                  454.9,
+                  541.4,
+                  466.0
+                ],
+                [
+                  315.0,
+                  467.9,
+                  412.5,
+                  479.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1 · respalda 20,661",
+              "text": "paper.pdf p.2, Front",
+              "rects": [
+                [
+                  189.3,
+                  283.8,
+                  287.3,
+                  294.8
+                ],
+                [
+                  48.0,
+                  296.8,
+                  276.3,
+                  307.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1 · respalda 22",
+              "text": "paper.pdf p.2, Front",
+              "rects": [
+                [
+                  189.3,
+                  283.8,
+                  287.3,
+                  294.8
+                ],
+                [
+                  48.0,
+                  296.8,
+                  276.3,
+                  307.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1",
+              "text": "paper.pdf p.2, Front",
+              "rects": [
+                [
+                  80.8,
+                  361.7,
+                  295.0,
+                  372.8
+                ],
+                [
+                  48.0,
+                  374.8,
+                  289.4,
+                  385.9
+                ],
+                [
+                  48.0,
+                  387.7,
+                  266.1,
+                  398.8
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": []
+        },
+        {
+          "n": 4,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2",
+              "text": "paper.pdf p.4, Front",
+              "rects": [
+                [
+                  315.0,
+                  49.7,
+                  563.1,
+                  60.8
+                ],
+                [
+                  315.0,
+                  62.8,
+                  547.1,
+                  73.9
+                ],
+                [
+                  315.0,
+                  74.6,
+                  559.7,
+                  86.8
+                ],
+                [
+                  315.0,
+                  88.7,
+                  408.6,
+                  99.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3",
+              "text": "paper.pdf p.4, Front",
+              "rects": [
+                [
+                  419.5,
+                  608.8,
+                  525.9,
+                  619.9
+                ],
+                [
+                  315.0,
+                  621.7,
+                  542.8,
+                  632.8
+                ],
+                [
+                  315.0,
+                  634.7,
+                  563.1,
+                  645.8
+                ],
+                [
+                  315.0,
+                  647.8,
+                  561.5,
+                  658.9
+                ],
+                [
+                  315.0,
+                  660.7,
+                  334.7,
+                  671.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4 · respalda 5%",
+              "text": "paper.pdf p.4, Front",
+              "rects": [
+                [
+                  527.5,
+                  556.7,
+                  561.9,
+                  567.8
+                ],
+                [
+                  315.0,
+                  569.8,
+                  547.2,
+                  580.9
+                ],
+                [
+                  315.0,
+                  582.7,
+                  557.3,
+                  593.8
+                ],
+                [
+                  315.0,
+                  595.7,
+                  564.7,
+                  606.8
+                ],
+                [
+                  315.0,
+                  608.8,
+                  417.0,
+                  619.9
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": []
+        },
+        {
+          "n": 6,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": []
+        },
+        {
+          "n": 7,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": []
+        },
+        {
+          "n": 8,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1 · respalda 20,661",
+              "text": "paper.pdf p.8, tabla PDF 1 fila 2, columna 'col2'",
+              "rects": [
+                [
+                  442.6,
+                  141.6,
+                  472.9,
+                  152.7
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": []
+        },
+        {
+          "n": 10,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": []
+        },
+        {
+          "n": 11,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": []
+        },
+        {
+          "n": 12,
+          "w": 202.8,
+          "h": 140.9,
+          "annots": []
+        },
+        {
+          "n": 13,
+          "w": 309.6,
+          "h": 217.4,
+          "annots": []
+        }
+      ]
+    }
+  ],
+  "annotated_pdfs": [
+    "paper_anotado.pdf"
+  ]
+}
