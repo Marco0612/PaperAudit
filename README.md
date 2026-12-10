@@ -4,6 +4,9 @@
 
 > No resume papers: los **audita**. Cada afirmación termina como **Verified / Contradicted / Cannot be assessed**. Una *guardia de citas* vuelve a buscar cada cita literalmente en su fuente antes de publicarla, así que no puede haber evidencia inventada.
 
+![Z reportado 2.44 frente a Z recalculado 5.07](docs/img/hallazgo_z.jpg)
+*Hallazgo real: el Z del paper no sale de sus propios números.*
+
 ## Un solo comando
 ```bash
 pip install -r requirements.txt
@@ -40,6 +43,9 @@ Arrastras el PDF (y, si los tienes, datos, suplementos y código). La interfaz m
 ```
 **Variables de entorno y API keys: ninguna.** No usa modelos de lenguaje.
 
+![Paper anotado en la interfaz](docs/img/paper_anotado.png)
+*Cada señalamiento queda marcado sobre la página del PDF.*
+
 ## Cómo funciona
 ```
 PDF + suplementos ─► oraciones {archivo, página, sección, Tabla/Fig.} + tablas del PDF como celdas
@@ -72,12 +78,18 @@ Veredicto + confianza ─► guardia de citas ─► dossier · paper anotado ·
 | **0 LLM, $0, ~3 s de auditoría por paper (~5 s con el PDF anotado)** | Velocidad (10) y costo (10) |
 | **Un comando, notebook de Kaggle, Docker, interfaz web**; nunca deja un paper sin dossier | Reproducibilidad (10) |
 
+![Evidencia hasta la celda](docs/img/evidencia_celda.png)
+*Cada afirmación apunta a la fila y columna exacta de los datos.*
+
 ## Qué encontró en el set inicial
 - **Strittmatter 1993 (APOE4):** el abstract reporta `0.50 ± 0.06` contra `0.16 ± 0.03` con **Z = 2.44, P = 0.014**. Con esos mismos valores, Z = **5.07** (p ≈ 4·10⁻⁷). El re-análisis de la Tabla 1 (ε4: 86/166 contra 29/182) da χ² = 50.5, p ≈ 10⁻¹², OR = 5.7. La asociación se sostiene, pero el estadístico reportado **no se puede reproducir** → *Contradicted*, *Major revision*. Además confirma que los ± son errores estándar binomiales sobre cromosomas (2n).
 - **Meigs 2008:** verifica los C-statistics de la Tabla 3 desde el CSV (con cada estimado dentro de su IC), rehace la tendencia de incidencia por puntaje genético (6.8% → 10.8% → 16.9%; Cochran-Armitage p ≈ 8·10⁻⁶) y detecta la fe de erratas (P-valor de rs864745 y curvas de la Fig. 1A).
 - **Cohen 2018 (CancerSEEK):** reproduce "7 de 812 controles" y la especificidad >99% desde el workbook S1–S11.
 - **Parsons 2008:** lee `ParsonsGBM08.rda`, recalcula la frecuencia de alteración por gen y verifica el 12% de IDH1. También comprueba los porcentajes de la Tabla 2 del PDF (p. ej., TP53 37/105 = 35%).
 - **Mathys 2019:** reproduce 80,660 núcleos y 48 individuos, detecta la *Author Correction* y lista las accesiones Synapse y la cohorte ROSMAP.
+
+![Mapa de evidencia](docs/img/mapa_evidencia.png)
+*Mapa de afirmaciones, datos, tablas y figuras.*
 
 ## Documentos
 - [Documento del proyecto](docs/project_document.md)
