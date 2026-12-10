@@ -1,0 +1,1574 @@
+{
+  "paper_id": "02_Cohen_2018_CancerSEEK",
+  "main_pdf": "paper.pdf",
+  "title": "Detection and localization of surgically resectable cancers with a multi-analyte blood test",
+  "summary": "CANCER Detection and localization of surgically resectable cancers with a multi-analyte blood test Here, we describe a blood test that can detect eight common cancer types through assessment of the levels of circulating proteins and mutations in cell-free DNA. We applied this test, called CancerSEEK, to 1005 patients with nonmetastatic, clinically detected cancers of the ovary, liver, stomach, pancreas, esophagus, colorectum, lung, or breast. CancerSEEK tests were positive in a median of 70% of the eight cancer types. The sensitivities ranged from 69 to 98% for the detection of five cancer types (ovary, liver, stomach, pancreas, and esophagus) for which there are no screening tests available for average-risk individuals. The specificity of CancerSEEK was greater than 99%: only 7 of 812 healthy controls scored positive. In addition, CancerSEEK localized the cancer to a small number of anatomic sites in a median of 83% of the patients. he majority of localized…",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Here, we describe a blood test that can detect eight common cancer types through assessment of the levels of circulating proteins and mutations in cell-free DNA.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 13,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.6, Supplementary Materials",
+          "quote": "In a blood test, called CancerSEEK that can detect eight common human cancer types (see the Perspective by Kalinich and",
+          "supports": "contexto",
+          "sentence_id": 176,
+          "source": "paper.pdf",
+          "page": 6,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C2",
+      "claim": "We applied this test, called CancerSEEK, to 1005 patients with nonmetastatic, clinically detected cancers of the ovary, liver, stomach, pancreas, esophagus, colorectum, lung, or breast.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 14,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "alta",
+      "reason": "Los 1 valores del claim se reproducen desde los datos/recálculo.",
+      "evidence": [
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S6] fila 190, columna 'HGF (pg/ml)'",
+          "quote": "1004.59",
+          "supports": "1005",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S6",
+          "row": 190,
+          "col": "HGF (pg/ml)",
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S6] fila 555, columna 'Midkine (pg/ml)'",
+          "quote": "1004.54",
+          "supports": "1005",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S6",
+          "row": 555,
+          "col": "Midkine (pg/ml)",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Front",
+          "quote": "We then used CancerSEEK to study 1005 patients who had been diagnosed with stage I to III cancers of the ovary, liver, stomach, pancreas,",
+          "supports": "1005",
+          "sentence_id": 76,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.2, Front",
+          "quote": "We then used CancerSEEK to study 1005 patients who had been diagnosed with stage I to III cancers of the ovary, liver, stomach, pancreas,",
+          "supports": "contexto",
+          "sentence_id": 76,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C3",
+      "claim": "The sensitivities ranged from 69 to 98% for the detection of five cancer types (ovary, liver, stomach, pancreas, and esophagus) for which there are no screening tests available for average-risk individuals.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 16,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "alta",
+      "reason": "Los 2 valores del claim se reproducen desde los datos/recálculo.",
+      "evidence": [
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S8] (recalculado: suma de 'Pancreas Probability' = 69.04)",
+          "quote": "suma de 'Pancreas Probability' = 69.04",
+          "supports": "69",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S8",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] fila 310, columna 'Age'",
+          "quote": "69",
+          "supports": "69",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": 310,
+          "col": "Age",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.4, Front",
+          "quote": "This weighting would not affect the high sensitivities of CancerSEEK (69 to 98%) to detect five cancer types (ovary, liver, stomach, pancreas, and esophagus) for which there are no screening tests available for average-risk individuals.",
+          "supports": "69",
+          "sentence_id": 152,
+          "source": "paper.pdf",
+          "page": 4,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S5] fila 244, columna 'Plasma DNA concentration (ng/mL)'",
+          "quote": "98.0235",
+          "supports": "98%",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S5",
+          "row": 244,
+          "col": "Plasma DNA concentration (ng/mL)",
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S5] fila 663, columna 'Ω score'",
+          "quote": "98.2364",
+          "supports": "98%",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S5",
+          "row": 663,
+          "col": "Ω score",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.3, Front",
+          "quote": "The median sensitivity of CancerSEEK among the eight cancer types evaluated was 70% (P < 10-96 one-sided binomial test) and ranged from 98% in ovarian cancers to 33% in breast cancers (Fig. 2C).",
+          "supports": "98%",
+          "sentence_id": 99,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.4, Front",
+          "quote": "This weighting would not affect the high sensitivities of CancerSEEK (69 to 98%) to detect five cancer types (ovary, liver, stomach, pancreas, and esophagus) for which there are no screening tests available for average-risk individuals.",
+          "supports": "contexto",
+          "sentence_id": 152,
+          "source": "paper.pdf",
+          "page": 4,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C4",
+      "claim": "The specificity of CancerSEEK was greater than 99%: only 7 of 812 healthy controls scored positive.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 17,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "alta",
+      "reason": "Los 2 valores del claim se reproducen desde los datos/recálculo.",
+      "evidence": [
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] fila 16, columna 'CancerSEEK Logistic Regression Score'",
+          "quote": "0.992601",
+          "supports": "99%",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": 16,
+          "col": "CancerSEEK Logistic Regression Score",
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] fila 21, columna 'CancerSEEK Logistic Regression Score'",
+          "quote": "0.988416",
+          "supports": "99%",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": 21,
+          "col": "CancerSEEK Logistic Regression Score",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.3, Front",
+          "quote": ">99%; only 7 of the 812 individuals without known cancers scored positive.",
+          "supports": "99%",
+          "sentence_id": 101,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] (recalculado: filas con 'Tumor type' = 'Normal' → 812)",
+          "quote": "filas con 'Tumor type' = 'Normal' → 812",
+          "supports": "812",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S5] (recalculado: filas con 'Tumor type' = 'Normal' → 812)",
+          "quote": "filas con 'Tumor type' = 'Normal' → 812",
+          "supports": "812",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S5",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Front",
+          "quote": "The healthy control cohort consisted of 812 individuals of median age 55 (range 17 to 88) with no known history of cancer, high-grade dysplasia, autoimmune disease, or chronic kidney disease.",
+          "supports": "812",
+          "sentence_id": 84,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.3, Front",
+          "quote": ">99%; only 7 of the 812 individuals without known cancers scored positive.",
+          "supports": "contexto",
+          "sentence_id": 101,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C5",
+      "claim": "Available evidence indicates that patients with early-stage cancers can harbor less than one mutant template molecule per milliliter of plasma (11, 20), which is often beyond the limit of detection of previously reported technologies that assess multiple mutations simultaneously (19, 21).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 35,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "alta",
+      "reason": "Los 4 valores del claim se reproducen desde los datos/recálculo.",
+      "evidence": [
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] fila 43, columna 'Plasma DNA concentration (ng/mL)'",
+          "quote": "10.6476",
+          "supports": "11",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": 43,
+          "col": "Plasma DNA concentration (ng/mL)",
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] fila 1780, columna 'Plasma DNA concentration (ng/mL)'",
+          "quote": "10.8273",
+          "supports": "11",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": 1780,
+          "col": "Plasma DNA concentration (ng/mL)",
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] fila 1802, columna 'Plasma DNA concentration (ng/mL)'",
+          "quote": "19.8885",
+          "supports": "20",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": 1802,
+          "col": "Plasma DNA concentration (ng/mL)",
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] fila 1820, columna 'Plasma DNA concentration (ng/mL)'",
+          "quote": "19.8087",
+          "supports": "20",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": 1820,
+          "col": "Plasma DNA concentration (ng/mL)",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "For many adult cancers, it takes 20 to 30 years for incipient neoplastic lesions to progress to late-stage disease (2-4).",
+          "supports": "20",
+          "sentence_id": 22,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S7] (recalculado: mediana de 'Mutant fragments/mL plasma' = 19.43)",
+          "quote": "mediana de 'Mutant fragments/mL plasma' = 19.43",
+          "supports": "19",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S7",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] fila 271, columna 'Plasma DNA concentration (ng/mL)'",
+          "quote": "19.3704",
+          "supports": "19",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": 271,
+          "col": "Plasma DNA concentration (ng/mL)",
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] fila 459, columna 'Plasma DNA concentration (ng/mL)'",
+          "quote": "21.327",
+          "supports": "21",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": 459,
+          "col": "Plasma DNA concentration (ng/mL)",
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S4] fila 1807, columna 'Plasma DNA concentration (ng/mL)'",
+          "quote": "21.31",
+          "supports": "21",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S4",
+          "row": 1807,
+          "col": "Plasma DNA concentration (ng/mL)",
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.2, Front",
+          "quote": "Because the sensitivity of detection is often limited by the fraction of mutant alleles in each replicate, this partitioning strategy allowed us to increase the signal-to-noise ratio and identify mutations present at lower prevalence than possible if all of the plasma DNA was evaluated at once.",
+          "supports": "contexto",
+          "sentence_id": 67,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C6",
+      "claim": "We sought to generalize this approach by evaluating a panel of protein and gene markers that might be used to detect many solid tumors at a stage before the emergence of distant metastases.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 42,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.3, Front",
+          "quote": "Given that driver gene mutations are usually not tissue-specific, the vast majority of the localization information was derived from protein markers.",
+          "supports": "contexto",
+          "sentence_id": 126,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C7",
+      "claim": "We began by designing a polymerase chain reaction (PCR)-based assay that could simultaneously assess multiple regions of driver genes that are commonly mutated in a variety of cancer types.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 43,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.2, Fig. 1",
+          "quote": "Development of a PCR-based assay to identify tumor-specific mutations in plasma samples.",
+          "supports": "contexto",
+          "sentence_id": 87,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C8",
+      "claim": "Second, each base queried in the test must be sequenced thousands of times to detect low-prevalence mutations (11, 19, 21, 22).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 46,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "1/4 valores encontrados; sin evidencia para: 11, 19, 22.",
+      "evidence": [
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_tables_S1_to_S11.xlsx [Table S8] (recalculado: porcentaje con 'Second most likely prediction' = 'Lung' → 20.8%)",
+          "quote": "porcentaje con 'Second most likely prediction' = 'Lung' → 20.8%",
+          "supports": "21",
+          "file": "data/supplementary_tables_S1_to_S11.xlsx",
+          "sheet": "Table S8",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Third, there must be a limit on the number of bases queried in the test because the more bases queried, the more likely that artifactual mutations would be identified, reducing the signal-to-noise ratio.",
+          "supports": "contexto",
+          "sentence_id": 47,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "data_code_check": {
+    "verified": [
+      "3 figuras/tablas indexadas con su leyenda y página; 3 citadas en el texto"
+    ],
+    "failed": [],
+    "not_run": [],
+    "files": [
+      {
+        "file": "data/supplementary_tables_S1_to_S11.xlsx",
+        "status": "leído",
+        "detail": "11 hoja(s), 7414 filas"
+      }
+    ],
+    "reanalysis": [],
+    "pdf_tables": []
+  },
+  "reporting_gaps": {
+    "documented_problems": [],
+    "missing_information": [
+      "No se proporcionó código de análisis.",
+      "El resumen no reporta intervalos de confianza para sus estimaciones principales."
+    ]
+  },
+  "questions": [
+    "Para el claim C1 (“Here, we describe a blood test that can detect eight common cancer types through assessmen…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "Para el claim C6 (“We sought to generalize this approach by evaluating a panel of protein and gene markers th…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "Para el claim C7 (“We began by designing a polymerase chain reaction (PCR)-based assay that could simultaneou…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "¿Pueden publicar el código del análisis para permitir la reproducción completa?"
+  ],
+  "recommendation": {
+    "decision": "Minor revision",
+    "confidence": "Media",
+    "reason": "4 claims verificados, 0 contradichos y 4 no evaluables de 8; 0 problemas de severidad alta; sin fe de erratas. La confianza refleja qué fracción de los claims se pudo comprobar con evidencia (50%)."
+  },
+  "datasets": [
+    {
+      "kind": "Recurso nombrado",
+      "id": "COSMIC",
+      "url": "",
+      "where": "paper.pdf p.2, Front"
+    },
+    {
+      "kind": "GitHub",
+      "id": "github.com/cristomasetti/CancerSEEKv1",
+      "url": "https://github.com/cristomasetti/CancerSEEKv1",
+      "where": "README.md"
+    }
+  ],
+  "citation_guard": {
+    "checked": 33,
+    "dropped": 0,
+    "kept": 33
+  },
+  "crossref": null,
+  "figures": [
+    {
+      "label": "Figura 1",
+      "page": 2,
+      "source": "paper.pdf",
+      "caption": "Fig. 1. Development of a PCR-based assay to identify tumor-specific mutations in plasma samples. Colored curves indicate the proportion of cancers of the eight types evaluated in this study that can be detected with an increasing number of short (<40 bp) amplicons. The sensitivity of detection increases with the number of amplicons but plateaus at ~60 amplicons. Colored dots indicate the fraction of cancers detected by using the 61-amplicon panel used in 805 cancers evaluated in our study, which averaged 82%. Publicly available sequencing data were obtained from the COSMIC repository.",
+      "bbox": [
+        214.9,
+        648.1,
+        557.2,
+        715.3
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 4
+    },
+    {
+      "label": "Figura 2",
+      "page": 3,
+      "source": "paper.pdf",
+      "caption": "Fig. 2. Performance of CancerSEEK. (A) ROC curve for CancerSEEK. The red point on the curve indicates the test’s average performance (62%) at >99% specificity. Error bars represent 95% confidence intervals for sensitivity and specificity at this particular point. The median performance among the eight cancer types assessed was 70%. (B) Sensitivity of CancerSEEK by stage. Bars represent the median sensitivity of the eight cancer types, and error bars represent standard errors of the median. (C) Sensitivity of CancerSEEK by tumor type. Error bars represent 95% confidence intervals.",
+      "bbox": [
+        36.8,
+        648.1,
+        375.9,
+        715.3
+      ],
+      "image_bbox": null,
+      "panels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "cited": 3
+    },
+    {
+      "label": "Figura 3",
+      "page": 4,
+      "source": "paper.pdf",
+      "caption": "Fig. 3. Identification of cancer type by supervised machine learning for patients classified as positive by CancerSEEK. Percentages correspond to the proportion of patients correctly classified by one of the two most likely types (sum of light and dark blue bars) or the most likely type (light blue bar). Predictions for all patients for all cancer types are provided in table S8. Error bars represent 95% confidence intervals.",
+      "bbox": [
+        36.9,
+        369.3,
+        375.7,
+        416.6
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 3
+    }
+  ],
+  "run": {
+    "seconds": 0.83,
+    "cost_usd": 0.0,
+    "llm_calls": 0,
+    "sentences": 182,
+    "data_cells_indexed": 82602,
+    "recalculated_values": 533,
+    "seconds_with_annotated_pdf": 1.38
+  },
+  "annotated": [
+    {
+      "source": "paper.pdf",
+      "pages": [
+        {
+          "n": 1,
+          "w": 594.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C1",
+              "ref": "C1",
+              "title": "C1 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  231.4,
+                  278.0,
+                  365.7,
+                  286.0
+                ],
+                [
+                  36.8,
+                  287.9,
+                  379.1,
+                  295.9
+                ],
+                [
+                  36.8,
+                  297.9,
+                  150.7,
+                  305.9
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C2",
+              "ref": "C2",
+              "title": "C2 · Verificado",
+              "text": "Los 1 valores del claim se reproducen desde los datos/recálculo.",
+              "rects": [
+                [
+                  152.3,
+                  297.9,
+                  361.8,
+                  305.9
+                ],
+                [
+                  36.8,
+                  307.9,
+                  363.3,
+                  315.9
+                ],
+                [
+                  36.8,
+                  317.8,
+                  158.8,
+                  325.8
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C2",
+              "label": "",
+              "title": "1005 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  311.7,
+                  297.9,
+                  330.0,
+                  305.9
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C3",
+              "ref": "C3",
+              "title": "C3 · Verificado",
+              "text": "Los 2 valores del claim se reproducen desde los datos/recálculo.",
+              "rects": [
+                [
+                  157.0,
+                  327.8,
+                  379.1,
+                  335.8
+                ],
+                [
+                  36.8,
+                  337.8,
+                  363.8,
+                  345.7
+                ],
+                [
+                  36.8,
+                  347.8,
+                  247.3,
+                  355.7
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C3",
+              "label": "",
+              "title": "98% · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  293.9,
+                  327.8,
+                  304.0,
+                  335.8
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C3",
+              "label": "",
+              "title": "69 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  270.9,
+                  327.8,
+                  281.0,
+                  335.8
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C4",
+              "ref": "C4",
+              "title": "C4 · Verificado",
+              "text": "Los 2 valores del claim se reproducen desde los datos/recálculo.",
+              "rects": [
+                [
+                  248.5,
+                  347.8,
+                  379.2,
+                  355.7
+                ],
+                [
+                  36.8,
+                  357.7,
+                  275.0,
+                  365.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C4",
+              "label": "",
+              "title": "99% · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  85.2,
+                  357.7,
+                  95.1,
+                  365.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C4",
+              "label": "",
+              "title": "812 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  141.9,
+                  357.7,
+                  154.7,
+                  365.6
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C5",
+              "ref": "C5",
+              "title": "C5 · Verificado",
+              "text": "Los 4 valores del claim se reproducen desde los datos/recálculo.",
+              "rects": [
+                [
+                  460.2,
+                  119.2,
+                  557.2,
+                  127.4
+                ],
+                [
+                  393.1,
+                  129.2,
+                  557.1,
+                  137.4
+                ],
+                [
+                  393.1,
+                  139.1,
+                  557.2,
+                  147.4
+                ],
+                [
+                  393.1,
+                  149.1,
+                  557.1,
+                  157.3
+                ],
+                [
+                  393.1,
+                  159.0,
+                  557.2,
+                  167.3
+                ],
+                [
+                  393.1,
+                  169.0,
+                  557.1,
+                  177.2
+                ],
+                [
+                  393.1,
+                  179.0,
+                  445.2,
+                  187.3
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C5",
+              "label": "",
+              "title": "21 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  433.1,
+                  179.0,
+                  437.8,
+                  187.3
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C5",
+              "label": "",
+              "title": "19 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  413.9,
+                  109.3,
+                  421.3,
+                  117.5
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C5",
+              "label": "",
+              "title": "20 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  461.4,
+                  149.2,
+                  468.3,
+                  157.4
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C5",
+              "label": "",
+              "title": "11 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  450.8,
+                  149.1,
+                  456.6,
+                  157.4
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C5",
+              "ref": "C5",
+              "title": "Evidencia de C5 · respalda 20",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  164.6,
+                  448.0,
+                  201.0,
+                  456.2
+                ],
+                [
+                  36.9,
+                  458.0,
+                  201.0,
+                  466.2
+                ],
+                [
+                  36.9,
+                  467.9,
+                  197.2,
+                  476.1
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C6",
+              "ref": "C6",
+              "title": "C6 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  393.1,
+                  378.2,
+                  557.2,
+                  386.4
+                ],
+                [
+                  393.1,
+                  388.2,
+                  557.1,
+                  396.4
+                ],
+                [
+                  393.1,
+                  398.2,
+                  557.2,
+                  406.4
+                ],
+                [
+                  393.1,
+                  408.1,
+                  557.2,
+                  416.4
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C7",
+              "ref": "C7",
+              "title": "C7 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  393.1,
+                  418.1,
+                  518.0,
+                  426.3
+                ],
+                [
+                  505.7,
+                  428.0,
+                  557.1,
+                  436.3
+                ],
+                [
+                  393.1,
+                  438.0,
+                  557.2,
+                  446.2
+                ],
+                [
+                  393.1,
+                  448.0,
+                  557.1,
+                  456.2
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C8",
+              "ref": "C8",
+              "title": "C8 · No evaluable",
+              "text": "1/4 valores encontrados; sin evidencia para: 11, 19, 22.",
+              "rects": [
+                [
+                  526.8,
+                  487.8,
+                  557.1,
+                  496.0
+                ],
+                [
+                  393.1,
+                  497.8,
+                  557.1,
+                  506.0
+                ],
+                [
+                  393.1,
+                  507.8,
+                  557.1,
+                  516.0
+                ],
+                [
+                  393.1,
+                  517.7,
+                  481.4,
+                  526.0
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C8",
+              "label": "",
+              "title": "21 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  456.7,
+                  517.8,
+                  464.2,
+                  526.0
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "na",
+              "ref": "C8",
+              "label": "",
+              "title": "19 · sin evidencia",
+              "text": "",
+              "rects": [
+                [
+                  445.0,
+                  517.8,
+                  452.5,
+                  526.0
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "na",
+              "ref": "C8",
+              "label": "",
+              "title": "22 · sin evidencia",
+              "text": "",
+              "rects": [
+                [
+                  468.4,
+                  517.8,
+                  476.8,
+                  526.0
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "na",
+              "ref": "C8",
+              "label": "",
+              "title": "11 · sin evidencia",
+              "text": "",
+              "rects": [
+                [
+                  434.3,
+                  517.8,
+                  440.8,
+                  526.0
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C8",
+              "ref": "C8",
+              "title": "Evidencia de C8",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  483.8,
+                  517.7,
+                  557.1,
+                  526.0
+                ],
+                [
+                  393.1,
+                  527.7,
+                  557.2,
+                  535.9
+                ],
+                [
+                  393.1,
+                  537.6,
+                  557.1,
+                  545.9
+                ],
+                [
+                  393.1,
+                  547.6,
+                  557.2,
+                  555.8
+                ],
+                [
+                  393.1,
+                  557.6,
+                  537.3,
+                  565.8
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "w": 594.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 1005",
+              "text": "paper.pdf p.2, Front",
+              "rects": [
+                [
+                  222.9,
+                  248.7,
+                  379.1,
+                  256.9
+                ],
+                [
+                  214.9,
+                  258.7,
+                  379.1,
+                  266.9
+                ],
+                [
+                  214.9,
+                  268.6,
+                  379.1,
+                  276.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2",
+              "text": "paper.pdf p.2, Front",
+              "rects": [
+                [
+                  222.9,
+                  248.7,
+                  379.1,
+                  256.9
+                ],
+                [
+                  214.9,
+                  258.7,
+                  379.1,
+                  266.9
+                ],
+                [
+                  214.9,
+                  268.6,
+                  379.1,
+                  276.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4 · respalda 812",
+              "text": "paper.pdf p.2, Front",
+              "rects": [
+                [
+                  544.3,
+                  208.9,
+                  557.2,
+                  217.1
+                ],
+                [
+                  393.1,
+                  218.8,
+                  557.2,
+                  227.1
+                ],
+                [
+                  393.1,
+                  228.8,
+                  557.2,
+                  237.0
+                ],
+                [
+                  393.1,
+                  238.7,
+                  557.2,
+                  247.0
+                ],
+                [
+                  393.1,
+                  248.7,
+                  547.1,
+                  256.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C5",
+              "ref": "C5",
+              "title": "Evidencia de C5",
+              "text": "paper.pdf p.2, Front",
+              "rects": [
+                [
+                  96.8,
+                  617.3,
+                  201.1,
+                  625.6
+                ],
+                [
+                  36.9,
+                  627.3,
+                  201.0,
+                  635.5
+                ],
+                [
+                  36.9,
+                  637.2,
+                  201.1,
+                  645.5
+                ],
+                [
+                  36.9,
+                  647.2,
+                  200.9,
+                  655.4
+                ],
+                [
+                  36.9,
+                  657.2,
+                  200.9,
+                  665.4
+                ],
+                [
+                  36.9,
+                  667.2,
+                  201.0,
+                  675.4
+                ],
+                [
+                  36.9,
+                  677.1,
+                  137.7,
+                  685.3
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C7",
+              "ref": "C7",
+              "title": "Evidencia de C7",
+              "text": "paper.pdf p.2, Fig. 1",
+              "rects": [
+                [
+                  238.1,
+                  648.1,
+                  540.1,
+                  655.5
+                ],
+                [
+                  214.9,
+                  658.0,
+                  247.3,
+                  665.5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "w": 594.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3 · respalda 98%",
+              "text": "paper.pdf p.3, Front",
+              "rects": [
+                [
+                  44.8,
+                  228.8,
+                  201.0,
+                  237.1
+                ],
+                [
+                  36.9,
+                  238.8,
+                  165.8,
+                  247.0
+                ],
+                [
+                  125.1,
+                  248.7,
+                  201.0,
+                  256.9
+                ],
+                [
+                  36.9,
+                  258.7,
+                  200.9,
+                  266.9
+                ],
+                [
+                  36.9,
+                  268.6,
+                  68.0,
+                  276.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4 · respalda 99%",
+              "text": "paper.pdf p.3, Front",
+              "rects": [
+                [
+                  214.9,
+                  49.5,
+                  379.1,
+                  57.7
+                ],
+                [
+                  214.9,
+                  59.4,
+                  299.6,
+                  67.6
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4",
+              "text": "paper.pdf p.3, Front",
+              "rects": [
+                [
+                  214.9,
+                  49.5,
+                  379.1,
+                  57.7
+                ],
+                [
+                  214.9,
+                  59.4,
+                  299.6,
+                  67.6
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C6",
+              "ref": "C6",
+              "title": "Evidencia de C6",
+              "text": "paper.pdf p.3, Front",
+              "rects": [
+                [
+                  393.1,
+                  677.1,
+                  557.2,
+                  685.3
+                ],
+                [
+                  393.1,
+                  687.1,
+                  557.2,
+                  695.3
+                ],
+                [
+                  393.1,
+                  697.1,
+                  557.2,
+                  705.3
+                ],
+                [
+                  393.1,
+                  707.0,
+                  434.2,
+                  715.3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "w": 594.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3 · respalda 69",
+              "text": "paper.pdf p.4, Front",
+              "rects": [
+                [
+                  237.0,
+                  667.2,
+                  379.0,
+                  675.5
+                ],
+                [
+                  214.9,
+                  677.2,
+                  379.1,
+                  685.4
+                ],
+                [
+                  214.9,
+                  687.2,
+                  379.1,
+                  695.4
+                ],
+                [
+                  214.9,
+                  697.2,
+                  379.0,
+                  705.4
+                ],
+                [
+                  214.9,
+                  707.1,
+                  377.1,
+                  715.3
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3",
+              "text": "paper.pdf p.4, Front",
+              "rects": [
+                [
+                  237.0,
+                  667.2,
+                  379.0,
+                  675.5
+                ],
+                [
+                  214.9,
+                  677.2,
+                  379.1,
+                  685.4
+                ],
+                [
+                  214.9,
+                  687.2,
+                  379.1,
+                  695.4
+                ],
+                [
+                  214.9,
+                  697.2,
+                  379.0,
+                  705.4
+                ],
+                [
+                  214.9,
+                  707.1,
+                  377.1,
+                  715.3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 5,
+          "w": 594.0,
+          "h": 756.0,
+          "annots": []
+        },
+        {
+          "n": 6,
+          "w": 593.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1",
+              "text": "paper.pdf p.6, Supplementary Materials",
+              "rects": [
+                [
+                  92.0,
+                  288.4,
+                  514.4,
+                  299.4
+                ],
+                [
+                  486.4,
+                  296.4,
+                  499.7,
+                  307.4
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "w": 593.0,
+          "h": 756.0,
+          "annots": []
+        }
+      ]
+    }
+  ],
+  "annotated_pdfs": [
+    "paper_anotado.pdf"
+  ]
+}
