@@ -1,0 +1,3059 @@
+{
+  "paper_id": "01_Meigs_2008_Type_2_Diabetes",
+  "main_pdf": "paper.pdf",
+  "title": "Genotype Score in Addition to Common Risk Factors for Prediction of Type 2 Diabetes",
+  "summary": "Background Multiple genetic loci have been convincingly associated with the risk of type 2 diabetes mellitus. We tested the hypothesis that knowledge of these loci allows better prediction of risk than knowledge of common phenotypic risk factors alone. Methods We genotyped single-nucleotide polymorphisms (SNPs) at 18 loci associated with diabetes in 2377 participants of the Framingham Offspring Study. We created a genotype score from the number of risk alleles and used logistic regression to generate C statistics indicating the extent to which the genotype score can discriminate the risk of diabetes when used alone and in addition to clinical risk factors. Results There were 255 new cases of diabetes during 28 years of follow-up. The mean (±SD) genotype score was 17.7±2.7 among subjects in whom diabetes developed and 17.1±2.6 among those in whom diabetes did not develop (P<0.001). The sex-adjusted odds ratio for diabetes was 1.12 per risk allele (95%…",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "We tested the hypothesis that knowledge of these loci allows better prediction of risk than knowledge of common phenotypic risk factors alone.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 18,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.2, Front",
+          "quote": "In clinical practice, a few common risk factors that can be easily measured are powerful harbingers of type 2 diabetes.5 Despite the intuitive appeal of a genetic risk score, it remains an untested hypothesis that genetic information allows better prediction of the risk of diabetes than knowledge of",
+          "supports": "contexto",
+          "sentence_id": 34,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "correction",
+          "loc": "supplements/correction.pdf p.1, Front",
+          "quote": "Genotype Score in Addition to Common Risk Factors for Prediction of Type 2 Diabetes",
+          "supports": "fe de erratas",
+          "sentence_id": 260,
+          "source": "supplements/correction.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "correction",
+          "loc": "supplements/correction.pdf p.1, Front",
+          "quote": "Genotype Score in Addition to Common Risk Factors for Prediction",
+          "supports": "fe de erratas",
+          "sentence_id": 261,
+          "source": "supplements/correction.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C2",
+      "claim": "Methods We genotyped single-nucleotide polymorphisms (SNPs) at 18 loci associated with diabetes in 2377 participants of the Framingham Offspring Study.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 19,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "media",
+      "reason": "Los 2 valores del claim se reproducen en tablas/resultados del paper.",
+      "evidence": [
+        {
+          "kind": "table",
+          "loc": "paper.pdf p.2, tabla PDF 1 fila 7, columna 'col2'",
+          "quote": "Self-reported family history of diabetes (%) 17.9 col2 → 18",
+          "supports": "18",
+          "source": "paper.pdf",
+          "page": 2,
+          "file": "paper.pdf p.2, tabla PDF 1",
+          "row": 7,
+          "col": "col2",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Front",
+          "quote": "We used this framework to test the ability of a panel of 18 single-nucleotide polymorphisms (SNPs) that are known to have associations with the risk of diabetes to predict new cases of type 2 diabetes in a large, prospectively examined, community-based cohort.",
+          "supports": "18",
+          "sentence_id": 38,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Methods",
+          "quote": "* The sample comprised 2377 participants for whom no data were missing, with 6130 person-examinations and 255 cases of diabetes observed over three periods (35 cases in the first period, 40 in the second, and 180 in the third).",
+          "supports": "2377",
+          "sentence_id": 53,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.3, Table 2",
+          "quote": "Genetic Loci, Genotype Frequencies, and Individual Associations with Diabetes among Participants in the Framingham Offspring Study for 18 Single-Nucleotide Polymorphisms (SNPs) Associated with Type 2 Diabetes in Previous Studies.*",
+          "supports": "contexto",
+          "sentence_id": 66,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C3",
+      "claim": "We created a genotype score from the number of risk alleles and used logistic regression to generate C statistics indicating the extent to which the genotype score can discriminate the risk of diabetes when used alone and in addition to clinical risk factors.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 20,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.5, Methods",
+          "quote": "We used pooled logistic-regression models with generalized estimating equations to examine the association between the genotype score and the risk that diabetes would develop over the course of 28 years.",
+          "supports": "contexto",
+          "sentence_id": 126,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "correction",
+          "loc": "supplements/correction.pdf p.1, Front",
+          "quote": "Genotype Score in Addition to Common Risk Factors for Prediction of Type 2 Diabetes",
+          "supports": "fe de erratas",
+          "sentence_id": 260,
+          "source": "supplements/correction.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "correction",
+          "loc": "supplements/correction.pdf p.1, Front",
+          "quote": "Genotype Score in Addition to Common Risk Factors for Prediction",
+          "supports": "fe de erratas",
+          "sentence_id": 261,
+          "source": "supplements/correction.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C4",
+      "claim": "The mean (±SD) genotype score was 17.7±2.7 among subjects in whom diabetes developed and 17.1±2.6 among those in whom diabetes did not develop (P<0.001).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 22,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "media",
+      "reason": "Los 5 valores del claim se reproducen en tablas/resultados del paper.",
+      "evidence": [
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "The mean (±SD) genotype score was 17.7±2.7 among subjects in whom diabetes developed and 17.1±2.6 among those in whom diabetes did not develop (P<0.001), and the cumulative incidence of diabetes increased significantly with increasing score (P<0.001) (Fig. 1, and Fig. 1 and 2 in the Supplementary Ap",
+          "supports": "17.7",
+          "sentence_id": 138,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "The mean (±SD) genotype score was 17.7±2.7 among subjects in whom diabetes developed and 17.1±2.6 among those in whom diabetes did not develop (P<0.001), and the cumulative incidence of diabetes increased significantly with increasing score (P<0.001) (Fig. 1, and Fig. 1 and 2 in the Supplementary Ap",
+          "supports": "2.7",
+          "sentence_id": 138,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "The mean (±SD) genotype score was 17.7±2.7 among subjects in whom diabetes developed and 17.1±2.6 among those in whom diabetes did not develop (P<0.001), and the cumulative incidence of diabetes increased significantly with increasing score (P<0.001) (Fig. 1, and Fig. 1 and 2 in the Supplementary Ap",
+          "supports": "17.1",
+          "sentence_id": 138,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "The mean (±SD) genotype score was 17.7±2.7 among subjects in whom diabetes developed and 17.1±2.6 among those in whom diabetes did not develop (P<0.001), and the cumulative incidence of diabetes increased significantly with increasing score (P<0.001) (Fig. 1, and Fig. 1 and 2 in the Supplementary Ap",
+          "supports": "2.6",
+          "sentence_id": 138,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "The mean (±SD) genotype score was 17.7±2.7 among subjects in whom diabetes developed and 17.1±2.6 among those in whom diabetes did not develop (P<0.001), and the cumulative incidence of diabetes increased significantly with increasing score (P<0.001) (Fig. 1, and Fig. 1 and 2 in the Supplementary Ap",
+          "supports": "0.001",
+          "sentence_id": 138,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.9, Table 4",
+          "quote": "Reclassification of Risk According to the Genotype Score for Subjects in Whom Diabetes Developed and for Those in Whom Diabetes Did Not Develop.*",
+          "supports": "contexto",
+          "sentence_id": 202,
+          "source": "paper.pdf",
+          "page": 9,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C5",
+      "claim": "The sex-adjusted odds ratio for diabetes was 1.12 per risk allele (95% confidence interval, 1.07 to 1.17).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 23,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "1/4 valores encontrados; sin evidencia para: 1.12, 1.07, 1.17.",
+      "evidence": [
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Methods",
+          "quote": "We calculated odds ratios and 95% confidence intervals associated with each additional risk allele for each SNP individually and in the genotype score.",
+          "supports": "95%",
+          "sentence_id": 129,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.6, Results",
+          "quote": "In the model adjusted for sex, the odds ratio for the development of diabetes in the middlescore group (genotype score, 16 to 20) as compared with the low-score group (genotype score, ≤15) was 1.62 (95% confidence interval [CI], 1.14 to 2.29), and the odds ratio for the development of diabetes in th",
+          "supports": "contexto",
+          "sentence_id": 157,
+          "source": "paper.pdf",
+          "page": 6,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C6",
+      "claim": "The C statistic was 0.534 without the genotype score and 0.581 with the score (P = 0.01).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 24,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "alta",
+      "reason": "Los 3 valores del claim se reproducen desde los datos/recálculo.",
+      "evidence": [
+        {
+          "kind": "data",
+          "loc": "data/table_3_model_discrimination.csv fila 2, columna 'c_statistic_without_score'",
+          "quote": "0.534",
+          "supports": "0.534",
+          "file": "data/table_3_model_discrimination.csv",
+          "sheet": "",
+          "row": 2,
+          "col": "c_statistic_without_score",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "The C statistic for the sexadjusted model was low (0.534) but improved significantly with the addition of the genotype score (0.581, P = 0.01), and the relative risk for diabetes increased by 12% per risk allele.",
+          "supports": "0.534",
+          "sentence_id": 141,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/table_3_model_discrimination.csv fila 2, columna 'c_statistic_with_score'",
+          "quote": "0.581",
+          "supports": "0.581",
+          "file": "data/table_3_model_discrimination.csv",
+          "sheet": "",
+          "row": 2,
+          "col": "c_statistic_with_score",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "The C statistic for the sexadjusted model was low (0.534) but improved significantly with the addition of the genotype score (0.581, P = 0.01), and the relative risk for diabetes increased by 12% per risk allele.",
+          "supports": "0.581",
+          "sentence_id": 141,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_3_model_discrimination.csv (recalculado: media de 'c_statistic_without_score' = 0.6763)",
+          "quote": "media de 'c_statistic_without_score' = 0.6763",
+          "supports": "0.01",
+          "file": "data/table_3_model_discrimination.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_3_model_discrimination.csv (recalculado: mediana de 'c_statistic_without_score' = 0.595)",
+          "quote": "mediana de 'c_statistic_without_score' = 0.595",
+          "supports": "0.01",
+          "file": "data/table_3_model_discrimination.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "The C statistic for the sexadjusted model was low (0.534) but improved significantly with the addition of the genotype score (0.581, P = 0.01), and the relative risk for diabetes increased by 12% per risk allele.",
+          "supports": "0.01",
+          "sentence_id": 141,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "The C statistic for the sexadjusted model was low (0.534) but improved significantly with the addition of the genotype score (0.581, P = 0.01), and the relative risk for diabetes increased by 12% per risk allele.",
+          "supports": "contexto",
+          "sentence_id": 141,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C7",
+      "claim": "In a model adjusted for sex and self-reported family history of diabetes, the C statistic was 0.595 without the genotype score and 0.615 with the score (P = 0.11).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 25,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "alta",
+      "reason": "Los 3 valores del claim se reproducen desde los datos/recálculo.",
+      "evidence": [
+        {
+          "kind": "data",
+          "loc": "data/table_3_model_discrimination.csv fila 3, columna 'c_statistic_without_score'",
+          "quote": "0.595",
+          "supports": "0.595",
+          "file": "data/table_3_model_discrimination.csv",
+          "sheet": "",
+          "row": 3,
+          "col": "c_statistic_without_score",
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_3_model_discrimination.csv (recalculado: mediana de 'c_statistic_without_score' = 0.595)",
+          "quote": "mediana de 'c_statistic_without_score' = 0.595",
+          "supports": "0.595",
+          "file": "data/table_3_model_discrimination.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "In a model adjusted for sex and self-reported family history of diabetes, the C statistic was modest without the genotype score (0.595) and did not improve significantly with the score.",
+          "supports": "0.595",
+          "sentence_id": 142,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/table_3_model_discrimination.csv fila 3, columna 'c_statistic_with_score'",
+          "quote": "0.615",
+          "supports": "0.615",
+          "file": "data/table_3_model_discrimination.csv",
+          "sheet": "",
+          "row": 3,
+          "col": "c_statistic_with_score",
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_3_model_discrimination.csv (recalculado: mediana de 'c_statistic_with_score' = 0.615)",
+          "quote": "mediana de 'c_statistic_with_score' = 0.615",
+          "supports": "0.615",
+          "file": "data/table_3_model_discrimination.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/table_3_model_discrimination.csv fila 3, columna 'p_value_for_difference'",
+          "quote": "0.11",
+          "supports": "0.11",
+          "file": "data/table_3_model_discrimination.csv",
+          "sheet": "",
+          "row": 3,
+          "col": "p_value_for_difference",
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_3_model_discrimination.csv (recalculado: mediana de 'p_value_for_difference' = 0.11)",
+          "quote": "mediana de 'p_value_for_difference' = 0.11",
+          "supports": "0.11",
+          "file": "data/table_3_model_discrimination.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.7, Results",
+          "quote": "P value for difference 0.11",
+          "supports": "0.11",
+          "sentence_id": 183,
+          "source": "paper.pdf",
+          "page": 7,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "In a model adjusted for sex and self-reported family history of diabetes, the C statistic was modest without the genotype score (0.595) and did not improve significantly with the score.",
+          "supports": "contexto",
+          "sentence_id": 142,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C8",
+      "claim": "Conclusions A genotype score based on 18 risk alleles predicted new cases of diabetes in the community but provided only a slightly better prediction of risk than knowledge of common risk factors alone.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 28,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "media",
+      "reason": "Los 1 valores del claim se reproducen en tablas/resultados del paper. Atención: hay una fe de erratas relacionada.",
+      "evidence": [
+        {
+          "kind": "table",
+          "loc": "paper.pdf p.2, tabla PDF 1 fila 7, columna 'col2'",
+          "quote": "Self-reported family history of diabetes (%) 17.9 col2 → 18",
+          "supports": "18",
+          "source": "paper.pdf",
+          "page": 2,
+          "file": "paper.pdf p.2, tabla PDF 1",
+          "row": 7,
+          "col": "col2",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Front",
+          "quote": "We used this framework to test the ability of a panel of 18 single-nucleotide polymorphisms (SNPs) that are known to have associations with the risk of diabetes to predict new cases of type 2 diabetes in a large, prospectively examined, community-based cohort.",
+          "supports": "18",
+          "sentence_id": 38,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.11, Discussion",
+          "quote": "In summary, a genotype score based on 18 risk alleles predicted new cases of diabetes in the community but did not result in a substantially better prediction of risk than the knowledge of common phenotypic risk factors alone.",
+          "supports": "contexto",
+          "sentence_id": 250,
+          "source": "paper.pdf",
+          "page": 11,
+          "guard": "verificada"
+        },
+        {
+          "kind": "correction",
+          "loc": "supplements/correction.pdf p.1, Front",
+          "quote": "Genotype Score in Addition to Common Risk Factors for Prediction of Type 2 Diabetes",
+          "supports": "fe de erratas",
+          "sentence_id": 260,
+          "source": "supplements/correction.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "correction",
+          "loc": "supplements/correction.pdf p.1, Front",
+          "quote": "Genotype Score in Addition to Common Risk Factors for Prediction",
+          "supports": "fe de erratas",
+          "sentence_id": 261,
+          "source": "supplements/correction.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C9",
+      "claim": "In a community-based sample followed for 28 years, we found that a genotype score for type 2 diabetes, based on 18 loci, was associated with a very modest but significant 12% increase in the relative risk of diabetes per risk allele.",
+      "loc": "paper.pdf p.10, Discussion",
+      "sentence_id": 216,
+      "source": "paper.pdf",
+      "page": 10,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "media",
+      "reason": "Los 3 valores del claim se reproducen en tablas/resultados del paper. Atención: hay una fe de erratas relacionada.",
+      "evidence": [
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Results There were 255 new cases of diabetes during 28 years of follow-up.",
+          "supports": "28",
+          "sentence_id": 21,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "table",
+          "loc": "paper.pdf p.2, tabla PDF 1 fila 7, columna 'col2'",
+          "quote": "Self-reported family history of diabetes (%) 17.9 col2 → 18",
+          "supports": "18",
+          "source": "paper.pdf",
+          "page": 2,
+          "file": "paper.pdf p.2, tabla PDF 1",
+          "row": 7,
+          "col": "col2",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Methods We genotyped single-nucleotide polymorphisms (SNPs) at 18 loci associated with diabetes in 2377 participants of the Framingham Offspring Study.",
+          "supports": "18",
+          "sentence_id": 19,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.5, Results",
+          "quote": "The C statistic for the sexadjusted model was low (0.534) but improved significantly with the addition of the genotype score (0.581, P = 0.01), and the relative risk for diabetes increased by 12% per risk allele.",
+          "supports": "12%",
+          "sentence_id": 141,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.11, Discussion",
+          "quote": "There were few significant associations between individual risk alleles and diabetes in the Framingham Offspring Study cohort, but this finding was expect­ ed, given that alleles of small effect were tested in a community-based sample of modest size, and the aggregate set of 18 SNPs was predictive o",
+          "supports": "contexto",
+          "sentence_id": 245,
+          "source": "paper.pdf",
+          "page": 11,
+          "guard": "verificada"
+        },
+        {
+          "kind": "correction",
+          "loc": "supplements/correction.pdf p.1, Front",
+          "quote": "Genotype Score in Addition to Common Risk Factors for Prediction of Type 2 Diabetes",
+          "supports": "fe de erratas",
+          "sentence_id": 260,
+          "source": "supplements/correction.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C10",
+      "claim": "Our data extend these studies to show that individual per-allele effects are small; that people with more risk alleles are at greater risk than those with fewer, no matter how many or which genes are considered; that groups with an apparently greatly increased genetic risk can be identified but are not commonly found; and that the marginal ability of genotype scores to discriminate risk is small, with minimal effect after consideration of even a few common risk factors.",
+      "loc": "paper.pdf p.10, Discussion",
+      "sentence_id": 230,
+      "source": "paper.pdf",
+      "page": 10,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.11, Discussion",
+          "quote": "It is possible that the addition of rare risk alleles with large effects, or a much larger number of common risk alleles with small individual effects, could improve discrimination.36 Indeed, as many as 500 loci may underlie the genetic risk of type 2 diabetes.16 Also, we did not study interactions ",
+          "supports": "contexto",
+          "sentence_id": 242,
+          "source": "paper.pdf",
+          "page": 11,
+          "guard": "verificada"
+        },
+        {
+          "kind": "correction",
+          "loc": "supplements/correction.pdf p.1, Front",
+          "quote": "Genotype Score in Addition to Common Risk Factors for Prediction of Type 2 Diabetes",
+          "supports": "fe de erratas",
+          "sentence_id": 260,
+          "source": "supplements/correction.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "correction",
+          "loc": "supplements/correction.pdf p.1, Front",
+          "quote": "Genotype Score in Addition to Common Risk Factors for Prediction",
+          "supports": "fe de erratas",
+          "sentence_id": 261,
+          "source": "supplements/correction.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "data_code_check": {
+    "verified": [
+      "data/table_3_model_discrimination.csv: 'c_statistic_without_score' está dentro de su IC [ci95_lower_without_score, ci95_upper_without_score] en todas las filas",
+      "data/table_3_model_discrimination.csv: 'c_statistic_with_score' está dentro de su IC [ci95_lower_with_score, ci95_upper_with_score] en todas las filas",
+      "data/table_3_model_discrimination.csv: todos los p-valores de 'p_value_for_difference' están en [0,1]",
+      "paper.pdf p.6, Results: 2.6 está dentro de su IC 95% [1.68, 4.02]",
+      "paper.pdf p.7, Results: 1.91 está dentro de su IC 95% [1.44, 2.55]",
+      "paper.pdf p.7, Results: 1.82 está dentro de su IC 95% [1.37, 2.43]",
+      "5 figuras/tablas indexadas con su leyenda y página; 5 citadas en el texto"
+    ],
+    "failed": [],
+    "not_run": [],
+    "files": [
+      {
+        "file": "data/figure_1b_diabetes_incidence_counts.csv",
+        "status": "leído",
+        "detail": "1 hoja(s), 3 filas"
+      },
+      {
+        "file": "data/table_3_model_discrimination.csv",
+        "status": "leído",
+        "detail": "1 hoja(s), 3 filas"
+      }
+    ],
+    "reanalysis": [
+      "data/figure_1b_diabetes_incidence_counts.csv: tasas 6.8%, 10.8%, 16.9%; homogeneidad χ²(2) = 20.60, p = 3.4e-05; tendencia (Cochran-Armitage) z = 4.48, p = 7.5e-06"
+    ],
+    "pdf_tables": [
+      {
+        "where": "paper.pdf p.2, tabla PDF 1",
+        "rows": 12,
+        "cols": 4,
+        "bbox": [
+          62.4,
+          383.6,
+          466.6,
+          590.9
+        ]
+      },
+      {
+        "where": "paper.pdf p.3, tabla PDF 2",
+        "rows": 20,
+        "cols": 8,
+        "bbox": [
+          31.4,
+          254.4,
+          504.6,
+          639.6
+        ]
+      },
+      {
+        "where": "paper.pdf p.7, tabla PDF 3",
+        "rows": 31,
+        "cols": 3,
+        "bbox": [
+          100.4,
+          136.9,
+          504.4,
+          646.3
+        ]
+      },
+      {
+        "where": "paper.pdf p.8, tabla PDF 4",
+        "rows": 36,
+        "cols": 3,
+        "bbox": [
+          62.4,
+          55.4,
+          466.4,
+          611.6
+        ]
+      },
+      {
+        "where": "paper.pdf p.9, tabla PDF 5",
+        "rows": 39,
+        "cols": 5,
+        "bbox": [
+          100.4,
+          55.4,
+          504.6,
+          601.2
+        ]
+      }
+    ]
+  },
+  "reporting_gaps": {
+    "documented_problems": [
+      {
+        "type": "Fe de erratas publicada",
+        "severity": "media",
+        "where": "supplements/correction.pdf p.1, Front",
+        "source": "supplements/correction.pdf",
+        "page": 1,
+        "sentence_text": "Value column head should be deleted, and in the data for rs864745,",
+        "detail": "Value column head should be deleted, and in the data for rs864745,",
+        "quote": ""
+      }
+    ],
+    "missing_information": [
+      "No se proporcionó código de análisis.",
+      "El texto cita Tabla 7 (p. 10), pero no se encontró su leyenda en el PDF: puede estar como imagen o en un suplemento no incluido."
+    ]
+  },
+  "questions": [
+    "¿Qué resultados cambian con la corrección publicada (supplements/correction.pdf p.1, Front) y afectan las conclusiones principales?",
+    "Para el claim C1 (“We tested the hypothesis that knowledge of these loci allows better prediction of risk tha…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "Para el claim C3 (“We created a genotype score from the number of risk alleles and used logistic regression t…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "Para el claim C5 (“The sex-adjusted odds ratio for diabetes was 1.12 per risk allele (95% confidence interval…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "¿Pueden publicar el código del análisis para permitir la reproducción completa?"
+  ],
+  "recommendation": {
+    "decision": "Minor revision",
+    "confidence": "Alta",
+    "reason": "6 claims verificados, 0 contradichos y 4 no evaluables de 10; 0 problemas de severidad alta; hay fe de erratas. La confianza refleja qué fracción de los claims se pudo comprobar con evidencia (60%)."
+  },
+  "datasets": [
+    {
+      "kind": "Recurso nombrado",
+      "id": "Framingham",
+      "url": "",
+      "where": "paper.pdf p.1, Front"
+    },
+    {
+      "kind": "dbGaP",
+      "id": "phs000007.v36.p17",
+      "url": "https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs000007.v36.p17",
+      "where": "README.md"
+    }
+  ],
+  "citation_guard": {
+    "checked": 49,
+    "dropped": 0,
+    "kept": 49
+  },
+  "crossref": null,
+  "figures": [
+    {
+      "label": "Figura 1",
+      "page": 6,
+      "source": "paper.pdf",
+      "caption": "Figure 1. Distribution of Genotype Score and Cumulative Incidence of Type 2 Diabetes According to Genotype Score among Participants in the Framingham Offspring Study.",
+      "bbox": [
+        68.4,
+        60.3,
+        257.1,
+        89.3
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 3
+    },
+    {
+      "label": "Tabla 1",
+      "page": 2,
+      "source": "paper.pdf",
+      "caption": "Table 1. Characteristics of Participants in the Framingham Offspring Study at the Baseline of Each of Three Examination Periods in the Pooled Analysis.*",
+      "bbox": [
+        68.4,
+        388.6,
+        460.0,
+        407.6
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 1
+    },
+    {
+      "label": "Tabla 2",
+      "page": 3,
+      "source": "paper.pdf",
+      "caption": "Table 2. Genetic Loci, Genotype Frequencies, and Individual Associations with Diabetes among Participants in the Framingham Offspring Study for 18 Single-Nucleotide Polymorphisms (SNPs) Associated with Type 2 Diabetes in Previous Studies.*",
+      "bbox": [
+        37.4,
+        259.3,
+        492.5,
+        278.3
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 1
+    },
+    {
+      "label": "Tabla 3",
+      "page": 7,
+      "source": "paper.pdf",
+      "caption": "Table 3. Risk of Incident Type 2 Diabetes Associated with Genotype Score, Family History of Diabetes, and Phenotypic Risk Factors for Diabetes.*",
+      "bbox": [
+        106.4,
+        141.8,
+        496.1,
+        160.8
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 1
+    },
+    {
+      "label": "Tabla 4",
+      "page": 9,
+      "source": "paper.pdf",
+      "caption": "Table 4. Reclassification of Risk According to the Genotype Score for Subjects in Whom Diabetes Developed and for Those in Whom Diabetes Did Not Develop.*",
+      "bbox": [
+        106.4,
+        60.3,
+        464.5,
+        79.3
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 2
+    }
+  ],
+  "run": {
+    "seconds": 2.54,
+    "cost_usd": 0.0,
+    "llm_calls": 0,
+    "sentences": 271,
+    "data_cells_indexed": 33,
+    "recalculated_values": 43,
+    "seconds_with_annotated_pdf": 3.11
+  },
+  "annotated": [
+    {
+      "source": "paper.pdf",
+      "pages": [
+        {
+          "n": 1,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C1",
+              "ref": "C1",
+              "title": "C1 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  228.5,
+                  284.5,
+                  507.9,
+                  296.6
+                ],
+                [
+                  169.0,
+                  296.5,
+                  480.5,
+                  308.6
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C2",
+              "ref": "C2",
+              "title": "C2 · Verificado",
+              "text": "Los 2 valores del claim se reproducen en tablas/resultados del paper.",
+              "rects": [
+                [
+                  169.0,
+                  320.7,
+                  206.9,
+                  331.0
+                ],
+                [
+                  169.0,
+                  332.5,
+                  508.0,
+                  344.6
+                ],
+                [
+                  169.0,
+                  344.5,
+                  447.4,
+                  356.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C2",
+              "label": "",
+              "title": "2377 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  218.5,
+                  344.5,
+                  238.0,
+                  356.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C2",
+              "label": "",
+              "title": "18 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  410.5,
+                  332.5,
+                  420.3,
+                  344.6
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C3",
+              "ref": "C3",
+              "title": "C3 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  451.1,
+                  344.5,
+                  508.0,
+                  356.6
+                ],
+                [
+                  169.0,
+                  356.5,
+                  505.0,
+                  368.6
+                ],
+                [
+                  169.0,
+                  368.5,
+                  508.0,
+                  380.6
+                ],
+                [
+                  169.0,
+                  380.5,
+                  477.4,
+                  392.6
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C4",
+              "ref": "C4",
+              "title": "C4 · Verificado",
+              "text": "Los 5 valores del claim se reproducen en tablas/resultados del paper.",
+              "rects": [
+                [
+                  440.0,
+                  416.5,
+                  508.1,
+                  428.6
+                ],
+                [
+                  169.0,
+                  428.5,
+                  508.0,
+                  440.6
+                ],
+                [
+                  169.0,
+                  440.5,
+                  436.8,
+                  452.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C4",
+              "label": "",
+              "title": "0.001 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  410.2,
+                  440.5,
+                  431.9,
+                  452.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C4",
+              "label": "",
+              "title": "17.7 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  256.5,
+                  428.5,
+                  272.4,
+                  440.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C4",
+              "label": "",
+              "title": "17.1 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  169.0,
+                  440.5,
+                  184.6,
+                  452.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C4",
+              "label": "",
+              "title": "2.7 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  277.5,
+                  428.5,
+                  289.8,
+                  440.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C4",
+              "label": "",
+              "title": "2.6 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  189.9,
+                  440.5,
+                  202.2,
+                  452.6
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C5",
+              "ref": "C5",
+              "title": "C5 · No evaluable",
+              "text": "1/4 valores encontrados; sin evidencia para: 1.12, 1.07, 1.17.",
+              "rects": [
+                [
+                  439.4,
+                  440.5,
+                  508.0,
+                  452.6
+                ],
+                [
+                  169.0,
+                  452.5,
+                  505.1,
+                  464.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C5",
+              "label": "",
+              "title": "95% · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  354.0,
+                  452.5,
+                  363.7,
+                  464.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "na",
+              "ref": "C5",
+              "label": "",
+              "title": "1 · sin evidencia",
+              "text": "",
+              "rects": [
+                [
+                  256.5,
+                  428.5,
+                  261.6,
+                  440.6
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C6",
+              "ref": "C6",
+              "title": "C6 · Verificado",
+              "text": "Los 3 valores del claim se reproducen desde los datos/recálculo.",
+              "rects": [
+                [
+                  169.0,
+                  464.5,
+                  462.7,
+                  476.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C6",
+              "label": "",
+              "title": "0.534 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  253.7,
+                  464.5,
+                  276.0,
+                  476.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C6",
+              "label": "",
+              "title": "0.581 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  418.2,
+                  464.5,
+                  440.4,
+                  476.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C6",
+              "label": "",
+              "title": "0.01 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  185.1,
+                  476.5,
+                  202.1,
+                  488.6
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C7",
+              "ref": "C7",
+              "title": "C7 · Verificado",
+              "text": "Los 3 valores del claim se reproducen desde los datos/recálculo.",
+              "rects": [
+                [
+                  210.2,
+                  476.5,
+                  505.0,
+                  488.6
+                ],
+                [
+                  169.0,
+                  488.5,
+                  462.2,
+                  500.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C7",
+              "label": "",
+              "title": "0.595 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  252.6,
+                  488.5,
+                  274.3,
+                  500.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C7",
+              "label": "",
+              "title": "0.615 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  417.8,
+                  488.5,
+                  439.6,
+                  500.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C7",
+              "label": "",
+              "title": "0.11 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  185.1,
+                  500.5,
+                  202.0,
+                  512.6
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C8",
+              "ref": "C8",
+              "title": "C8 · Verificado",
+              "text": "Los 1 valores del claim se reproducen en tablas/resultados del paper. Atención: hay una fe de erratas relacionada.",
+              "rects": [
+                [
+                  169.0,
+                  572.7,
+                  224.1,
+                  583.0
+                ],
+                [
+                  169.0,
+                  584.5,
+                  508.0,
+                  596.6
+                ],
+                [
+                  169.0,
+                  596.5,
+                  508.0,
+                  608.6
+                ],
+                [
+                  169.0,
+                  608.5,
+                  280.8,
+                  620.6
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C8",
+              "label": "",
+              "title": "18 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  284.4,
+                  584.5,
+                  294.2,
+                  596.6
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C9",
+              "ref": "C9",
+              "title": "Evidencia de C9 · respalda 28",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  169.0,
+                  404.7,
+                  200.8,
+                  415.0
+                ],
+                [
+                  169.0,
+                  416.5,
+                  437.8,
+                  428.6
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C9",
+              "ref": "C9",
+              "title": "Evidencia de C9 · respalda 18",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  169.0,
+                  320.7,
+                  206.9,
+                  331.0
+                ],
+                [
+                  169.0,
+                  332.5,
+                  508.0,
+                  344.6
+                ],
+                [
+                  169.0,
+                  344.5,
+                  447.4,
+                  356.6
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1",
+              "text": "paper.pdf p.2, Front",
+              "rects": [
+                [
+                  74.0,
+                  280.8,
+                  263.0,
+                  293.0
+                ],
+                [
+                  62.0,
+                  292.8,
+                  260.0,
+                  305.0
+                ],
+                [
+                  62.0,
+                  304.8,
+                  110.1,
+                  317.0
+                ],
+                [
+                  91.7,
+                  316.8,
+                  260.0,
+                  329.0
+                ],
+                [
+                  62.0,
+                  328.8,
+                  263.0,
+                  341.0
+                ],
+                [
+                  62.0,
+                  340.8,
+                  263.0,
+                  353.0
+                ],
+                [
+                  62.0,
+                  352.8,
+                  116.2,
+                  365.0
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 18",
+              "text": "paper.pdf p.2, tabla PDF 1 fila 7, columna 'col2'",
+              "rects": [
+                [
+                  229.3,
+                  352.7,
+                  236.2,
+                  360.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 18",
+              "text": "paper.pdf p.2, Front",
+              "rects": [
+                [
+                  299.7,
+                  196.9,
+                  470.0,
+                  209.1
+                ],
+                [
+                  269.0,
+                  208.9,
+                  470.0,
+                  221.1
+                ],
+                [
+                  269.0,
+                  220.9,
+                  470.0,
+                  233.1
+                ],
+                [
+                  269.0,
+                  232.9,
+                  470.0,
+                  245.1
+                ],
+                [
+                  269.0,
+                  244.9,
+                  467.0,
+                  257.1
+                ],
+                [
+                  269.0,
+                  256.9,
+                  353.5,
+                  269.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 2377",
+              "text": "paper.pdf p.2, Methods",
+              "rects": [
+                [
+                  62.0,
+                  595.3,
+                  460.5,
+                  604.3
+                ],
+                [
+                  68.0,
+                  604.3,
+                  427.7,
+                  613.3
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C8",
+              "ref": "C8",
+              "title": "Evidencia de C8 · respalda 18",
+              "text": "paper.pdf p.2, tabla PDF 1 fila 7, columna 'col2'",
+              "rects": [
+                [
+                  229.3,
+                  352.7,
+                  236.2,
+                  360.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C8",
+              "ref": "C8",
+              "title": "Evidencia de C8 · respalda 18",
+              "text": "paper.pdf p.2, Front",
+              "rects": [
+                [
+                  299.7,
+                  196.9,
+                  470.0,
+                  209.1
+                ],
+                [
+                  269.0,
+                  208.9,
+                  470.0,
+                  221.1
+                ],
+                [
+                  269.0,
+                  220.9,
+                  470.0,
+                  233.1
+                ],
+                [
+                  269.0,
+                  232.9,
+                  470.0,
+                  245.1
+                ],
+                [
+                  269.0,
+                  244.9,
+                  467.0,
+                  257.1
+                ],
+                [
+                  269.0,
+                  256.9,
+                  353.5,
+                  269.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C9",
+              "ref": "C9",
+              "title": "Evidencia de C9 · respalda 18",
+              "text": "paper.pdf p.2, tabla PDF 1 fila 7, columna 'col2'",
+              "rects": [
+                [
+                  229.3,
+                  352.7,
+                  236.2,
+                  360.8
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2",
+              "text": "paper.pdf p.3, Table 2",
+              "rects": [
+                [
+                  65.0,
+                  259.3,
+                  492.5,
+                  268.3
+                ],
+                [
+                  37.4,
+                  269.3,
+                  396.2,
+                  278.3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": []
+        },
+        {
+          "n": 5,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3",
+              "text": "paper.pdf p.5, Methods",
+              "rects": [
+                [
+                  100.0,
+                  148.7,
+                  298.0,
+                  160.9
+                ],
+                [
+                  100.0,
+                  160.7,
+                  298.0,
+                  172.9
+                ],
+                [
+                  100.0,
+                  172.7,
+                  301.0,
+                  184.9
+                ],
+                [
+                  100.0,
+                  184.7,
+                  301.0,
+                  196.9
+                ],
+                [
+                  100.0,
+                  196.7,
+                  149.6,
+                  208.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4 · respalda 17.7",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  401.2,
+                  352.9,
+                  508.0,
+                  365.1
+                ],
+                [
+                  307.0,
+                  364.9,
+                  505.0,
+                  377.1
+                ],
+                [
+                  307.0,
+                  376.9,
+                  499.4,
+                  389.1
+                ],
+                [
+                  307.0,
+                  388.9,
+                  508.0,
+                  401.1
+                ],
+                [
+                  307.0,
+                  400.9,
+                  505.0,
+                  413.1
+                ],
+                [
+                  307.0,
+                  412.9,
+                  508.0,
+                  425.1
+                ],
+                [
+                  307.0,
+                  424.9,
+                  474.8,
+                  437.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4 · respalda 2.7",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  401.2,
+                  352.9,
+                  508.0,
+                  365.1
+                ],
+                [
+                  307.0,
+                  364.9,
+                  505.0,
+                  377.1
+                ],
+                [
+                  307.0,
+                  376.9,
+                  499.4,
+                  389.1
+                ],
+                [
+                  307.0,
+                  388.9,
+                  508.0,
+                  401.1
+                ],
+                [
+                  307.0,
+                  400.9,
+                  505.0,
+                  413.1
+                ],
+                [
+                  307.0,
+                  412.9,
+                  508.0,
+                  425.1
+                ],
+                [
+                  307.0,
+                  424.9,
+                  474.8,
+                  437.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4 · respalda 17.1",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  401.2,
+                  352.9,
+                  508.0,
+                  365.1
+                ],
+                [
+                  307.0,
+                  364.9,
+                  505.0,
+                  377.1
+                ],
+                [
+                  307.0,
+                  376.9,
+                  499.4,
+                  389.1
+                ],
+                [
+                  307.0,
+                  388.9,
+                  508.0,
+                  401.1
+                ],
+                [
+                  307.0,
+                  400.9,
+                  505.0,
+                  413.1
+                ],
+                [
+                  307.0,
+                  412.9,
+                  508.0,
+                  425.1
+                ],
+                [
+                  307.0,
+                  424.9,
+                  474.8,
+                  437.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4 · respalda 2.6",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  401.2,
+                  352.9,
+                  508.0,
+                  365.1
+                ],
+                [
+                  307.0,
+                  364.9,
+                  505.0,
+                  377.1
+                ],
+                [
+                  307.0,
+                  376.9,
+                  499.4,
+                  389.1
+                ],
+                [
+                  307.0,
+                  388.9,
+                  508.0,
+                  401.1
+                ],
+                [
+                  307.0,
+                  400.9,
+                  505.0,
+                  413.1
+                ],
+                [
+                  307.0,
+                  412.9,
+                  508.0,
+                  425.1
+                ],
+                [
+                  307.0,
+                  424.9,
+                  474.8,
+                  437.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4 · respalda 0.001",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  401.2,
+                  352.9,
+                  508.0,
+                  365.1
+                ],
+                [
+                  307.0,
+                  364.9,
+                  505.0,
+                  377.1
+                ],
+                [
+                  307.0,
+                  376.9,
+                  499.4,
+                  389.1
+                ],
+                [
+                  307.0,
+                  388.9,
+                  508.0,
+                  401.1
+                ],
+                [
+                  307.0,
+                  400.9,
+                  505.0,
+                  413.1
+                ],
+                [
+                  307.0,
+                  412.9,
+                  508.0,
+                  425.1
+                ],
+                [
+                  307.0,
+                  424.9,
+                  474.8,
+                  437.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C5",
+              "ref": "C5",
+              "title": "Evidencia de C5 · respalda 95%",
+              "text": "paper.pdf p.5, Methods",
+              "rects": [
+                [
+                  112.0,
+                  532.7,
+                  301.0,
+                  544.9
+                ],
+                [
+                  100.0,
+                  544.7,
+                  301.0,
+                  556.9
+                ],
+                [
+                  100.0,
+                  556.7,
+                  298.0,
+                  568.9
+                ],
+                [
+                  100.0,
+                  568.7,
+                  140.7,
+                  580.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C6",
+              "ref": "C6",
+              "title": "Evidencia de C6 · respalda 0.534",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  396.5,
+                  544.9,
+                  505.0,
+                  557.1
+                ],
+                [
+                  307.0,
+                  556.9,
+                  508.0,
+                  569.1
+                ],
+                [
+                  307.0,
+                  568.9,
+                  459.7,
+                  581.1
+                ],
+                [
+                  403.7,
+                  580.9,
+                  508.0,
+                  593.1
+                ],
+                [
+                  307.0,
+                  592.9,
+                  484.2,
+                  605.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C6",
+              "ref": "C6",
+              "title": "Evidencia de C6 · respalda 0.581",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  396.5,
+                  544.9,
+                  505.0,
+                  557.1
+                ],
+                [
+                  307.0,
+                  556.9,
+                  508.0,
+                  569.1
+                ],
+                [
+                  307.0,
+                  568.9,
+                  459.7,
+                  581.1
+                ],
+                [
+                  403.7,
+                  580.9,
+                  508.0,
+                  593.1
+                ],
+                [
+                  307.0,
+                  592.9,
+                  484.2,
+                  605.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C6",
+              "ref": "C6",
+              "title": "Evidencia de C6 · respalda 0.01",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  396.5,
+                  544.9,
+                  505.0,
+                  557.1
+                ],
+                [
+                  307.0,
+                  556.9,
+                  508.0,
+                  569.1
+                ],
+                [
+                  307.0,
+                  568.9,
+                  459.7,
+                  581.1
+                ],
+                [
+                  403.7,
+                  580.9,
+                  508.0,
+                  593.1
+                ],
+                [
+                  307.0,
+                  592.9,
+                  484.2,
+                  605.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C6",
+              "ref": "C6",
+              "title": "Evidencia de C6",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  396.5,
+                  544.9,
+                  505.0,
+                  557.1
+                ],
+                [
+                  307.0,
+                  556.9,
+                  508.0,
+                  569.1
+                ],
+                [
+                  307.0,
+                  568.9,
+                  459.7,
+                  581.1
+                ],
+                [
+                  403.7,
+                  580.9,
+                  508.0,
+                  593.1
+                ],
+                [
+                  307.0,
+                  592.9,
+                  484.2,
+                  605.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C7",
+              "ref": "C7",
+              "title": "Evidencia de C7 · respalda 0.595",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  488.0,
+                  592.9,
+                  508.0,
+                  605.1
+                ],
+                [
+                  307.0,
+                  604.9,
+                  401.6,
+                  617.1
+                ],
+                [
+                  392.4,
+                  616.9,
+                  508.0,
+                  629.1
+                ],
+                [
+                  307.0,
+                  628.9,
+                  508.0,
+                  641.1
+                ],
+                [
+                  307.0,
+                  640.9,
+                  457.6,
+                  653.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C7",
+              "ref": "C7",
+              "title": "Evidencia de C7",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  488.0,
+                  592.9,
+                  508.0,
+                  605.1
+                ],
+                [
+                  307.0,
+                  604.9,
+                  401.6,
+                  617.1
+                ],
+                [
+                  392.4,
+                  616.9,
+                  508.0,
+                  629.1
+                ],
+                [
+                  307.0,
+                  628.9,
+                  508.0,
+                  641.1
+                ],
+                [
+                  307.0,
+                  640.9,
+                  457.6,
+                  653.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C9",
+              "ref": "C9",
+              "title": "Evidencia de C9 · respalda 12%",
+              "text": "paper.pdf p.5, Results",
+              "rects": [
+                [
+                  396.5,
+                  544.9,
+                  505.0,
+                  557.1
+                ],
+                [
+                  307.0,
+                  556.9,
+                  508.0,
+                  569.1
+                ],
+                [
+                  307.0,
+                  568.9,
+                  459.7,
+                  581.1
+                ],
+                [
+                  403.7,
+                  580.9,
+                  508.0,
+                  593.1
+                ],
+                [
+                  307.0,
+                  592.9,
+                  484.2,
+                  605.1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C5",
+              "ref": "C5",
+              "title": "Evidencia de C5",
+              "text": "paper.pdf p.6, Results",
+              "rects": [
+                [
+                  312.1,
+                  532.9,
+                  470.0,
+                  545.1
+                ],
+                [
+                  269.0,
+                  544.9,
+                  467.0,
+                  557.1
+                ],
+                [
+                  269.0,
+                  556.9,
+                  467.0,
+                  569.1
+                ],
+                [
+                  269.0,
+                  568.9,
+                  470.0,
+                  581.1
+                ],
+                [
+                  269.0,
+                  580.9,
+                  470.0,
+                  593.1
+                ],
+                [
+                  269.0,
+                  592.9,
+                  467.0,
+                  605.1
+                ],
+                [
+                  269.0,
+                  604.9,
+                  341.0,
+                  617.1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C7",
+              "ref": "C7",
+              "title": "Evidencia de C7 · respalda 0.11",
+              "text": "paper.pdf p.7, Results",
+              "rects": [
+                [
+                  118.4,
+                  587.9,
+                  187.7,
+                  596.9
+                ],
+                [
+                  421.2,
+                  587.9,
+                  435.2,
+                  596.9
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": []
+        },
+        {
+          "n": 9,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4",
+              "text": "paper.pdf p.9, Table 4",
+              "rects": [
+                [
+                  134.0,
+                  60.3,
+                  464.5,
+                  69.3
+                ],
+                [
+                  106.4,
+                  70.3,
+                  278.3,
+                  79.3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 10,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C9",
+              "ref": "C9",
+              "title": "C9 · Verificado",
+              "text": "Los 3 valores del claim se reproducen en tablas/resultados del paper. Atención: hay una fe de erratas relacionada.",
+              "rects": [
+                [
+                  62.0,
+                  148.9,
+                  263.0,
+                  161.1
+                ],
+                [
+                  62.0,
+                  160.9,
+                  263.1,
+                  173.1
+                ],
+                [
+                  62.0,
+                  172.9,
+                  263.0,
+                  185.1
+                ],
+                [
+                  62.0,
+                  184.9,
+                  263.0,
+                  197.1
+                ],
+                [
+                  62.0,
+                  196.9,
+                  227.2,
+                  209.1
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C9",
+              "label": "",
+              "title": "12% · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  177.8,
+                  184.9,
+                  187.9,
+                  197.1
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C9",
+              "label": "",
+              "title": "28 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  249.9,
+                  148.9,
+                  260.0,
+                  161.1
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C9",
+              "label": "",
+              "title": "18 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  139.9,
+                  172.9,
+                  149.7,
+                  185.1
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C10",
+              "ref": "C10",
+              "title": "C10 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  353.9,
+                  496.9,
+                  467.0,
+                  509.1
+                ],
+                [
+                  269.0,
+                  508.9,
+                  462.7,
+                  521.1
+                ],
+                [
+                  269.0,
+                  520.9,
+                  470.0,
+                  533.1
+                ],
+                [
+                  269.0,
+                  532.9,
+                  467.0,
+                  545.1
+                ],
+                [
+                  269.0,
+                  544.9,
+                  470.0,
+                  557.1
+                ],
+                [
+                  269.0,
+                  556.9,
+                  470.0,
+                  569.1
+                ],
+                [
+                  269.0,
+                  568.9,
+                  470.0,
+                  581.1
+                ],
+                [
+                  269.0,
+                  580.9,
+                  470.1,
+                  593.1
+                ],
+                [
+                  269.0,
+                  592.9,
+                  470.0,
+                  605.1
+                ],
+                [
+                  269.0,
+                  604.9,
+                  470.0,
+                  617.1
+                ],
+                [
+                  269.0,
+                  616.9,
+                  299.4,
+                  629.1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C8",
+              "ref": "C8",
+              "title": "Evidencia de C8",
+              "text": "paper.pdf p.11, Discussion",
+              "rects": [
+                [
+                  319.0,
+                  256.9,
+                  508.0,
+                  269.1
+                ],
+                [
+                  307.0,
+                  268.9,
+                  508.0,
+                  281.1
+                ],
+                [
+                  307.0,
+                  280.9,
+                  508.0,
+                  293.1
+                ],
+                [
+                  307.0,
+                  292.9,
+                  508.0,
+                  305.1
+                ],
+                [
+                  307.0,
+                  304.9,
+                  464.7,
+                  317.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C9",
+              "ref": "C9",
+              "title": "Evidencia de C9",
+              "text": "paper.pdf p.11, Discussion",
+              "rects": [
+                [
+                  248.0,
+                  424.9,
+                  301.0,
+                  437.1
+                ],
+                [
+                  100.0,
+                  436.9,
+                  301.0,
+                  449.1
+                ],
+                [
+                  100.0,
+                  448.9,
+                  298.0,
+                  461.1
+                ],
+                [
+                  100.0,
+                  460.9,
+                  195.1,
+                  473.1
+                ],
+                [
+                  131.7,
+                  472.9,
+                  301.0,
+                  485.1
+                ],
+                [
+                  100.0,
+                  484.9,
+                  301.0,
+                  497.1
+                ],
+                [
+                  100.0,
+                  496.9,
+                  301.0,
+                  509.1
+                ],
+                [
+                  100.0,
+                  508.9,
+                  105.2,
+                  521.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C10",
+              "ref": "C10",
+              "title": "Evidencia de C10",
+              "text": "paper.pdf p.11, Discussion",
+              "rects": [
+                [
+                  185.9,
+                  268.9,
+                  298.0,
+                  281.1
+                ],
+                [
+                  100.0,
+                  280.9,
+                  301.0,
+                  293.1
+                ],
+                [
+                  100.0,
+                  292.9,
+                  301.0,
+                  305.1
+                ],
+                [
+                  100.0,
+                  304.9,
+                  122.0,
+                  317.1
+                ],
+                [
+                  168.4,
+                  316.9,
+                  298.0,
+                  329.1
+                ],
+                [
+                  100.0,
+                  328.9,
+                  197.0,
+                  341.1
+                ],
+                [
+                  130.6,
+                  340.9,
+                  205.1,
+                  353.1
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 12,
+          "w": 567.0,
+          "h": 756.0,
+          "annots": []
+        }
+      ]
+    },
+    {
+      "source": "supplements/correction.pdf",
+      "pages": [
+        {
+          "n": 1,
+          "w": 612.0,
+          "h": 792.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "corr",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1 · respalda fe de erratas",
+              "text": "supplements/correction.pdf p.1, Front",
+              "rects": [
+                [
+                  72.0,
+                  116.1,
+                  242.3,
+                  128.4
+                ],
+                [
+                  166.4,
+                  128.0,
+                  211.3,
+                  140.4
+                ],
+                [
+                  72.0,
+                  156.5,
+                  207.5,
+                  166.8
+                ],
+                [
+                  99.8,
+                  168.4,
+                  136.4,
+                  178.7
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "corr",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1 · respalda fe de erratas",
+              "text": "supplements/correction.pdf p.1, Front",
+              "rects": [
+                [
+                  72.0,
+                  116.1,
+                  298.3,
+                  128.4
+                ],
+                [
+                  72.0,
+                  128.0,
+                  130.1,
+                  140.4
+                ],
+                [
+                  72.0,
+                  156.5,
+                  299.6,
+                  166.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "corr",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3 · respalda fe de erratas",
+              "text": "supplements/correction.pdf p.1, Front",
+              "rects": [
+                [
+                  72.0,
+                  116.1,
+                  242.3,
+                  128.4
+                ],
+                [
+                  166.4,
+                  128.0,
+                  211.3,
+                  140.4
+                ],
+                [
+                  72.0,
+                  156.5,
+                  207.5,
+                  166.8
+                ],
+                [
+                  99.8,
+                  168.4,
+                  136.4,
+                  178.7
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "corr",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3 · respalda fe de erratas",
+              "text": "supplements/correction.pdf p.1, Front",
+              "rects": [
+                [
+                  72.0,
+                  116.1,
+                  298.3,
+                  128.4
+                ],
+                [
+                  72.0,
+                  128.0,
+                  130.1,
+                  140.4
+                ],
+                [
+                  72.0,
+                  156.5,
+                  299.6,
+                  166.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "corr",
+              "label": "C8",
+              "ref": "C8",
+              "title": "Evidencia de C8 · respalda fe de erratas",
+              "text": "supplements/correction.pdf p.1, Front",
+              "rects": [
+                [
+                  72.0,
+                  116.1,
+                  242.3,
+                  128.4
+                ],
+                [
+                  166.4,
+                  128.0,
+                  211.3,
+                  140.4
+                ],
+                [
+                  72.0,
+                  156.5,
+                  207.5,
+                  166.8
+                ],
+                [
+                  99.8,
+                  168.4,
+                  136.4,
+                  178.7
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "corr",
+              "label": "C8",
+              "ref": "C8",
+              "title": "Evidencia de C8 · respalda fe de erratas",
+              "text": "supplements/correction.pdf p.1, Front",
+              "rects": [
+                [
+                  72.0,
+                  116.1,
+                  298.3,
+                  128.4
+                ],
+                [
+                  72.0,
+                  128.0,
+                  130.1,
+                  140.4
+                ],
+                [
+                  72.0,
+                  156.5,
+                  299.6,
+                  166.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "corr",
+              "label": "C9",
+              "ref": "C9",
+              "title": "Evidencia de C9 · respalda fe de erratas",
+              "text": "supplements/correction.pdf p.1, Front",
+              "rects": [
+                [
+                  72.0,
+                  116.1,
+                  242.3,
+                  128.4
+                ],
+                [
+                  166.4,
+                  128.0,
+                  211.3,
+                  140.4
+                ],
+                [
+                  72.0,
+                  156.5,
+                  207.5,
+                  166.8
+                ],
+                [
+                  99.8,
+                  168.4,
+                  136.4,
+                  178.7
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "corr",
+              "label": "C10",
+              "ref": "C10",
+              "title": "Evidencia de C10 · respalda fe de erratas",
+              "text": "supplements/correction.pdf p.1, Front",
+              "rects": [
+                [
+                  72.0,
+                  116.1,
+                  242.3,
+                  128.4
+                ],
+                [
+                  166.4,
+                  128.0,
+                  211.3,
+                  140.4
+                ],
+                [
+                  72.0,
+                  156.5,
+                  207.5,
+                  166.8
+                ],
+                [
+                  99.8,
+                  168.4,
+                  136.4,
+                  178.7
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "corr",
+              "label": "C10",
+              "ref": "C10",
+              "title": "Evidencia de C10 · respalda fe de erratas",
+              "text": "supplements/correction.pdf p.1, Front",
+              "rects": [
+                [
+                  72.0,
+                  116.1,
+                  298.3,
+                  128.4
+                ],
+                [
+                  72.0,
+                  128.0,
+                  130.1,
+                  140.4
+                ],
+                [
+                  72.0,
+                  156.5,
+                  299.6,
+                  166.8
+                ]
+              ]
+            },
+            {
+              "type": "issue",
+              "tone": "bad",
+              "label": "!",
+              "ref": "issues",
+              "title": "Fe de erratas publicada",
+              "text": "Value column head should be deleted, and in the data for rs864745,",
+              "rects": [
+                [
+                  72.0,
+                  180.4,
+                  299.6,
+                  190.7
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "annotated_pdfs": [
+    "paper_anotado.pdf",
+    "anotado_supplements_correction.pdf"
+  ]
+}
