@@ -1,0 +1,1939 @@
+{
+  "paper_id": "05_Mathys_2019_Alzheimers_Single_Cell",
+  "main_pdf": "paper.pdf",
+  "title": "Single-cell transcriptomic analysis of Alzheimer’s disease",
+  "summary": "Alzheimer’s disease is a pervasive neurodegenerative disorder, the molecular complexity of which remains poorly understood. Here, we analysed 80,660 single-nucleus transcriptomes from the prefrontal cortex of 48 individuals with varying degrees of Alzheimer’s disease pathology. Across six major brain cell types, we identified transcriptionally distinct subpopulations, including those associated with pathology and characterized by regulators of myelination, inflammation, and neuron survival. The strongest disease-associated changes appeared early in pathological progression and were highly cell-type specific, whereas genes upregulated at late stages were common across cell types and primarily involved in the global stress response. Notably, we found that female cells were overrepresented in disease-associated subpopulations, and that transcriptional responses were substantially different between sexes in several cell types, including oligodendrocytes. Overall, myelination-related processes were recurrently perturbed in multiple cell types, suggesting that myelination has a key role in Alzheimer’s disease pathophysiology. Our single-cell transcriptomic resource provides a blueprint for interrogating…",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Here, we analysed 80,660 single-nucleus transcriptomes from the prefrontal cortex of 48 individuals with varying degrees of Alzheimer’s disease pathology.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 5,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "media",
+      "reason": "Los 2 valores del claim se reproducen en tablas/resultados del paper.",
+      "evidence": [
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "With the goal of characterizing the complex cellular changes in AD brain pathology, here we profile 80,660 droplet-based single-nucleus cortical transcriptomes across 48 individuals with varying degrees of AD pathology and including both sexes.",
+          "supports": "80,660",
+          "sentence_id": 17,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "With the goal of characterizing the complex cellular changes in AD brain pathology, here we profile 80,660 droplet-based single-nucleus cortical transcriptomes across 48 individuals with varying degrees of AD pathology and including both sexes.",
+          "supports": "48",
+          "sentence_id": 17,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "With the goal of characterizing the complex cellular changes in AD brain pathology, here we profile 80,660 droplet-based single-nucleus cortical transcriptomes across 48 individuals with varying degrees of AD pathology and including both sexes.",
+          "supports": "contexto",
+          "sentence_id": 17,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C2",
+      "claim": "Across six major brain cell types, we identified transcriptionally distinct subpopulations, including those associated with pathology and characterized by regulators of myelination, inflammation, and neuron survival.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 6,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.5, Front",
+          "quote": "studies on AD pathophysiology focused primarily on neurons and microglia (and bulk RNA is dominated by expression signals of neurons and oligodendrocytes), here we provide pathology-responsive transcriptional signatures across six major cell types-excitatory neurons, inhibitory neurons, astrocytes, ",
+          "supports": "contexto",
+          "sentence_id": 161,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C3",
+      "claim": "With the goal of characterizing the complex cellular changes in AD brain pathology, here we profile 80,660 droplet-based single-nucleus cortical transcriptomes across 48 individuals with varying degrees of AD pathology and including both sexes.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 17,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "media",
+      "reason": "Los 2 valores del claim se reproducen en tablas/resultados del paper.",
+      "evidence": [
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Here, we analysed 80,660 single-nucleus transcriptomes from the prefrontal cortex of 48 individuals with varying degrees of Alzheimer’s disease pathology.",
+          "supports": "80,660",
+          "sentence_id": 5,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Here, we analysed 80,660 single-nucleus transcriptomes from the prefrontal cortex of 48 individuals with varying degrees of Alzheimer’s disease pathology.",
+          "supports": "48",
+          "sentence_id": 5,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Here, we analysed 80,660 single-nucleus transcriptomes from the prefrontal cortex of 48 individuals with varying degrees of Alzheimer’s disease pathology.",
+          "supports": "contexto",
+          "sentence_id": 5,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C4",
+      "claim": "The resulting resource-which is the first, to our knowledge, single-cell view of AD pathology-paints a unique cellular-level view of transcriptional alterations associated with AD pathology, and reveals cell-type-specific and shared gene-expression perturbations, disease-associated cellular subpopulations, and sex-biased transcriptional responses.",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 18,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.5, Front",
+          "quote": "We found that transcriptional alterations seemed to stem from changes in cell state, with certain cell-type subpopulations more readily captured in AD pathology.",
+          "supports": "contexto",
+          "sentence_id": 170,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C5",
+      "claim": "We selected 24 individuals with high levels of β-amyloid and other pathological hallmarks of AD (‘AD-pathology’), and 24 individuals with no or very low β-amyloid burden or other pathologies (‘no-pathology’).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 21,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "alta",
+      "reason": "Los 2 valores del claim se reproducen desde los datos/recálculo.",
+      "evidence": [
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_table_03.xlsx [Nuclei_quality] (recalculado: filas con 'pathology' = 'high-amyloid' → 24)",
+          "quote": "filas con 'pathology' = 'high-amyloid' → 24",
+          "supports": "24",
+          "file": "data/supplementary_table_03.xlsx",
+          "sheet": "Nuclei_quality",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_table_03.xlsx [TableT3_Toupdate] (recalculado: filas con 'amyloid.group' = 'low' → 24)",
+          "quote": "filas con 'amyloid.group' = 'low' → 24",
+          "supports": "24",
+          "file": "data/supplementary_table_03.xlsx",
+          "sheet": "TableT3_Toupdate",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Fig. 1",
+          "quote": "Agreement or disagreement was estimated by deviation from random expectation (z-score) of single-cell DEG average rank scores in the ranked list of genes from bulk differential analysis. g, Differential expression of APOE in microglia (n = 955 cells, 24 AD-pathology individuals; n = 965 cells, 24 no",
+          "supports": "24",
+          "sentence_id": 62,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_table_03.xlsx [Nuclei_quality] (recalculado: filas con 'pathology' = 'high-amyloid' → 24)",
+          "quote": "filas con 'pathology' = 'high-amyloid' → 24",
+          "supports": "24",
+          "file": "data/supplementary_table_03.xlsx",
+          "sheet": "Nuclei_quality",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_table_03.xlsx [TableT3_Toupdate] (recalculado: filas con 'amyloid.group' = 'low' → 24)",
+          "quote": "filas con 'amyloid.group' = 'low' → 24",
+          "supports": "24",
+          "file": "data/supplementary_table_03.xlsx",
+          "sheet": "TableT3_Toupdate",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Fig. 1",
+          "quote": "Agreement or disagreement was estimated by deviation from random expectation (z-score) of single-cell DEG average rank scores in the ranked list of genes from bulk differential analysis. g, Differential expression of APOE in microglia (n = 955 cells, 24 AD-pathology individuals; n = 965 cells, 24 no",
+          "supports": "24",
+          "sentence_id": 62,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.23, Methods",
+          "quote": "Population characteristics We selected 24 individuals with elevated β-amyloid pathology and 24 age-matched control individuals with no or very low βamyloid burden.",
+          "supports": "contexto",
+          "sentence_id": 676,
+          "source": "paper.pdf",
+          "page": 23,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C6",
+      "claim": "We report a total of 80,660 droplet-based single-nucleus RNA-seq (snRNA-seq) profiles (Extended Data Fig. 2a), which are publicly available on the ROSMAP data compendium (see ‘Data availability’).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 24,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "media",
+      "reason": "Los 1 valores del claim se reproducen en tablas/resultados del paper.",
+      "evidence": [
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Here, we analysed 80,660 single-nucleus transcriptomes from the prefrontal cortex of 48 individuals with varying degrees of Alzheimer’s disease pathology.",
+          "supports": "80,660",
+          "sentence_id": 5,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.7, Front",
+          "quote": "Analysis of droplet-based snRNA-seq data.",
+          "supports": "contexto",
+          "sentence_id": 340,
+          "source": "paper.pdf",
+          "page": 7,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C7",
+      "claim": "Cellular diversity of the aged prefrontal cortex To classify the major cell types in the aged cortex, we pre-clustered all cells jointly across the 48 individuals (Extended Data Fig. 2b) to produce 20 transcriptionally distinct pre-clusters with highly consistent expression patterns across individuals (Extended Data Fig. 2c, d).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 25,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "alta",
+      "reason": "Los 2 valores del claim se reproducen desde los datos/recálculo. Atención: hay una fe de erratas relacionada.",
+      "evidence": [
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_table_01.xlsx [S1] (recalculado: número de filas = 48)",
+          "quote": "número de filas = 48",
+          "supports": "48",
+          "file": "data/supplementary_table_01.xlsx",
+          "sheet": "S1",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_table_03.xlsx [TableT3_Toupdate] (recalculado: número de filas = 48)",
+          "quote": "número de filas = 48",
+          "supports": "48",
+          "file": "data/supplementary_table_03.xlsx",
+          "sheet": "TableT3_Toupdate",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Here, we analysed 80,660 single-nucleus transcriptomes from the prefrontal cortex of 48 individuals with varying degrees of Alzheimer’s disease pathology.",
+          "supports": "48",
+          "sentence_id": 5,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_table_04.xlsx [GO enrichment analysis M2] (recalculado: 3/15 en fila 15 'InTerm_InList' = 20.0%)",
+          "quote": "3/15 en fila 15 'InTerm_InList' = 20.0%",
+          "supports": "20",
+          "file": "data/supplementary_table_04.xlsx",
+          "sheet": "GO enrichment analysis M2",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_table_04.xlsx [GO enrichment analysis M2] (recalculado: 3/15 en fila 16 'InTerm_InList' = 20.0%)",
+          "quote": "3/15 en fila 16 'InTerm_InList' = 20.0%",
+          "supports": "20",
+          "file": "data/supplementary_table_04.xlsx",
+          "sheet": "GO enrichment analysis M2",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.7, Front",
+          "quote": "The initial pre- clustering analysis resulted in 20 pre-clusters with a median number of 2,990 cells, ranging from 413 to 15,900 cells, after excluding 2 pre-clusters of 360 and 791 cells that reflected low-quality cells (that is, cells that showed mixed cell-type markers; extreme complexity with ma",
+          "supports": "20",
+          "sentence_id": 370,
+          "source": "paper.pdf",
+          "page": 7,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Across six major brain cell types, we identified transcriptionally distinct subpopulations, including those associated with pathology and characterized by regulators of myelination, inflammation, and neuron survival.",
+          "supports": "contexto",
+          "sentence_id": 6,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        },
+        {
+          "kind": "correction",
+          "loc": "supplements/author_correction.pdf p.1, Front",
+          "quote": "Correction to: Nature https://doi.org/10.1038/s41586-019-1195-2, published online 01 May 2019.",
+          "supports": "fe de erratas",
+          "sentence_id": 699,
+          "source": "supplements/author_correction.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C8",
+      "claim": "We identified and annotated the major cell types of the human brain by interrogating the expression patterns of known marker genes18,21: excitatory neurons (marked by NRGN), inhibitory neurons (GAD1), astrocytes (AQP4), oligodendrocytes (MBP), microglia (CSF1R and CD74), oligodendrocyte progenitor cells (VCAN), endothelial cells (FLT1), and pericytes (AMBP) (Extended Data Fig. 3a, b).",
+      "loc": "paper.pdf p.1, Front",
+      "sentence_id": 26,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "alta",
+      "reason": "Los 1 valores del claim se reproducen desde los datos/recálculo.",
+      "evidence": [
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_table_04.xlsx [Gene-trait correlation modules] (recalculado: mediana de 'col14' = 21)",
+          "quote": "mediana de 'col14' = 21",
+          "supports": "21",
+          "file": "data/supplementary_table_04.xlsx",
+          "sheet": "Gene-trait correlation modules",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/supplementary_table_04.xlsx [GO enrichment analysis M2] (recalculado: 3/14 en fila 14 'InTerm_InList' = 21.4%)",
+          "quote": "3/14 en fila 14 'InTerm_InList' = 21.4%",
+          "supports": "21",
+          "file": "data/supplementary_table_04.xlsx",
+          "sheet": "GO enrichment analysis M2",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.7, Front",
+          "quote": "Markers of human cortical layers and marker genes of cell-type clusters were obtained from ref. 21 and ref. 18, respectively, and microglia cell-state signatures were obtained from previously published studies23,25.",
+          "supports": "21",
+          "sentence_id": 349,
+          "source": "paper.pdf",
+          "page": 7,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.5, Front",
+          "quote": "studies on AD pathophysiology focused primarily on neurons and microglia (and bulk RNA is dominated by expression signals of neurons and oligodendrocytes), here we provide pathology-responsive transcriptional signatures across six major cell types-excitatory neurons, inhibitory neurons, astrocytes, ",
+          "supports": "contexto",
+          "sentence_id": 161,
+          "source": "paper.pdf",
+          "page": 5,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "data_code_check": {
+    "verified": [
+      "data/supplementary_table_02.xlsx [Ex]: todos los p-valores de 'IndModel.adj.pvals' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Ex]: todos los p-valores de 'IndModel.adj.pvals_' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Ex]: todos los p-valores de 'IndModel.adj.pvals__' están en [0,1]",
+      "data/supplementary_table_02.xlsx [In]: todos los p-valores de 'IndModel.adj.pvals' están en [0,1]",
+      "data/supplementary_table_02.xlsx [In]: todos los p-valores de 'IndModel.adj.pvals_' están en [0,1]",
+      "data/supplementary_table_02.xlsx [In]: todos los p-valores de 'IndModel.adj.pvals__' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Ast]: todos los p-valores de 'IndModel.adj.pvals' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Ast]: todos los p-valores de 'IndModel.adj.pvals_' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Ast]: todos los p-valores de 'IndModel.adj.pvals__' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Oli]: todos los p-valores de 'IndModel.adj.pvals' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Oli]: todos los p-valores de 'IndModel.adj.pvals_' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Oli]: todos los p-valores de 'IndModel.adj.pvals__' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Opc]: todos los p-valores de 'IndModel.adj.pvals' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Opc]: todos los p-valores de 'IndModel.adj.pvals_' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Opc]: todos los p-valores de 'IndModel.adj.pvals__' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Mic]: todos los p-valores de 'IndModel.adj.pvals' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Mic]: todos los p-valores de 'IndModel.adj.pvals_' están en [0,1]",
+      "data/supplementary_table_02.xlsx [Mic]: todos los p-valores de 'IndModel.adj.pvals__' están en [0,1]",
+      "data/supplementary_table_02.xlsx [single-cell_model_comparisons]: todos los p-valores de 'bonferroni.pval' están en [0,1]",
+      "data/supplementary_table_02.xlsx [single-cell_model_comparisons]: todos los p-valores de 'bonferroni.pval_' están en [0,1]",
+      "data/supplementary_table_02.xlsx [bulk_comparison]: todos los p-valores de 'bonferroni.pval' están en [0,1]",
+      "data/supplementary_table_06.xlsx [Subpopulation_markers]: todos los p-valores de 'adj.pvals' están en [0,1]",
+      "10 figuras/tablas indexadas con su leyenda y página; 4 citadas en el texto; nunca citadas: Figura 5, Figura 6, Figura 7, Figura 8, Figura 9, Figura 10"
+    ],
+    "failed": [],
+    "not_run": [],
+    "files": [
+      {
+        "file": "data/supplementary_table_01.xlsx",
+        "status": "leído",
+        "detail": "2 hoja(s), 54 filas"
+      },
+      {
+        "file": "data/supplementary_table_02.xlsx",
+        "status": "leído",
+        "detail": "9 hoja(s), 36024 filas"
+      },
+      {
+        "file": "data/supplementary_table_03.xlsx",
+        "status": "leído",
+        "detail": "2 hoja(s), 95 filas"
+      },
+      {
+        "file": "data/supplementary_table_04.xlsx",
+        "status": "leído",
+        "detail": "12 hoja(s), 4024 filas"
+      },
+      {
+        "file": "data/supplementary_table_05.xlsx",
+        "status": "leído",
+        "detail": "1 hoja(s), 42 filas"
+      },
+      {
+        "file": "data/supplementary_table_06.xlsx",
+        "status": "leído",
+        "detail": "1 hoja(s), 5998 filas"
+      },
+      {
+        "file": "data/supplementary_table_07.xlsx",
+        "status": "leído",
+        "detail": "3 hoja(s), 1855 filas"
+      },
+      {
+        "file": "data/supplementary_table_08.xls",
+        "status": "leído",
+        "detail": "2 hoja(s), 47 filas"
+      }
+    ],
+    "reanalysis": [],
+    "pdf_tables": []
+  },
+  "reporting_gaps": {
+    "documented_problems": [
+      {
+        "type": "Fe de erratas publicada",
+        "severity": "media",
+        "where": "supplements/author_correction.pdf p.1, Front",
+        "source": "supplements/author_correction.pdf",
+        "page": 1,
+        "sentence_text": "These errors have been corrected online.",
+        "detail": "These errors have been corrected online.",
+        "quote": ""
+      }
+    ],
+    "missing_information": [
+      "No se proporcionó código de análisis.",
+      "El resumen no reporta intervalos de confianza para sus estimaciones principales.",
+      "El texto cita Tabla 6 (p. 4), pero no se encontró su leyenda en el PDF: puede estar como imagen o en un suplemento no incluido."
+    ]
+  },
+  "questions": [
+    "¿Qué resultados cambian con la corrección publicada (supplements/author_correction.pdf p.1, Front) y afectan las conclusiones principales?",
+    "Para el claim C2 (“Across six major brain cell types, we identified transcriptionally distinct subpopulations…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "Para el claim C4 (“The resulting resource-which is the first, to our knowledge, single-cell view of AD pathol…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "¿Pueden publicar el código del análisis para permitir la reproducción completa?"
+  ],
+  "recommendation": {
+    "decision": "Minor revision",
+    "confidence": "Alta",
+    "reason": "6 claims verificados, 0 contradichos y 2 no evaluables de 8; 0 problemas de severidad alta; hay fe de erratas. La confianza refleja qué fracción de los claims se pudo comprobar con evidencia (75%)."
+  },
+  "datasets": [
+    {
+      "kind": "Recurso nombrado",
+      "id": "ROSMAP",
+      "url": "",
+      "where": "paper.pdf p.1, Front"
+    },
+    {
+      "kind": "GitHub",
+      "id": "github.com/DmitryUlyanov/MulticoreTSNE",
+      "url": "https://github.com/DmitryUlyanov/MulticoreTSNE",
+      "where": "paper.pdf p.7, Front"
+    },
+    {
+      "kind": "Synapse",
+      "id": "syn18485175",
+      "url": "https://www.synapse.org/#!Synapse:syn18485175",
+      "where": "paper.pdf p.9, Front"
+    },
+    {
+      "kind": "Synapse",
+      "id": "syn3157322",
+      "url": "https://www.synapse.org/#!Synapse:syn3157322",
+      "where": "paper.pdf p.9, Front"
+    }
+  ],
+  "citation_guard": {
+    "checked": 29,
+    "dropped": 0,
+    "kept": 29
+  },
+  "crossref": null,
+  "figures": [
+    {
+      "label": "Figura 1",
+      "page": 2,
+      "source": "paper.pdf",
+      "caption": "Fig. 1 | Cell-type-specific gene-expression changes in AD pathology. a, Genes most upregulated: excitatory (Ex) and inhibitory (In) neurons, astrocytes (Ast), oligodendrocytes (Oli), oligodendrocyte precursor cells (Opc), and microglia (Mic). b, DEG counts for each cell type (two-sided Wilcoxon rank-sum test, FDR < 0.01, log2(mean gene expression in AD-pathology/mean gene expression in no-pathology) > 0.25, Poisson mixed-model FDR < 0.05). The intensity of the blue colour and the size of the squares are proportional to entry values. c, RT–qPCR validation. snRNA-seq differential scores for exci",
+      "bbox": [
+        42.5,
+        393.2,
+        294.7,
+        661.2
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 7
+    },
+    {
+      "label": "Figura 2",
+      "page": 3,
+      "source": "paper.pdf",
+      "caption": "Fig. 2 | Gene-expression changes in the progression of AD pathology. a, Phenotypic clustering of 48 individuals (columns) using clinico- pathological variables (rows) measuring neuronal neurofibrillary tangle density (tangles), neurofibrillary tangle burden (NFT), global AD-pathology burden (gpath), global measure of neocortical pathology (gpath_3neocort), neuritic plaque burden (plaq_n), overall amyloid level (amyloid), and global cognitive function (last valid score) (cogn_global_lv). b, Progressive changes in DEG counts for each cell type for early and late AD-pathology individuals (two-sid",
+      "bbox": [
+        36.8,
+        372.7,
+        289.0,
+        583.7
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 4
+    },
+    {
+      "label": "Figura 3",
+      "page": 4,
+      "source": "paper.pdf",
+      "caption": "Fig. 3 | Trait associations in cellular subpopulations. a–d, Overrepresentation (hypergeometric test) within each sub-cluster of cells isolated from individuals with varying amyloid levels (a), Braak stage (braaksc) (b), cognitive status at time of death (cogdx, 1 = no impairment; 4 = impairment) (c), and sex (d). Only significant associations after FDR correction over all variables and subpopulations are displayed. e, Fraction of cells in each sub-cluster. f, Quantitative enrichment of clinico-pathological features across sub-clusters for: global AD-pathology burden, neurofibrillary tangle bu",
+      "bbox": [
+        42.5,
+        352.0,
+        294.5,
+        506.0
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 6
+    },
+    {
+      "label": "Figura 4",
+      "page": 5,
+      "source": "paper.pdf",
+      "caption": "Fig. 4 | Sex-specific differential response to AD pathology. Individual- level transcriptome-wide gene–trait correlation analysis. Box plots show the distribution of correlation values (Pearson correlation coefficient) computed between gene-expression profiles (n = 17,926 genes) averaged for cells of each type across each individual, and the corresponding pathological measurements across individuals (n = 24 female individuals and n = 24 male individuals). Box plots are centred around the median, with the interquartile range (IQR) defining the box. The upper whisker",
+      "bbox": [
+        36.8,
+        176.8,
+        284.9,
+        254.8
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 3
+    },
+    {
+      "label": "Figura 5",
+      "page": 14,
+      "source": "paper.pdf",
+      "caption": "Extended Data Fig. 5 | Overlap of genes that are altered in the progression of AD pathology. Quantification of the overlap (Jaccard coefficient) between pairs of gene sets identified as differentially expressed",
+      "bbox": [
+        42.5,
+        227.7,
+        295.2,
+        258.2
+      ],
+      "image_bbox": [
+        382.2,
+        72.0,
+        520.2,
+        216.9
+      ],
+      "panels": [],
+      "cited": 0
+    },
+    {
+      "label": "Figura 6",
+      "page": 15,
+      "source": "paper.pdf",
+      "caption": "Extended Data Fig. 6 | Cell-type-specific and phenotype-specific gene–trait correlation analysis. a–e, SOM generated from transcriptome- wide gene-expression correlation of each gene with neuropathological signatures of AD. Genes with similar correlation patterns are mapped to the same SOM unit and similar units group close together. SOM grid layout is common and built jointly across all phenotypes and all cell types. Colour indicates the average Spearman’s rank correlation for genes in each",
+      "bbox": [
+        36.9,
+        642.3,
+        288.4,
+        710.8
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 0
+    },
+    {
+      "label": "Figura 7",
+      "page": 16,
+      "source": "paper.pdf",
+      "caption": "Extended Data Fig. 7 | See next page for caption.",
+      "bbox": [
+        42.5,
+        665.8,
+        207.8,
+        677.3
+      ],
+      "image_bbox": [
+        92.5,
+        62.7,
+        208.2,
+        347.6
+      ],
+      "panels": [],
+      "cited": 0
+    },
+    {
+      "label": "Figura 8",
+      "page": 18,
+      "source": "paper.pdf",
+      "caption": "Extended Data Fig. 8 | Cell-type subpopulations. Cells from sub-clusters enriched (red) or depleted (blue) with cells for individuals with AD pathology and cognitive decline shown using t-SNE for major cell types (Ast1 n = 1,134, Ast0 n = 1,728, Oli0 n = 8,310, Oli1 n = 8,032, Ex4 n = 3,198, Ex6 n = 2,757, In0 n = 2,368, In2 n = 984, Opc0 n = 1,589, Opc1 n = 976, Mic1 n = 509, and Mic2 n = 169 cells). Left, corresponding marker genes (font proportional to enrichment level); right, enriched Gene",
+      "bbox": [
+        42.5,
+        665.8,
+        296.3,
+        734.3
+      ],
+      "image_bbox": [
+        114.6,
+        267.4,
+        194.6,
+        334.9
+      ],
+      "panels": [],
+      "cited": 0
+    },
+    {
+      "label": "Figura 9",
+      "page": 19,
+      "source": "paper.pdf",
+      "caption": "Extended Data Fig. 9 | Immunohistochemistry of subpopulation markers in oligodendrocyte lineage cells and microglia. a, Oligodendrocyte lineage cell subpopulation marked by alpha B-crystallin (CRYAB). Immunohistochemistry with anti-OLIG2 (red) and anti-CRYAB (green) antibodies in the white matter of Brodmann area 10 of a no-pathology and an AD-pathology individual (scale bars, 20 μm). A selected area of these images is shown in Fig. 3g. The experiment was performed once. b, Oligodendrocyte lineage cell subpopulation marked by quinoid dihydropteridine reductase (QDPR). Immunohistochemistry with",
+      "bbox": [
+        36.9,
+        435.7,
+        290.0,
+        532.7
+      ],
+      "image_bbox": [
+        39.8,
+        287.0,
+        550.1,
+        432.7
+      ],
+      "panels": [],
+      "cited": 0
+    },
+    {
+      "label": "Figura 10",
+      "page": 20,
+      "source": "paper.pdf",
+      "caption": "Extended Data Fig. 10 | Sex comparisons in pathology, gene expression, and white matter. a, Quantitative clinico-pathological measurement comparison between male and female individuals (n = 24 female and n = 24 male individuals; two-sided Wilcoxon rank-sum test). Violin plots are centred around the median with interquartile ranges, and the shape represents individual distribution. The quantitative clinico-pathological variables considered were overall amyloid level, neuritic plaque burden, neurofibrillary tangle burden, tangle density, global cognitive function, and global AD pathology burden.",
+      "bbox": [
+        42.5,
+        496.9,
+        294.3,
+        670.0
+      ],
+      "image_bbox": [
+        60.5,
+        341.9,
+        534.7,
+        492.2
+      ],
+      "panels": [],
+      "cited": 0
+    }
+  ],
+  "run": {
+    "seconds": 6.07,
+    "cost_usd": 0.0,
+    "llm_calls": 0,
+    "sentences": 862,
+    "data_cells_indexed": 656395,
+    "recalculated_values": 3680,
+    "seconds_with_annotated_pdf": 9.96
+  },
+  "annotated": [
+    {
+      "source": "paper.pdf",
+      "pages": [
+        {
+          "n": 1,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": [
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C1",
+              "ref": "C1",
+              "title": "C1 · Verificado",
+              "text": "Los 2 valores del claim se reproducen en tablas/resultados del paper.",
+              "rects": [
+                [
+                  99.0,
+                  245.8,
+                  546.4,
+                  258.4
+                ],
+                [
+                  45.4,
+                  256.3,
+                  249.8,
+                  268.9
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C1",
+              "label": "",
+              "title": "80,660 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  177.9,
+                  245.8,
+                  207.9,
+                  258.4
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C1",
+              "label": "",
+              "title": "48 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  463.0,
+                  245.8,
+                  473.6,
+                  258.4
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1 · respalda 80,660",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  191.7,
+                  547.4,
+                  289.1,
+                  559.9
+                ],
+                [
+                  36.9,
+                  557.9,
+                  289.1,
+                  570.4
+                ],
+                [
+                  36.9,
+                  568.4,
+                  291.2,
+                  580.9
+                ],
+                [
+                  36.9,
+                  578.9,
+                  291.3,
+                  591.4
+                ],
+                [
+                  36.9,
+                  589.4,
+                  77.7,
+                  601.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1 · respalda 48",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  191.7,
+                  547.4,
+                  289.1,
+                  559.9
+                ],
+                [
+                  36.9,
+                  557.9,
+                  289.1,
+                  570.4
+                ],
+                [
+                  36.9,
+                  568.4,
+                  291.2,
+                  580.9
+                ],
+                [
+                  36.9,
+                  578.9,
+                  291.3,
+                  591.4
+                ],
+                [
+                  36.9,
+                  589.4,
+                  77.7,
+                  601.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  191.7,
+                  547.4,
+                  289.1,
+                  559.9
+                ],
+                [
+                  36.9,
+                  557.9,
+                  289.1,
+                  570.4
+                ],
+                [
+                  36.9,
+                  568.4,
+                  291.2,
+                  580.9
+                ],
+                [
+                  36.9,
+                  578.9,
+                  291.3,
+                  591.4
+                ],
+                [
+                  36.9,
+                  589.4,
+                  77.7,
+                  601.9
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C2",
+              "ref": "C2",
+              "title": "C2 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  251.5,
+                  256.3,
+                  546.4,
+                  268.9
+                ],
+                [
+                  45.4,
+                  266.8,
+                  546.6,
+                  279.4
+                ],
+                [
+                  45.4,
+                  277.3,
+                  130.4,
+                  289.9
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C3",
+              "ref": "C3",
+              "title": "C3 · Verificado",
+              "text": "Los 2 valores del claim se reproducen en tablas/resultados del paper.",
+              "rects": [
+                [
+                  191.7,
+                  547.4,
+                  289.1,
+                  559.9
+                ],
+                [
+                  36.9,
+                  557.9,
+                  289.1,
+                  570.4
+                ],
+                [
+                  36.9,
+                  568.4,
+                  291.2,
+                  580.9
+                ],
+                [
+                  36.9,
+                  578.9,
+                  291.3,
+                  591.4
+                ],
+                [
+                  36.9,
+                  589.4,
+                  77.7,
+                  601.9
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C3",
+              "label": "",
+              "title": "80,660 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  44.4,
+                  568.4,
+                  65.2,
+                  580.9
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C3",
+              "label": "",
+              "title": "48 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  289.1,
+                  568.4,
+                  291.2,
+                  580.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3 · respalda 80,660",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  99.0,
+                  245.8,
+                  546.4,
+                  258.4
+                ],
+                [
+                  45.4,
+                  256.3,
+                  249.8,
+                  268.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3 · respalda 48",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  99.0,
+                  245.8,
+                  546.4,
+                  258.4
+                ],
+                [
+                  45.4,
+                  256.3,
+                  249.8,
+                  268.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  99.0,
+                  245.8,
+                  546.4,
+                  258.4
+                ],
+                [
+                  45.4,
+                  256.3,
+                  249.8,
+                  268.9
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C4",
+              "ref": "C4",
+              "title": "C4 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  237.7,
+                  589.4,
+                  289.1,
+                  601.9
+                ],
+                [
+                  36.9,
+                  599.9,
+                  120.1,
+                  612.4
+                ],
+                [
+                  55.9,
+                  610.4,
+                  291.2,
+                  622.9
+                ],
+                [
+                  36.9,
+                  620.9,
+                  291.3,
+                  633.4
+                ],
+                [
+                  36.9,
+                  631.4,
+                  289.1,
+                  643.9
+                ],
+                [
+                  36.9,
+                  641.9,
+                  95.7,
+                  654.4
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C5",
+              "ref": "C5",
+              "title": "C5 · Verificado",
+              "text": "Los 2 valores del claim se reproducen desde los datos/recálculo.",
+              "rects": [
+                [
+                  300.5,
+                  410.9,
+                  439.8,
+                  423.4
+                ],
+                [
+                  345.9,
+                  421.4,
+                  554.7,
+                  433.9
+                ],
+                [
+                  300.5,
+                  431.9,
+                  552.7,
+                  444.4
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C5",
+              "label": "",
+              "title": "24 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  347.4,
+                  410.9,
+                  356.5,
+                  423.4
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C6",
+              "ref": "C6",
+              "title": "C6 · Verificado",
+              "text": "Los 1 valores del claim se reproducen en tablas/resultados del paper.",
+              "rects": [
+                [
+                  395.9,
+                  515.9,
+                  555.0,
+                  528.4
+                ],
+                [
+                  300.5,
+                  526.4,
+                  554.8,
+                  538.9
+                ],
+                [
+                  300.5,
+                  536.9,
+                  555.0,
+                  549.4
+                ],
+                [
+                  300.5,
+                  547.4,
+                  368.7,
+                  559.9
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C6",
+              "label": "",
+              "title": "80,660 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  472.5,
+                  515.9,
+                  497.7,
+                  528.4
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C6",
+              "ref": "C6",
+              "title": "Evidencia de C6 · respalda 80,660",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  99.0,
+                  245.8,
+                  546.4,
+                  258.4
+                ],
+                [
+                  45.4,
+                  256.3,
+                  249.8,
+                  268.9
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C7",
+              "ref": "C7",
+              "title": "C7 · Verificado",
+              "text": "Los 2 valores del claim se reproducen desde los datos/recálculo. Atención: hay una fe de erratas relacionada.",
+              "rects": [
+                [
+                  300.5,
+                  567.5,
+                  507.4,
+                  581.0
+                ],
+                [
+                  300.5,
+                  578.9,
+                  554.8,
+                  591.4
+                ],
+                [
+                  300.5,
+                  589.4,
+                  554.9,
+                  601.9
+                ],
+                [
+                  300.5,
+                  599.9,
+                  552.8,
+                  612.4
+                ],
+                [
+                  300.5,
+                  610.4,
+                  550.6,
+                  622.9
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C7",
+              "label": "",
+              "title": "48 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  396.5,
+                  589.4,
+                  405.6,
+                  601.9
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C7",
+              "label": "",
+              "title": "20 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  332.6,
+                  599.9,
+                  341.4,
+                  612.4
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C7",
+              "ref": "C7",
+              "title": "Evidencia de C7 · respalda 48",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  99.0,
+                  245.8,
+                  546.4,
+                  258.4
+                ],
+                [
+                  45.4,
+                  256.3,
+                  249.8,
+                  268.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C7",
+              "ref": "C7",
+              "title": "Evidencia de C7",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  251.5,
+                  256.3,
+                  546.4,
+                  268.9
+                ],
+                [
+                  45.4,
+                  266.8,
+                  546.6,
+                  279.4
+                ],
+                [
+                  45.4,
+                  277.3,
+                  130.4,
+                  289.9
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C8",
+              "ref": "C8",
+              "title": "C8 · Verificado",
+              "text": "Los 1 valores del claim se reproducen desde los datos/recálculo.",
+              "rects": [
+                [
+                  300.5,
+                  620.9,
+                  552.8,
+                  633.4
+                ],
+                [
+                  300.5,
+                  631.4,
+                  457.1,
+                  643.9
+                ],
+                [
+                  405.5,
+                  641.9,
+                  554.9,
+                  654.4
+                ],
+                [
+                  300.5,
+                  652.4,
+                  552.8,
+                  664.9
+                ],
+                [
+                  300.5,
+                  662.8,
+                  554.9,
+                  675.4
+                ],
+                [
+                  300.5,
+                  673.4,
+                  520.6,
+                  685.9
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C8",
+              "label": "",
+              "title": "21 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  544.4,
+                  630.7,
+                  550.6,
+                  639.5
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C5",
+              "ref": "C5",
+              "title": "Evidencia de C5 · respalda 24",
+              "text": "paper.pdf p.2, Fig. 1",
+              "rects": [
+                [
+                  55.6,
+                  555.0,
+                  292.8,
+                  566.2
+                ],
+                [
+                  42.5,
+                  564.5,
+                  293.1,
+                  575.7
+                ],
+                [
+                  42.5,
+                  574.0,
+                  284.0,
+                  585.2
+                ],
+                [
+                  42.5,
+                  583.4,
+                  288.9,
+                  594.7
+                ],
+                [
+                  42.5,
+                  593.0,
+                  79.7,
+                  604.2
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C5",
+              "ref": "C5",
+              "title": "Evidencia de C5 · respalda 24",
+              "text": "paper.pdf p.2, Fig. 1",
+              "rects": [
+                [
+                  55.6,
+                  555.0,
+                  292.8,
+                  566.2
+                ],
+                [
+                  42.5,
+                  564.5,
+                  293.1,
+                  575.7
+                ],
+                [
+                  42.5,
+                  574.0,
+                  284.0,
+                  585.2
+                ],
+                [
+                  42.5,
+                  583.4,
+                  288.9,
+                  594.7
+                ],
+                [
+                  42.5,
+                  593.0,
+                  79.7,
+                  604.2
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 4,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 5,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2",
+              "text": "paper.pdf p.5, Front",
+              "rects": [
+                [
+                  300.5,
+                  264.5,
+                  554.9,
+                  277.0
+                ],
+                [
+                  300.5,
+                  275.0,
+                  554.8,
+                  287.5
+                ],
+                [
+                  300.5,
+                  285.5,
+                  554.9,
+                  298.0
+                ],
+                [
+                  300.5,
+                  296.0,
+                  430.2,
+                  308.5
+                ],
+                [
+                  388.6,
+                  306.5,
+                  425.7,
+                  319.0
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4",
+              "text": "paper.pdf p.5, Front",
+              "rects": [
+                [
+                  309.0,
+                  632.0,
+                  554.9,
+                  644.5
+                ],
+                [
+                  300.5,
+                  642.5,
+                  552.8,
+                  655.0
+                ],
+                [
+                  300.5,
+                  653.0,
+                  410.7,
+                  665.5
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C8",
+              "ref": "C8",
+              "title": "Evidencia de C8",
+              "text": "paper.pdf p.5, Front",
+              "rects": [
+                [
+                  300.5,
+                  264.5,
+                  554.9,
+                  277.0
+                ],
+                [
+                  300.5,
+                  275.0,
+                  554.8,
+                  287.5
+                ],
+                [
+                  300.5,
+                  285.5,
+                  554.9,
+                  298.0
+                ],
+                [
+                  300.5,
+                  296.0,
+                  430.2,
+                  308.5
+                ],
+                [
+                  388.6,
+                  306.5,
+                  425.7,
+                  319.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 7,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C6",
+              "ref": "C6",
+              "title": "Evidencia de C6",
+              "text": "paper.pdf p.7, Front",
+              "rects": [
+                [
+                  36.9,
+                  568.2,
+                  175.0,
+                  579.2
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C7",
+              "ref": "C7",
+              "title": "Evidencia de C7 · respalda 20",
+              "text": "paper.pdf p.7, Front",
+              "rects": [
+                [
+                  503.5,
+                  435.4,
+                  554.6,
+                  446.2
+                ],
+                [
+                  300.5,
+                  444.9,
+                  554.5,
+                  455.7
+                ],
+                [
+                  300.5,
+                  454.4,
+                  554.4,
+                  465.2
+                ],
+                [
+                  300.5,
+                  463.9,
+                  554.6,
+                  474.7
+                ],
+                [
+                  300.5,
+                  473.4,
+                  390.5,
+                  484.2
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C8",
+              "ref": "C8",
+              "title": "Evidencia de C8 · respalda 21",
+              "text": "paper.pdf p.7, Front",
+              "rects": [
+                [
+                  113.6,
+                  729.9,
+                  291.0,
+                  740.7
+                ],
+                [
+                  36.9,
+                  738.9,
+                  291.0,
+                  750.2
+                ],
+                [
+                  36.9,
+                  748.4,
+                  265.4,
+                  759.7
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 8,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 9,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 10,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 11,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 12,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 13,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 14,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 15,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 16,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 17,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 18,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 19,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 20,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": []
+        },
+        {
+          "n": 21,
+          "w": 595.2,
+          "h": 842.0,
+          "annots": []
+        },
+        {
+          "n": 22,
+          "w": 595.2,
+          "h": 842.0,
+          "annots": []
+        },
+        {
+          "n": 23,
+          "w": 595.2,
+          "h": 842.0,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C5",
+              "ref": "C5",
+              "title": "Evidencia de C5",
+              "text": "paper.pdf p.23, Methods",
+              "rects": [
+                [
+                  24.1,
+                  297.7,
+                  532.2,
+                  306.7
+                ],
+                [
+                  132.8,
+                  307.3,
+                  183.4,
+                  315.3
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 24,
+          "w": 595.2,
+          "h": 842.0,
+          "annots": []
+        }
+      ]
+    },
+    {
+      "source": "supplements/author_correction.pdf",
+      "pages": [
+        {
+          "n": 1,
+          "w": 595.3,
+          "h": 790.9,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "corr",
+              "label": "C7",
+              "ref": "C7",
+              "title": "Evidencia de C7 · respalda fe de erratas",
+              "text": "supplements/author_correction.pdf p.1, Front",
+              "rects": [
+                [
+                  42.5,
+                  231.0,
+                  293.7,
+                  240.5
+                ],
+                [
+                  42.5,
+                  241.5,
+                  157.0,
+                  251.0
+                ]
+              ]
+            },
+            {
+              "type": "issue",
+              "tone": "bad",
+              "label": "!",
+              "ref": "issues",
+              "title": "Fe de erratas publicada",
+              "text": "These errors have been corrected online.",
+              "rects": [
+                [
+                  146.0,
+                  339.1,
+                  293.6,
+                  351.7
+                ]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "annotated_pdfs": [
+    "paper_anotado.pdf",
+    "anotado_supplements_author_correction.pdf"
+  ]
+}
