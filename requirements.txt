@@ -1,0 +1,13 @@
+pymupdf>=1.24
+rank-bm25>=0.2.2
+pandas>=2.0
+openpyxl>=3.1
+python-calamine>=0.2
+xlrd>=2.0
+scipy>=1.10
+markdown>=3.5
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+pyreadr>=0.5      # leer objetos R (.rda/.rds)
+requests>=2.31    # --online: datasets citados y Crossref
