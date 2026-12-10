@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PaperAudit — revisión de papers con evidencia trazable</title>
+<script src="/assets/vis-network.min.js"></script>
+<style>
+:root{
+  --page:#EEF1F4; --paper:#FFFFFF; --ink:#1B2430; --ink2:#4A5565; --ink3:#7A8494; --rule:#D8DEE6; --rule2:#E7EBF0;
+  --blue:#23408E; --blue-soft:#E8EDF8;
+  --ok:#2F7D4F; --ok-soft:#E5F2EA; --bad:#B3261E; --bad-soft:#F9E7E5; --na:#6B7280; --na-soft:#EEF0F3; --amber:#9A6700; --amber-soft:#FBF1DA;
+  --mark:#FFE58A;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:Charter,"Bitstream Charter","Iowan Old Style","Sitka Text",Cambria,Georgia,serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font:15px/1.5 var(--sans);color:var(--ink);background:var(--page);-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+a{color:var(--blue)}
+.btn{border:1px solid var(--rule);background:var(--paper);border-radius:6px;padding:7px 12px;font-weight:500;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:var(--ink3)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover{background:#1A3175}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+
+/* top bar */
+.bar{height:52px;background:var(--paper);border-bottom:1px solid var(--rule);display:flex;align-items:center;padding:0 20px;gap:16px;position:sticky;top:0;z-index:10}
+.brand{font-weight:700;letter-spacing:-.01em;display:flex;align-items:center;gap:9px}
+.brand svg{display:block}
+.bar .sp{flex:1}
+.bar .meta{color:var(--ink3);font-size:13px}
+
+/* home */
+#home{max-width:1120px;margin:0 auto;padding:56px 28px 80px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:56px;align-items:start}
+#home h1{font-family:var(--serif);font-weight:600;font-size:40px;line-height:1.12;letter-spacing:-.01em;margin:0 0 16px;max-width:15ch}
+#home .lead{color:var(--ink2);font-size:17px;max-width:46ch;margin:0 0 28px}
+.checks{margin:0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.checks li{padding:12px 0;border-bottom:1px solid var(--rule2);display:grid;grid-template-columns:150px 1fr;gap:12px;font-size:14px}
+.checks b{font-weight:600}
+.checks span{color:var(--ink2)}
+.panel{background:var(--paper);border:1px solid var(--rule);border-radius:8px}
+.drop{padding:26px;border:1.5px dashed #AEB8C6;border-radius:8px;background:#FAFBFC;transition:border-color .15s,background .15s}
+.drop.over{border-color:var(--blue);background:var(--blue-soft)}
+.drop h2{font-size:17px;margin:0 0 4px}
+.drop p{margin:0;color:var(--ink2);font-size:14px}
+.slots{margin:16px 0 0;display:grid;gap:6px}
+.slot{display:grid;grid-template-columns:96px 1fr auto;gap:10px;align-items:center;font-size:13.5px;padding:7px 10px;background:var(--paper);border:1px solid var(--rule2);border-radius:6px}
+.slot .r{font-size:12px;color:var(--ink3)}
+.slot.paper .r{color:var(--blue);font-weight:600}
+.slot button{border:0;background:none;color:var(--ink3);padding:2px 6px}
+.actions{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:12px;flex-wrap:wrap}
+.opt{font-size:13.5px;color:var(--ink2);display:flex;gap:8px;align-items:center}
+.samples{margin-top:22px}
+.samples h3{font-size:14px;margin:0 0 8px;color:var(--ink2);font-weight:600}
+.stable{width:100%;border-collapse:collapse;font-size:14px}
+.stable td{padding:10px 8px;border-top:1px solid var(--rule2);vertical-align:middle}
+.stable td:last-child{text-align:right}
+.stable .y{color:var(--ink3);width:52px}
+
+/* progress */
+#loading{display:none;max-width:560px;margin:90px auto;padding:0 28px}
+#loading h2{font-family:var(--serif);font-weight:600;margin:0 0 18px}
+.prog{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.prog li{padding:10px 0;border-bottom:1px solid var(--rule2);color:var(--ink3);display:flex;gap:10px;align-items:center;font-size:14px}
+.prog li i{width:10px;height:10px;border-radius:50%;border:1.5px solid currentColor;flex:none}
+.prog li.on{color:var(--ink)} .prog li.on i{border-color:var(--blue);background:var(--blue);animation:pulse 1s infinite}
+.prog li.done{color:var(--ink2)} .prog li.done i{background:var(--ok);border-color:var(--ok)}
+@keyframes pulse{50%{opacity:.35}}
+
+/* workspace */
+#ws{display:none}
+.head{background:var(--paper);border-bottom:1px solid var(--rule);padding:18px 24px 16px}
+.head .t{display:flex;gap:24px;align-items:flex-start;justify-content:space-between}
+.head h1{font-family:var(--serif);font-weight:600;font-size:23px;line-height:1.25;margin:0;max-width:72ch}
+.head .pid{color:var(--ink3);font-size:13px;margin-top:4px}
+.decision{text-align:right;flex:none}
+.decision .d{font-weight:700;font-size:16px;padding:5px 12px;border-radius:6px;display:inline-block}
+.d.Accept{background:var(--ok-soft);color:var(--ok)} .d.Minor{background:var(--amber-soft);color:var(--amber)} .d.Major,.d.Reject{background:var(--bad-soft);color:var(--bad)}
+.decision .c{font-size:12.5px;color:var(--ink3);margin-top:4px}
+.summary{display:flex;gap:28px;align-items:center;margin-top:16px;flex-wrap:wrap}
+.vbar{display:flex;height:10px;width:260px;border-radius:2px;overflow:hidden;background:var(--na-soft)}
+.vbar span{display:block;height:100%}
+.counts{display:flex;gap:22px;font-size:14px;flex-wrap:wrap}
+.counts b{font-size:18px;margin-right:4px}
+.counts .sep{width:1px;background:var(--rule);align-self:stretch}
+.alert{margin-top:14px;padding:10px 14px;border-radius:6px;font-size:14.5px;border-left:4px solid}
+.alert.bad{background:var(--bad-soft);border-color:var(--bad);color:#7A1A14}
+.alert.warn{background:var(--amber-soft);border-color:var(--amber);color:#6B4800}
+.alert.good{background:var(--ok-soft);border-color:var(--ok);color:#1F5535}
+
+.grid{display:grid;grid-template-columns:250px minmax(0,1fr) minmax(0,0.95fr);height:calc(100vh - 52px - var(--headh,170px))}
+.grid.noview{grid-template-columns:250px minmax(0,1fr) 0}
+.nav{border-right:1px solid var(--rule);background:#F7F9FB;overflow:auto;padding:14px 0}
+.nav .grp{padding:0 14px;margin:4px 0 6px;font-size:12.5px;color:var(--ink3);font-weight:600}
+.nav button{display:flex;width:100%;text-align:left;border:0;background:none;padding:7px 14px;gap:8px;align-items:baseline;font-size:14px;color:var(--ink2)}
+.nav button:hover{background:#EDF1F5}
+.nav button.on{background:var(--paper);color:var(--ink);box-shadow:inset 3px 0 0 var(--blue);font-weight:600}
+.nav .n{margin-left:auto;color:var(--ink3);font-size:12.5px;font-weight:400}
+.nav .cl{font-size:13px;line-height:1.35}
+.nav .cl em{font-style:normal;color:var(--ink3);margin-right:2px}
+.dot{width:8px;height:8px;border-radius:50%;flex:none;transform:translateY(-1px)}
+.dot.Verified{background:var(--ok)} .dot.Contradicted{background:var(--bad)} .dot.na{background:transparent;border:1.5px solid var(--na)}
+.main{overflow:auto;padding:24px 28px 60px;background:var(--paper)}
+.main h2{font-size:18px;margin:0 0 4px}
+.main .sub{color:var(--ink3);font-size:13.5px;margin:0 0 18px}
+.view{border-left:1px solid var(--rule);background:#F7F9FB;overflow:hidden;display:flex;flex-direction:column}
+.view .vh{padding:12px 16px;border-bottom:1px solid var(--rule);background:var(--paper);display:flex;gap:10px;align-items:flex-start}
+.view .vh .loc{font-size:13px;color:var(--ink2);word-break:break-word}
+.view .vh .x{margin-left:auto;border:0;background:none;font-size:20px;line-height:1;color:var(--ink3);padding:0 4px}
+.view .vb{flex:1;overflow:auto;padding:14px 16px;display:flex;flex-direction:column;gap:12px}
+.view iframe{flex:1;min-height:420px;width:100%;border:1px solid var(--rule);border-radius:4px;background:#fff}
+.view .empty{color:var(--ink3);font-size:14px;padding:28px 18px}
+
+/* paper anotado */
+.pdfbar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:0 0 12px;font-size:13.5px;color:var(--ink2)}
+.pdfbar label{display:flex;gap:6px;align-items:center}
+.pdfbar select{border:1px solid var(--rule);border-radius:5px;padding:5px 8px;background:#fff}
+.jump{display:flex;gap:4px;flex-wrap:wrap;margin:0 0 16px}
+.jump button{border:1px solid var(--rule);background:#fff;border-radius:4px;padding:3px 8px;font-size:12.5px}
+.jump button b{color:var(--bad);margin-left:3px}
+.pg{position:relative;margin:0 auto 22px;background:#fff;box-shadow:0 0 0 1px var(--rule),0 4px 14px rgba(27,36,48,.08);max-width:900px}
+.pg img{display:block;width:100%;height:auto}
+.pg .pn{position:absolute;top:-1px;right:-1px;background:var(--ink);color:#fff;font-size:11.5px;padding:2px 8px;border-bottom-left-radius:4px}
+.an{position:absolute;cursor:pointer;border-radius:1px}
+.an.claim.ok{background:rgba(47,125,79,.10);box-shadow:inset 0 -2px 0 var(--ok)}
+.an.claim.bad{background:rgba(179,38,30,.10);box-shadow:inset 0 -2px 0 var(--bad)}
+.an.claim.na{box-shadow:inset 0 -2px 0 rgba(107,114,128,.7)}
+.an.num{border:2px solid;margin:-2px;border-radius:3px}
+.an.num.ok{border-color:var(--ok);background:rgba(47,125,79,.14)} .an.num.bad{border-color:var(--bad);background:rgba(179,38,30,.18)} .an.num.na{border-color:#9AA3AF;border-style:dashed}
+.an.evidence.ev{background:rgba(255,213,79,.42);mix-blend-mode:multiply}
+.an.evidence.corr{background:rgba(214,132,62,.30);mix-blend-mode:multiply}
+.an.evidence.fig{outline:2px solid #5B7BD6;outline-offset:1px;background:rgba(91,123,214,.08)}
+.mtag.fig{background:#5B7BD6}
+.an.issue{outline:2px solid var(--bad);outline-offset:1px;background:rgba(179,38,30,.07)}
+.an:hover{filter:brightness(.93)}
+.an.focus{outline:3px solid var(--blue);outline-offset:2px;animation:pulse 1.2s 3}
+.mtag{position:absolute;left:4px;transform:translateY(-1px);font:600 10.5px/1 var(--sans);padding:3px 5px;border-radius:3px;color:#fff;cursor:pointer;white-space:nowrap;z-index:2}
+.mtag.ok{background:var(--ok)} .mtag.bad{background:var(--bad)} .mtag.na{background:var(--na)} .mtag.ev{background:#A07A12} .mtag.corr{background:#B0703A}
+.pdfwrap.hide-claim .claim,.pdfwrap.hide-claim .mtag.c,.pdfwrap.hide-num .num,.pdfwrap.hide-evidence .evidence,.pdfwrap.hide-evidence .mtag.e,.pdfwrap.hide-issue .issue,.pdfwrap.hide-issue .mtag.i{display:none}
+/* content blocks */
+.item{padding:16px 0;border-bottom:1px solid var(--rule2)}
+.item:first-of-type{border-top:1px solid var(--rule2)}
+.item .ih{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.item h3{font-size:15.5px;margin:0}
+.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:4px}
+.tag.Verified{background:var(--ok-soft);color:var(--ok)} .tag.Contradicted,.tag.alta{background:var(--bad-soft);color:var(--bad)}
+.tag.na,.tag.baja{background:var(--na-soft);color:var(--na)} .tag.media{background:var(--amber-soft);color:var(--amber)}
+.loc{font-size:12.5px;color:var(--ink3)}
+.ms{font-family:var(--serif);font-size:16px;line-height:1.6;margin:6px 0 10px;max-width:72ch}
+.ms mark{padding:0 2px;border-radius:2px;background:var(--mark)}
+.ms mark.ok{background:#CDE9D6;box-shadow:inset 0 -2px 0 var(--ok)} .ms mark.bad{background:#F5CDC9;box-shadow:inset 0 -2px 0 var(--bad)} .ms mark.na{background:#E4E7EC;box-shadow:inset 0 -2px 0 var(--na)}
+.reason{font-size:14px;color:var(--ink2);max-width:76ch}
+.evl{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px}
+.evl button{width:100%;text-align:left;border:1px solid var(--rule2);background:#FAFBFC;border-radius:5px;padding:6px 10px;display:grid;grid-template-columns:128px 1fr auto;gap:10px;align-items:center;font-size:13px}
+.evl button:hover,.evl button.sel{border-color:var(--blue);background:var(--blue-soft)}
+.evl .k{font-size:12px;color:var(--ink3)}
+.evl .w{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.evl .s{font-size:12px;color:var(--ink3)}
+.quote{font-family:var(--serif);font-size:15px;line-height:1.6;background:var(--paper);border:1px solid var(--rule);border-left:3px solid var(--blue);padding:10px 14px;border-radius:4px}
+.quote mark{background:var(--mark);padding:0 2px}
+.detail{font-size:14.5px;margin:4px 0 0;max-width:76ch}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cols3 h3{font-size:14px;margin:0 0 6px}
+ul.plain{margin:6px 0 0;padding-left:18px;font-size:14px;color:var(--ink2)}
+ul.plain li{margin:4px 0}
+.filters{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.filters button{border:1px solid var(--rule);background:var(--paper);border-radius:5px;padding:5px 10px;font-size:13px}
+.filters button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+#graph{height:calc(100vh - 52px - var(--headh,170px) - 130px);min-height:420px;border:1px solid var(--rule);border-radius:6px;background:#FCFDFE}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--ink2);margin:0 0 10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+table.data{border-collapse:collapse;font-size:13px;width:100%}
+table.data th,table.data td{border:1px solid var(--rule);padding:6px 8px;text-align:left;white-space:nowrap}
+table.data th{background:#F3F5F8;font-weight:600}
+table.data .hl{background:var(--mark);font-weight:700}
+.scroll{overflow:auto}
+.doss{font-size:14.5px;max-width:80ch}
+.doss h3{font-size:15px;margin:22px 0 6px}
+.doss table{border-collapse:collapse;width:100%;font-size:13.5px}
+.doss td,.doss th{border-top:1px solid var(--rule2);padding:7px 6px;text-align:left;vertical-align:top}
+.dl{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.toast{position:fixed;bottom:20px;left:20px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:6px;display:none;z-index:30;font-size:14px}
+@media (max-width:1000px){
+  #home{grid-template-columns:1fr;gap:32px}
+  .grid,.grid.noview{grid-template-columns:1fr;height:auto}
+  .nav{border-right:0;border-bottom:1px solid var(--rule)}
+  .view{border-left:0;border-top:1px solid var(--rule);min-height:60vh}
+  .cols3{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="brand"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><rect x="3" y="2" width="14" height="18" rx="1.5" fill="none" stroke="#23408E" stroke-width="1.6"/><path d="M6 7h8M6 10.5h8M6 14h4" stroke="#23408E" stroke-width="1.6"/><rect x="11" y="12.5" width="8" height="4" fill="#FFE58A"/></svg>PaperAudit</div>
+  <span class="meta" id="barmeta">Revisión de papers con evidencia trazable</span>
+  <div class="sp"></div>
+  <button class="btn" id="newBtn" style="display:none" onclick="reset()">Nueva revisión</button>
+</div>
+
+<section id="home">
+  <div>
+    <h1>Revisa un paper contra su propia evidencia</h1>
+    <p class="lead">Sube el PDF y, si los tienes, sus datos. PaperAudit recalcula los números, revisa las estadísticas y te muestra la página, tabla o celda que respalda o contradice cada afirmación.</p>
+    <ul class="checks">
+      <li><b>Números</b><span>Recalcula porcentajes, tasas y conteos desde los CSV y XLSX y los compara con lo que reporta el paper.</span></li>
+      <li><b>Estadística</b><span>Comprueba p-valores contra su estadístico, valores Z, intervalos de confianza y proporciones.</span></li>
+      <li><b>Citas</b><span>Cada cita se vuelve a buscar en su fuente antes de mostrarse. Si no aparece literalmente, se descarta.</span></li>
+      <li><b>Contexto</b><span>Detecta fe de erratas, datasets públicos citados y lo que falta para poder evaluar un resultado.</span></li>
+    </ul>
+  </div>
+  <div>
+    <div class="panel" style="padding:18px">
+      <div class="drop" id="drop">
+        <h2>Archivos del paper</h2>
+        <p>Arrastra aquí el PDF y los archivos de apoyo, o <a href="#" onclick="pick();return false">selecciónalos</a>. El primer PDF se toma como el paper; los demás, como suplementos.</p>
+        <input type="file" id="fi" multiple hidden accept=".pdf,.csv,.tsv,.xlsx,.xls,.py,.r,.ipynb">
+        <div class="slots" id="slots"></div>
+      </div>
+      <div class="actions">
+        <div style="display:grid;gap:4px"><label class="opt"><input type="checkbox" id="online"> Consultar en internet datasets citados y correcciones (Crossref)</label>
+        <label class="opt"><input type="checkbox" id="runcode"> Ejecutar el código de los autores en una copia aislada</label></div>
+        <button class="btn primary" id="go" disabled onclick="runUpload()">Revisar paper</button>
+      </div>
+    </div>
+    <div class="samples" id="samplesBox" style="display:none">
+      <h3>Papers de la colección de prueba</h3>
+      <table class="stable" id="samples"></table>
+    </div>
+  </div>
+</section>
+
+<section id="loading">
+  <h2>Revisando el paper</h2>
+  <ul class="prog" id="prog"></ul>
+</section>
+
+<section id="ws">
+  <div class="head" id="head">
+    <div class="t">
+      <div><h1 id="title"></h1><div class="pid" id="pid"></div></div>
+      <div class="decision"><span class="d" id="dec"></span><div class="c" id="decc"></div><div style="margin-top:8px;display:flex;gap:6px;justify-content:flex-end"><a class="btn" id="dlpdf" href="#">PDF anotado</a><a class="btn" id="dlmd" href="#">Dossier</a></div></div>
+    </div>
+    <div class="summary">
+      <div class="vbar" id="vbar" aria-hidden="true"></div>
+      <div class="counts" id="counts"></div>
+    </div>
+    <div class="alert" id="alert"></div>
+  </div>
+  <div class="grid noview" id="grid">
+    <nav class="nav" id="nav"></nav>
+    <div class="main" id="main"></div>
+    <aside class="view" id="view">
+      <div class="vh"><div><div class="loc" id="vk"></div><div style="font-weight:600;font-size:14px" id="vt"></div><div class="loc" id="vl"></div></div><button class="x" onclick="closeView()" aria-label="Cerrar">×</button></div>
+      <div class="vb" id="vb"></div>
+    </aside>
+  </div>
+</section>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const KIND = {figure:"Figura del paper", table:"Tabla del PDF", data:"Celda de datos", recalculated:"Recálculo", paper:"Página del paper", supplement:"Suplemento", passage:"Pasaje relacionado", correction:"Fe de erratas"};
+const VES = {"Verified":"Verificado","Contradicted":"Contradicho","Cannot be assessed":"No evaluable"};
+const vcls = v => v==="Cannot be assessed" ? "na" : v;
+let FILES = [], D = null, EVS = [], CUR = "issues";
+
+/* ---------- archivos ---------- */
+const drop = $("#drop"), fi = $("#fi");
+function pick(){ fi.click(); }
+fi.onchange = () => { addFiles(fi.files); fi.value = ""; };
+["dragenter","dragover"].forEach(e => drop.addEventListener(e, ev => { ev.preventDefault(); drop.classList.add("over"); }));
+["dragleave","drop"].forEach(e => drop.addEventListener(e, ev => { ev.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", ev => addFiles(ev.dataTransfer.files));
+function role(f){
+  const n = f.name.toLowerCase();
+  if (n.endsWith(".pdf")) return (!FILES.some(x => x.role==="paper") || n==="paper.pdf") ? "paper" : "supp";
+  if (/\.(csv|tsv|xlsx|xls)$/.test(n)) return "data";
+  return "code";
+}
+function addFiles(list){
+  for (const f of list){
+    const r = role(f);
+    if (r==="paper" && f.name.toLowerCase()==="paper.pdf") FILES.forEach(x => { if (x.role==="paper") x.role = "supp"; });
+    FILES.push({file:f, role:r});
+  }
+  drawFiles();
+}
+function drawFiles(){
+  const lab = {paper:"Paper", data:"Datos", supp:"Suplemento", code:"Código"};
+  const kb = n => n > 1048576 ? (n/1048576).toFixed(1)+" MB" : Math.max(1, Math.round(n/1024))+" KB";
+  $("#slots").innerHTML = FILES.map((x,i) => `<div class="slot ${x.role}"><span class="r">${lab[x.role]}</span><span>${esc(x.file.name)} <span class="loc">${kb(x.file.size)}</span></span><button onclick="FILES.splice(${i},1);drawFiles()" aria-label="Quitar ${esc(x.file.name)}">Quitar</button></div>`).join("");
+  $("#go").disabled = !FILES.some(x => x.role==="paper");
+}
+fetch("/api/samples").then(r => r.json()).then(s => {
+  if (!s.length) return;
+  $("#samplesBox").style.display = "block";
+  $("#samples").innerHTML = s.map(x => {
+    const m = x.id.match(/^\d+_([A-Za-z]+)_(\d{4})_(.*)$/);
+    const name = m ? `${m[1]} et al.` : x.id, yr = m ? m[2] : "", topic = m ? m[3].replace(/_/g," ") : "";
+    return `<tr><td class="y">${esc(yr)}</td><td><b>${esc(name)}</b> <span class="loc">${esc(topic)}</span></td><td><button class="btn" onclick="runSample('${esc(x.id)}')">Revisar</button></td></tr>`;
+  }).join("");
+});
+
+/* ---------- ejecución ---------- */
+const STEPS = ["Leer el PDF y sus secciones","Indexar los datos celda por celda","Recalcular porcentajes, tasas y conteos","Comprobar la estadística reportada","Buscar fe de erratas y datasets citados","Verificar cada cita en su fuente","Escribir el dossier"];
+let timer;
+function showLoading(){
+  ["home","ws"].forEach(id => $("#"+id).style.display = "none");
+  $("#loading").style.display = "block";
+  $("#prog").innerHTML = STEPS.map(s => `<li><i></i>${s}</li>`).join("");
+  const li = [...document.querySelectorAll("#prog li")]; let i = 0; li[0].className = "on";
+  timer = setInterval(() => { if (i < li.length-1){ li[i].className = "done"; li[++i].className = "on"; } }, 420);
+}
+async function finish(r){
+  clearInterval(timer);
+  if (!r.ok){ toast("No se pudo revisar el paper: " + (await r.text()).slice(0,140)); reset(); return; }
+  D = await r.json(); render();
+}
+async function runUpload(){
+  const fd = new FormData(), key = {paper:"pdf", data:"data", supp:"supplements", code:"code"};
+  FILES.forEach(x => fd.append(key[x.role], x.file));
+  showLoading(); finish(await fetch(`/api/audit?online=${$("#online").checked}&run_code=${$("#runcode").checked}`, {method:"POST", body:fd}));
+}
+async function runSample(id){ showLoading(); finish(await fetch(`/api/audit_sample/${encodeURIComponent(id)}?online=${$("#online").checked}&run_code=${$("#runcode").checked}`, {method:"POST"})); }
+function reset(){
+  $("#home").style.display = "grid"; ["loading","ws"].forEach(id => $("#"+id).style.display = "none");
+  $("#newBtn").style.display = "none"; $("#barmeta").textContent = "Revisión de papers con evidencia trazable";
+  FILES = []; drawFiles(); window.scrollTo(0,0);
+}
+
+/* ---------- espacio de trabajo ---------- */
+function render(){
+  $("#loading").style.display = "none"; $("#ws").style.display = "block"; $("#newBtn").style.display = "inline-flex";
+  const C = D.claims, nv = C.filter(c=>c.verdict==="Verified").length, nc = C.filter(c=>c.verdict==="Contradicted").length, na = C.length-nv-nc;
+  const P = D.reporting_gaps.documented_problems, high = P.filter(p=>p.severity==="alta");
+  $("#barmeta").textContent = D.paper_id;
+  $("#title").textContent = D.title;
+  $("#pid").textContent = `${D.paper_id} · revisado en ${D.run.seconds} s · costo $0.00 · sin modelos de lenguaje`;
+  $("#dlpdf").href = `/api/report/${D.job}.pdf`; $("#dlmd").href = `/api/report/${D.job}.md`;
+  $("#dlpdf").style.display = (D.annotated_pdfs||[]).length ? "" : "none";
+  const r = D.recommendation; $("#dec").textContent = r.decision; $("#dec").className = "d " + r.decision.split(" ")[0];
+  $("#decc").textContent = "Confianza " + r.confidence.toLowerCase();
+  const t = Math.max(C.length,1);
+  $("#vbar").innerHTML = `<span style="width:${nv/t*100}%;background:var(--ok)"></span><span style="width:${nc/t*100}%;background:var(--bad)"></span>`;
+  const g = D.citation_guard;
+  $("#counts").innerHTML = `<span><b style="color:var(--ok)">${nv}</b>verificados</span><span><b style="color:var(--bad)">${nc}</b>contradichos</span><span><b style="color:var(--na)">${na}</b>no evaluables</span><span class="sep"></span><span><b>${g.kept}/${g.checked}</b>citas comprobadas en su fuente</span>`;
+  const a = $("#alert");
+  if (high.length || nc){ a.className = "alert bad"; a.textContent = `Se encontraron ${high.length} problema${high.length===1?"":"s"} grave${high.length===1?"":"s"} y ${nc} afirmación${nc===1?"":"es"} contradicha${nc===1?"":"s"} por la evidencia.`; }
+  else if (P.length){ a.className = "alert warn"; a.textContent = `Nada contradice al paper, pero hay ${P.length} punto${P.length===1?"":"s"} que conviene revisar.`; }
+  else { a.className = "alert good"; a.textContent = "Todo lo que se pudo comprobar coincide con lo reportado."; }
+  document.documentElement.style.setProperty("--headh", $("#head").offsetHeight + "px");
+  drawNav(); show("pdf"); closeView();
+}
+function drawNav(){
+  const C = D.claims, P = D.reporting_gaps.documented_problems;
+  const it = (id, label, n) => `<button data-s="${id}" onclick="show('${id}')">${label}${n!==undefined?`<span class="n">${n}</span>`:""}</button>`;
+  $("#nav").innerHTML =
+    `<div class="grp">Revisión</div>` + it("pdf","Paper anotado") + it("issues","Problemas encontrados",P.length) + it("claims","Todas las afirmaciones",C.length) + it("graph","Mapa de evidencia") +
+    `<div class="grp" style="margin-top:14px">Afirmaciones</div>` +
+    C.map(c => `<button class="cl" data-s="${c.id}" onclick="show('${c.id}')"><span class="dot ${vcls(c.verdict)}"></span><span><em>${c.id}</em> ${esc(c.claim.slice(0,70))}${c.claim.length>70?"…":""}</span></button>`).join("") +
+    `<div class="grp" style="margin-top:14px">Material</div>` + it("data","Datos y código",D.data_code_check.files.length) + it("ds","Datasets citados",D.datasets.length) + it("doss","Dossier y descargas");
+}
+function show(s){
+  CUR = s;
+  document.querySelectorAll("#nav button").forEach(b => b.classList.toggle("on", b.dataset.s===s));
+  EVS = [];
+  const m = $("#main"); m.scrollTop = 0;
+  if (s==="pdf") { m.innerHTML = vPdf(); }
+  else if (s==="issues") m.innerHTML = vIssues();
+  else if (s==="claims") m.innerHTML = vClaims("all");
+  else if (s==="graph") { closeView(); m.innerHTML = vGraphShell(); drawGraph(); }
+  else if (s==="data") m.innerHTML = vData();
+  else if (s==="ds") m.innerHTML = vDatasets();
+  else if (s==="doss") m.innerHTML = vDossier();
+  else { const c = D.claims.find(x => x.id===s); m.innerHTML = `<h2>Afirmación ${c.id}</h2><p class="sub">Extraída de ${esc(c.loc)}</p>` + claimBlock(c, true); }
+}
+function highlight(text, claim){
+  let h = esc(text);
+  const st = {};
+  const miss = (claim.reason.match(/sin evidencia para: ([^.]+)/) || [,""])[1].split(",").map(x=>x.trim()).filter(Boolean);
+  claim.evidence.forEach(e => { if (e.supports && e.supports!=="contexto" && e.supports!=="fe de erratas") st[e.supports] = "ok"; });
+  miss.forEach(x => st[x] = "na");
+  if (claim.verdict==="Contradicted") claim.issues.forEach(i => (i.quote||"").split(/[^\d.]+/).filter(x=>x.length>=3).forEach(x => st[x] = "bad"));
+  Object.keys(st).sort((a,b)=>b.length-a.length).forEach(k => {
+    const raw = k.replace("%","").trim(); if (!raw) return;
+    h = h.replace(new RegExp(`(?<![\\d.>])(${reEsc(esc(raw))}%?)(?![\\d<])`), `<mark class="${st[k]}">$1</mark>`);
+  });
+  return h;
+}
+function evList(c){
+  if (!c.evidence.length) return `<p class="loc" style="margin-top:8px">No hay evidencia localizable para esta afirmación.</p>`;
+  return `<ul class="evl">` + c.evidence.map(e => { const i = EVS.push(e)-1;
+    return `<li><button id="ev${i}" onclick="openEv(${i})"><span class="k">${KIND[e.kind]||e.kind}</span><span class="w">${esc(e.loc)}</span><span class="s">${e.supports==="contexto"?"contexto":"respalda "+esc(e.supports)}</span></button></li>`; }).join("") + `</ul>`;
+}
+function claimBlock(c, open){
+  return `<div class="item"><div class="ih"><h3>${c.id}</h3><span class="tag ${vcls(c.verdict)}">${VES[c.verdict]}</span><span class="loc">confianza ${esc(c.confidence)} · ${esc(c.loc)}</span></div>
+    <div class="ms">${highlight(c.claim, c)}</div><div class="reason">${esc(c.reason)}</div>${evList(c)}</div>`;
+}
+function vIssues(){
+  const P = D.reporting_gaps.documented_problems.slice().sort((a,b)=>(a.severity!=="alta")-(b.severity!=="alta"));
+  let h = `<h2>Problemas encontrados</h2><p class="sub">Inconsistencias detectadas al recalcular y comparar. Ordenadas por gravedad.</p>`;
+  h += P.length ? P.map(p => `<div class="item"><div class="ih"><h3>${esc(p.type)}</h3><span class="tag ${esc(p.severity)}">${p.severity==="alta"?"Grave":"A revisar"}</span></div>
+      <div class="loc">${esc(p.where)}</div><p class="detail">${esc(p.detail)}</p>${p.quote?`<div class="quote" style="margin-top:8px">${esc(p.quote)}</div>`:""}</div>`).join("")
+    : `<div class="item"><p class="detail">Los chequeos automáticos no encontraron inconsistencias.</p></div>`;
+  const M = D.reporting_gaps.missing_information;
+  if (M.length) h += `<h2 style="margin-top:28px">Información que falta</h2><ul class="plain">${M.map(m=>`<li>${esc(m)}</li>`).join("")}</ul>`;
+  h += `<h2 style="margin-top:28px">Preguntas para los autores</h2><ol class="plain">${D.questions.map(q=>`<li>${esc(q)}</li>`).join("")}</ol>`;
+  return h;
+}
+function vClaims(f){
+  const fl = [["all","Todas"],["Contradicted","Contradichas"],["Verified","Verificadas"],["Cannot be assessed","No evaluables"]];
+  const C = D.claims.filter(c => f==="all" || c.verdict===f);
+  return `<h2>Afirmaciones principales</h2><p class="sub">Los números resaltados en verde se reprodujeron, en rojo se contradicen y en gris no tienen evidencia disponible.</p>
+    <div class="filters">${fl.map(x=>`<button class="${x[0]===f?"on":""}" onclick="EVS=[];$('#main').innerHTML=vClaims('${x[0]}')">${x[1]}</button>`).join("")}</div>` +
+    (C.map(c => claimBlock(c)).join("") || `<p class="loc">No hay afirmaciones en esta categoría.</p>`);
+}
+function vGraphShell(){
+  return `<h2>Mapa de evidencia</h2><p class="sub">Cada afirmación conectada con las fuentes que la respaldan. Selecciona una fuente para abrirla en el visor.</p>
+  <div class="legend"><span><i style="background:var(--ok)"></i>Verificada</span><span><i style="background:var(--bad)"></i>Contradicha o problema</span><span><i style="background:var(--na)"></i>No evaluable</span><span><i style="background:#3E7C74"></i>Datos</span><span><i style="background:#B08A2E"></i>Recálculo</span><span><i style="background:#5B6F9E"></i>Paper</span><span><i style="background:#B0703A"></i>Fe de erratas</span>
+  <span style="margin-left:auto"><button class="btn" onclick="setLayout(true)">Jerárquico</button> <button class="btn" onclick="setLayout(false)">Libre</button></span></div><div id="graph"></div>`;
+}
+let net;
+const NCOL = {data:"#3E7C74", recalculated:"#B08A2E", paper:"#5B6F9E", supplement:"#7A6A9E", passage:"#8FA3B8", correction:"#B0703A"};
+function gopts(h){ return {layout:{hierarchical:{enabled:h,direction:"LR",sortMethod:"directed",levelSeparation:300,nodeSpacing:58}},physics:{enabled:!h,stabilization:{iterations:150}},
+  nodes:{font:{size:12.5,face:"-apple-system, Segoe UI, Roboto, Arial",color:"#1B2430"},margin:{top:7,bottom:7,left:9,right:9},widthConstraint:{maximum:230},borderWidth:1,shape:"box",shapeProperties:{borderRadius:3}},
+  edges:{arrows:{to:{enabled:true,scaleFactor:.5}},smooth:{type:"cubicBezier",forceDirection:"horizontal"},font:{size:10,color:"#7A8494",strokeWidth:3},color:{color:"#B9C2CE",highlight:"#23408E"}},
+  interaction:{hover:true,tooltipDelay:80}}; }
+function drawGraph(){
+  const g = JSON.parse(JSON.stringify(D.graph));
+  const vc = {"Verified":"#2F7D4F","Contradicted":"#B3261E","Cannot be assessed":"#6B7280"};
+  g.nodes.forEach(n => {
+    const src = D.graph.nodes.find(x => x.id===n.id);
+    if (n.id==="paper") Object.assign(n, {color:{background:"#23408E",border:"#23408E"}, font:{color:"#fff",size:13.5}});
+    else if (src.claim){ const c = D.claims.find(x=>x.id===src.claim); Object.assign(n, {color:{background:"#fff",border:vc[c.verdict]}, borderWidth:2, font:{color:"#1B2430"}, label:`${c.id} · ${VES[c.verdict]}\n${c.claim.slice(0,70)}…`}); }
+    else if (src.ev){ const col = NCOL[src.ev.kind]||"#8FA3B8"; Object.assign(n, {shape:"box", color:{background:col+"1A",border:col}, font:{color:"#1B2430",size:12}}); }
+    else if (n.id.startsWith("I::")) Object.assign(n, {color:{background:"#F9E7E5",border:"#B3261E"}, font:{color:"#7A1A14"}, label:n.label.replace("⚠ ","")});
+    else if (n.id.startsWith("D::")) Object.assign(n, {shape:"box", color:{background:"#E8EDF8",border:"#23408E"}, label:n.label.replace("🗄 ","")});
+    if (n.title){ const d = document.createElement("div"); d.style.maxWidth = "360px"; d.style.whiteSpace = "normal"; d.style.font = "13px/1.45 -apple-system,Segoe UI,Arial"; d.textContent = n.title; n.title = d; }
+    if (typeof n.label === "string") n.label = n.label.replace(/[✅❌⚪]/g,"").trim();
+  });
+  net = new vis.Network($("#graph"), {nodes:new vis.DataSet(g.nodes), edges:new vis.DataSet(g.edges)}, gopts(true));
+  net.on("click", e => { if (!e.nodes.length) return; const n = D.graph.nodes.find(x => x.id===e.nodes[0]);
+    if (n && n.ev){ EVS.push(n.ev); openEv(EVS.length-1); } else if (n && n.claim) show(n.claim); });
+}
+function setLayout(h){ net && net.setOptions(gopts(h)); }
+function vData(){
+  const dc = D.data_code_check, li = a => a.length ? `<ul class="plain">${a.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>` : `<p class="loc">Nada en esta categoría.</p>`;
+  return `<h2>Datos y código</h2><p class="sub">Qué archivos se recibieron, qué se pudo comprobar con ellos y qué no se pudo ejecutar.</p>
+   <table class="doss" style="margin-bottom:22px">${dc.files.map(f=>`<tr><td>${esc(f.file)}</td><td>${esc(f.status)}</td><td class="loc">${esc(f.detail)}</td></tr>`).join("") || "<tr><td>No se recibieron archivos de datos.</td></tr>"}</table>
+   ${(dc.reanalysis||[]).length ? `<h3 style="font-size:15px;margin:0 0 6px">Re-análisis desde los datos</h3><p class="sub" style="margin-bottom:6px">Pruebas estadísticas rehechas a partir de los conteos y frecuencias entregados.</p>${li(dc.reanalysis)}<div style="height:18px"></div>` : ""}
+   ${(D.figures||[]).length ? `<h3 style="font-size:15px;margin:0 0 6px">Figuras y tablas del paper</h3><table class="doss" style="margin-bottom:18px">${D.figures.map(f=>`<tr><td><b>${esc(f.label)}</b></td><td class="loc">p. ${f.page}</td><td class="loc">citada ${f.cited} vez/veces${f.panels.length?` · paneles ${esc(f.panels.join(""))}`:""}</td><td class="loc">${esc(f.caption.slice(0,110))}…</td></tr>`).join("")}</table>` : ""}
+   ${(dc.pdf_tables||[]).length ? `<p class="loc" style="margin:0 0 14px">${dc.pdf_tables.length} tabla(s) leídas del PDF como celdas: ${dc.pdf_tables.map(t=>esc(t.where)).join("; ")}</p>` : ""}
+   <div class="cols3"><div><h3 style="color:var(--ok)">Comprobado</h3>${li(dc.verified)}</div><div><h3 style="color:var(--bad)">No coincide</h3>${li(dc.failed)}</div><div><h3 style="color:var(--ink2)">No ejecutado</h3>${li(dc.not_run)}</div></div>`;
+}
+function vDatasets(){
+  const cr = D.crossref;
+  const crh = cr ? `<div class="item"><div class="ih"><h3>Registro en Crossref</h3>${cr.error?`<span class="tag na">sin conexión</span>`:(cr.updates||[]).length?`<span class="tag media">${cr.updates.length} actualización(es)</span>`:`<span class="tag Verified">sin correcciones ni retractaciones</span>`}</div>
+     <div class="loc">doi:${esc(cr.doi)}${cr.cited_by!=null?` · citado ${cr.cited_by} veces`:""}</div>${(cr.updates||[]).map(u=>`<p class="detail">${esc(u.type)} del ${esc(u.date)}: <a target="_blank" rel="noopener" href="https://doi.org/${esc(u.doi)}">${esc(u.doi)}</a></p>`).join("")}</div>`
+     : `<p class="loc">Activa “Consultar en internet” para revisar en Crossref si el paper tiene correcciones o retractaciones.</p>`;
+  return `<h2>Datasets citados</h2><p class="sub">Repositorios, accesiones y cohortes que el paper menciona como fuente de datos.</p>${crh}<div style="height:12px"></div>` +
+    (D.datasets.length ? `<table class="doss">${D.datasets.map(x=>`<tr><td><b>${esc(x.id)}</b></td><td>${esc(x.kind)}</td><td class="loc">${esc(x.where)}${x.online?" · "+esc(x.online):""}</td><td>${x.url?`<a target="_blank" rel="noopener" href="${esc(x.url)}">Abrir</a>`:""}</td></tr>`).join("")}</table>`
+      : `<p class="detail">El paper no cita accesiones públicas (GEO, Synapse, dbGaP, Zenodo, GitHub u otras).</p>`);
+}
+function vDossier(){
+  const C = D.claims;
+  return `<h2>Dossier de revisión</h2><p class="sub">El informe completo en el formato de la competencia.</p>
+  <div class="dl">${(D.annotated_pdfs||[]).length?`<a class="btn primary" href="/api/report/${D.job}.pdf">Descargar PDF anotado</a>`:""}<a class="btn" href="/api/report/${D.job}.md">Descargar Markdown</a><a class="btn" href="/api/report/${D.job}.html">Descargar HTML con mapa</a><a class="btn" href="/api/report/${D.job}.json">Descargar JSON</a></div>
+  <div class="doss"><h3>Resumen</h3><p class="ms" style="font-size:15px">${esc(D.summary)}</p>
+  <h3>Afirmaciones principales</h3><ol class="plain">${C.map(c=>`<li>${esc(c.claim)} <span class="loc">(${esc(c.loc)})</span></li>`).join("")}</ol>
+  <h3>Chequeo de evidencia</h3><table>${C.map(c=>`<tr><td>${c.id}</td><td><span class="tag ${vcls(c.verdict)}">${VES[c.verdict]}</span></td><td>${esc(c.confidence)}</td><td>${esc(c.reason)}</td></tr>`).join("")}</table>
+  <h3>Datos y código</h3><p>${D.data_code_check.verified.length} comprobaciones correctas, ${D.data_code_check.failed.length} que no coinciden y ${D.data_code_check.not_run.length} elementos no ejecutados.</p>
+  <h3>Vacíos de reporte</h3><ul class="plain">${D.reporting_gaps.documented_problems.map(p=>`<li><b>${esc(p.type)}</b>: ${esc(p.detail)}</li>`).join("")}${D.reporting_gaps.missing_information.map(m=>`<li>${esc(m)}</li>`).join("")}</ul>
+  <h3>Preguntas para los autores</h3><ol class="plain">${D.questions.map(q=>`<li>${esc(q)}</li>`).join("")}</ol>
+  <h3>Recomendación</h3><p><b>${esc(D.recommendation.decision)}</b>, confianza ${esc(D.recommendation.confidence.toLowerCase())}. ${esc(D.recommendation.reason)}</p></div>`;
+}
+
+
+/* ---------- paper anotado ---------- */
+let PDFSRC = 0, ONLYMARKED = true, ANN = [];
+const TYPEN = {claim:"c", evidence:"e", issue:"i"};
+function pageHtml(src, p, focusFn){
+  const pct = (v, t) => (v / t * 100).toFixed(3) + "%";
+  const placed = [];
+  let h = `<div class="pg" id="pg-${esc(src.replace(/[^\w]/g,"_"))}-${p.n}" style="aspect-ratio:${p.w}/${p.h}"><img loading="lazy" alt="Página ${p.n}" src="/api/page/${D.job}?source=${encodeURIComponent(src)}&page=${p.n}"><span class="pn">${esc(src)} · p. ${p.n}</span>`;
+  p.annots.forEach(a => {
+    const i = ANN.push(a) - 1, foc = focusFn && focusFn(a) ? " focus" : "";
+    a.rects.forEach((r, k) => {
+      h += `<div class="an ${a.type} ${a.tone}${foc}" style="left:${pct(r[0],p.w)};top:${pct(r[1],p.h)};width:${pct(r[2]-r[0],p.w)};height:${pct(r[3]-r[1],p.h)}" title="${esc(a.title + (a.text ? " — " + a.text : ""))}" onclick="openAnn(${i})"></div>`;
+    });
+    if (a.label && a.rects.length){
+      const r = a.rects[0], side = a.type==="issue" ? "right" : "left";
+      const n = placed.filter(q => q.side===side && Math.abs(q.y - r[1]) < 14).length;
+      placed.push({side, y:r[1]});
+      h += `<span class="mtag ${a.tone} ${TYPEN[a.type]||""}" style="top:${pct(r[1],p.h)};${side}:${4 + n*38}px;${side==="right"?"left:auto":""}" onclick="openAnn(${i})">${esc(a.type==="evidence" ? "ev " + a.label : a.label)}</span>`;
+    }
+  });
+  return h + `</div>`;
+}
+function vPdf(){
+  ANN = [];
+  const S = D.annotated || [];
+  if (!S.length) return `<h2>Paper anotado</h2><p class="detail">No se pudo generar la vista anotada de este PDF.</p>`;
+  const src = S[Math.min(PDFSRC, S.length-1)];
+  const marked = src.pages.filter(p => p.annots.length);
+  const pages = ONLYMARKED && marked.length ? marked : src.pages;
+  const cnt = t => src.pages.reduce((n,p) => n + p.annots.filter(a => a.type===t).length, 0);
+  return `<h2>Paper anotado</h2><p class="sub">Las afirmaciones se subrayan con el color de su veredicto, los números se enmarcan, la evidencia se resalta en amarillo y los problemas en rojo. Haz clic en cualquier marca para ver el detalle.</p>
+  <div class="pdfbar">${S.length>1?`<select onchange="PDFSRC=+this.value;show('pdf')">${S.map((x,i)=>`<option value="${i}" ${i===PDFSRC?"selected":""}>${esc(x.source)}</option>`).join("")}</select>`:""}
+    <label><input type="checkbox" checked onchange="tg('claim',this)"> Afirmaciones (${cnt("claim")})</label>
+    <label><input type="checkbox" checked onchange="tg('num',this)"> Números</label>
+    <label><input type="checkbox" checked onchange="tg('evidence',this)"> Evidencia (${cnt("evidence")})</label>
+    <label><input type="checkbox" checked onchange="tg('issue',this)"> Problemas (${cnt("issue")})</label>
+    <label><input type="checkbox" ${ONLYMARKED?"checked":""} onchange="ONLYMARKED=this.checked;show('pdf')"> Solo páginas con marcas</label></div>
+  <div class="jump">${marked.map(p => `<button onclick="document.getElementById('pg-${esc(src.source.replace(/[^\w]/g,"_"))}-${p.n}').scrollIntoView({behavior:'smooth'})">p. ${p.n}${p.annots.some(a=>a.tone==="bad")?"<b>●</b>":""}</button>`).join("")}</div>
+  <div class="pdfwrap" id="pdfwrap">${pages.map(p => pageHtml(src.source, p)).join("")}</div>`;
+}
+function tg(t, el){ $("#pdfwrap").classList.toggle("hide-" + t, !el.checked); }
+function openAnn(i){
+  const a = ANN[i];
+  $("#grid").classList.remove("noview");
+  $("#vk").textContent = {claim:"Afirmación", num:"Número", evidence:"Evidencia", issue:"Problema"}[a.type];
+  $("#vt").textContent = a.title; $("#vl").textContent = "";
+  const c = D.claims.find(x => x.id===a.ref);
+  let h = a.text ? `<p class="detail">${esc(a.text)}</p>` : "";
+  if (c){ EVS = []; h += `<div class="ms" style="font-size:15px">${highlight(c.claim, c)}</div><div class="reason">${esc(c.reason)}</div>${evList(c)}<p><button class="btn" onclick="show('${c.id}')">Abrir afirmación ${c.id}</button></p>`; }
+  else if (a.ref==="issues") h += `<p><button class="btn" onclick="show('issues')">Ver todos los problemas</button></p>`;
+  $("#vb").innerHTML = h;
+}
+
+/* ---------- visor ---------- */
+async function openEv(i){
+  const e = EVS[i];
+  document.querySelectorAll(".evl button").forEach(b => b.classList.toggle("sel", b.id==="ev"+i));
+  $("#grid").classList.remove("noview");
+  $("#vk").textContent = (KIND[e.kind]||e.kind) + (e.guard ? " · cita " + e.guard : "");
+  $("#vt").textContent = e.supports==="contexto" ? "Pasaje relacionado" : "Respalda el valor " + e.supports;
+  $("#vl").textContent = e.loc;
+  const vb = $("#vb"), mk = t => { const raw = (e.supports||"").replace("%","").trim(); let h = esc(t); if (raw && raw!=="contexto") h = h.replace(new RegExp(`(?<![\\d.])(${reEsc(raw)})(?![\\d])`), "<mark>$1</mark>"); return h; };
+  if (e.source){
+    const S = (D.annotated||[]).find(x => x.source===e.source), P = S && S.pages.find(p => p.n===e.page);
+    const pg = P ? pageHtml(e.source, P, a => a.type==="evidence" && a.text===e.loc || a.type==="claim" && e.kind==="claim") : "";
+    vb.innerHTML = `<div class="quote">${mk(e.quote)}</div>` + (pg ? `<div class="pdfwrap">${pg}</div>` : "") + `<a class="loc" target="_blank" href="/api/file/${D.job}/${encodeURI(e.source)}#page=${e.page}">Abrir el PDF original en esta página</a>`;
+    const f = vb.querySelector(".an.focus"); if (f) setTimeout(() => f.scrollIntoView({block:"center", behavior:"smooth"}), 250);
+  } else if (e.kind==="data" && e.row){
+    vb.innerHTML = `<p class="loc">Cargando fila ${e.row}…</p>`;
+    const r = await fetch(`/api/row/${D.job}?file=${encodeURIComponent(e.file)}&sheet=${encodeURIComponent(e.sheet||"")}&row=${e.row}`);
+    if (!r.ok){ vb.innerHTML = `<p class="detail">No se pudo leer esa fila del archivo.</p>`; return; }
+    const t = await r.json();
+    vb.innerHTML = (t.title?`<b style="font-size:14px">${esc(t.title)}</b>`:"") + `<p class="loc" style="margin:0">${esc(e.file)}${e.sheet?", hoja "+esc(e.sheet):""}, fila ${e.row}</p>
+      <div class="scroll"><table class="data"><tr><th>fila</th>${t.columns.map(c=>`<th class="${c===e.col?"hl":""}">${esc(c)}</th>`).join("")}</tr><tr><td>${e.row}</td>${t.values.map((v,j)=>`<td class="${t.columns[j]===e.col?"hl":""}">${esc(v)}</td>`).join("")}</tr></table></div>
+      <p class="detail">La celda resaltada contiene ${esc(e.quote)}, el mismo valor que reporta el paper (${esc(e.supports)}).</p>`;
+  } else {
+    vb.innerHTML = `<p class="detail"><b>Valor recalculado a partir de los datos</b></p><div class="quote" style="border-left-color:#B08A2E">${esc(e.quote)}</div><p class="loc">Archivo: ${esc(e.file||"")}${e.sheet?", hoja "+esc(e.sheet):""}</p>`;
+  }
+}
+function closeView(){ $("#grid").classList.add("noview"); document.querySelectorAll(".evl button").forEach(b => b.classList.remove("sel")); }
+document.addEventListener("keydown", e => { if (e.key==="Escape") closeView(); });
+function toast(t){ const el = $("#toast"); el.textContent = t; el.style.display = "block"; setTimeout(() => el.style.display = "none", 4500); }
+</script>
+</body>
+</html>
