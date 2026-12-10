@@ -1,0 +1,1542 @@
+{
+  "paper_id": "03_Strittmatter_1993_APOE_Alzheimers",
+  "main_pdf": "paper.pdf",
+  "title": "Apolipoprotein E: high-avidity binding to beta-amyloid and increased frequency of type 4 allele in late-onset familial Alzheimer disease",
+  "summary": "ABSTRACT Apolipoprotein E is immunochemically localized to the senile plaques, vascular amyloid, and neuroflbrillary tangles of Alzheimer diwase. In vitro, apolipoprotein E in cerebrospinal fluid binds to synthetic 13A4 peptide (the primary constituent of the senile plaque) with high avidity. Amino acids 12-28 of the flA4 peptide are required. The gene for apolipoprotein E is located on chromosome 19q13.2, within the region previously associated with linkage of late-onset familial Alzheimer diseas. Analysis of apolipoprotein E alleles in Alzheimer disease and controls demonstrated that there was a highiy significant assocition of apolipoprotein E type 4 alele (APOE The alele frequency of the APOE-e4 in 30 random affected patients, each from a different Azheimer disease family, was 0.50 t 0.06; the aUlele frequency of APOE-e4 in 91 age-matched unrelated controls was 0.16 ± 0.03 (Z = 2.44, P = 0.014). A functional role of the apolipoprotein E-E4 isoform in the pathogenesis of…",
+  "claims": [
+    {
+      "id": "C1",
+      "claim": "Amino acids 12-28 of the flA4 peptide are required.",
+      "loc": "paper.pdf p.1, Abstract",
+      "sentence_id": 7,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Verified",
+      "verdict_es": "Verificado",
+      "confidence": "media",
+      "reason": "Los 2 valores del claim se reproducen en tablas/resultados del paper.",
+      "evidence": [
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.3, Results",
+          "quote": "The 12-28 hydropathic mimic peptide contains different amino acids than ,BA4-(12-28) but has a hydropathy profile very similar to /A4-(12-28) (Fig. 3).",
+          "supports": "12",
+          "sentence_id": 101,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.3, Results",
+          "quote": "The 12-28 hydropathic mimic peptide contains different amino acids than ,BA4-(12-28) but has a hydropathy profile very similar to /A4-(12-28) (Fig. 3).",
+          "supports": "28",
+          "sentence_id": 101,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.3, Results",
+          "quote": "The even-hydropathy peptide contains the same amino acids as ,(A4-(12-28) but has a hydropathic profile different from ,BA4-(12-28) (Fig. 3).",
+          "supports": "contexto",
+          "sentence_id": 99,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C2",
+      "claim": "The alele frequency of the APOE-e4 in 30 random affected patients, each from a different Azheimer disease family, was 0.50 t 0.06; the aUlele frequency of APOE-e4 in 91 age-matched unrelated controls was 0.16 ± 0.03 (Z = 2.44, P = 0.014).",
+      "loc": "paper.pdf p.1, Abstract",
+      "sentence_id": 11,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Contradicted",
+      "verdict_es": "Contradicho",
+      "confidence": "alta",
+      "reason": "Estadístico Z no coincide con los valores reportados: Con esos valores Z = |0.5-0.16|/√(0.06²+0.03²) = 5.07 (p ≈ 4e-07), no 2.44. La conclusión (significativo) se mantiene, pero el estadístico reportado no se puede reproducir.",
+      "evidence": [
+        {
+          "kind": "data",
+          "loc": "data/reported_e4_frequency_one_patient_per_family.csv fila 2, columna 'people'",
+          "quote": "30",
+          "supports": "30",
+          "file": "data/reported_e4_frequency_one_patient_per_family.csv",
+          "sheet": "",
+          "row": 2,
+          "col": "people",
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_1_allele_frequencies.csv (recalculado: χ² recalculado E3 familial_alzheimers vs study_controls = 30.44)",
+          "quote": "χ² recalculado E3 familial_alzheimers vs study_controls = 30.44",
+          "supports": "30",
+          "file": "data/table_1_allele_frequencies.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Materials And Methods",
+          "quote": "Affected individuals used in the allele association study were randomly selected subjects from each of 30 families with familial Alzheimer disease.",
+          "supports": "30",
+          "sentence_id": 77,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/reported_e4_frequency_one_patient_per_family.csv fila 2, columna 'reported_e4_allele_frequency'",
+          "quote": "0.5",
+          "supports": "0.50",
+          "file": "data/reported_e4_frequency_one_patient_per_family.csv",
+          "sheet": "",
+          "row": 2,
+          "col": "reported_e4_allele_frequency",
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_1_allele_frequencies.csv (recalculado: χ² recalculado E4 familial_alzheimers vs study_controls = 50.49)",
+          "quote": "χ² recalculado E4 familial_alzheimers vs study_controls = 50.49",
+          "supports": "0.50",
+          "file": "data/table_1_allele_frequencies.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.3, Results",
+          "quote": "Association studies ofAPOE alleles usingDNA samples from one randomly selected familial Alzheimer disease patient from each of 30 families and from 91 age-matched unrelated controls showed that the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequ",
+          "supports": "0.50",
+          "sentence_id": 123,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/reported_e4_frequency_one_patient_per_family.csv fila 2, columna 'reported_plus_minus_value'",
+          "quote": "0.06",
+          "supports": "0.06",
+          "file": "data/reported_e4_frequency_one_patient_per_family.csv",
+          "sheet": "",
+          "row": 2,
+          "col": "reported_plus_minus_value",
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_1_allele_frequencies.csv (recalculado: OR recalculado E4 familial_alzheimers vs study_controls = 5.67)",
+          "quote": "OR recalculado E4 familial_alzheimers vs study_controls = 5.67",
+          "supports": "0.06",
+          "file": "data/table_1_allele_frequencies.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.3, Results",
+          "quote": "Association studies ofAPOE alleles usingDNA samples from one randomly selected familial Alzheimer disease patient from each of 30 families and from 91 age-matched unrelated controls showed that the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequ",
+          "supports": "0.06",
+          "sentence_id": 123,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/reported_e4_frequency_one_patient_per_family.csv fila 3, columna 'people'",
+          "quote": "91",
+          "supports": "91",
+          "file": "data/reported_e4_frequency_one_patient_per_family.csv",
+          "sheet": "",
+          "row": 3,
+          "col": "people",
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Materials And Methods",
+          "quote": "Controls used in the study were 91 unrelated grandparents from the Centre d'Etude du Polymorphisme Humain (16).",
+          "supports": "91",
+          "sentence_id": 80,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/reported_e4_frequency_one_patient_per_family.csv fila 3, columna 'reported_e4_allele_frequency'",
+          "quote": "0.16",
+          "supports": "0.16",
+          "file": "data/reported_e4_frequency_one_patient_per_family.csv",
+          "sheet": "",
+          "row": 3,
+          "col": "reported_e4_allele_frequency",
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_1_allele_frequencies.csv (recalculado: mediana de 'study_controls_frequency' = 0.16)",
+          "quote": "mediana de 'study_controls_frequency' = 0.16",
+          "supports": "0.16",
+          "file": "data/table_1_allele_frequencies.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.3, Results",
+          "quote": "Association studies ofAPOE alleles usingDNA samples from one randomly selected familial Alzheimer disease patient from each of 30 families and from 91 age-matched unrelated controls showed that the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequ",
+          "supports": "0.16",
+          "sentence_id": 123,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        },
+        {
+          "kind": "data",
+          "loc": "data/reported_e4_frequency_one_patient_per_family.csv fila 3, columna 'reported_plus_minus_value'",
+          "quote": "0.03",
+          "supports": "0.03",
+          "file": "data/reported_e4_frequency_one_patient_per_family.csv",
+          "sheet": "",
+          "row": 3,
+          "col": "reported_plus_minus_value",
+          "guard": "verificada"
+        },
+        {
+          "kind": "recalculated",
+          "loc": "data/table_1_allele_frequencies.csv (recalculado: χ² recalculado E2 familial_alzheimers vs reference_20_controls = 3.08)",
+          "quote": "χ² recalculado E2 familial_alzheimers vs reference_20_controls = 3.08",
+          "supports": "0.03",
+          "file": "data/table_1_allele_frequencies.csv",
+          "sheet": "",
+          "row": null,
+          "col": null,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.3, Results",
+          "quote": "Association studies ofAPOE alleles usingDNA samples from one randomly selected familial Alzheimer disease patient from each of 30 families and from 91 age-matched unrelated controls showed that the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequ",
+          "supports": "0.03",
+          "sentence_id": 123,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        },
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.3, Results",
+          "quote": "Association studies ofAPOE alleles usingDNA samples from one randomly selected familial Alzheimer disease patient from each of 30 families and from 91 age-matched unrelated controls showed that the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequ",
+          "supports": "2.44",
+          "sentence_id": 123,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.3, Results",
+          "quote": "Association studies ofAPOE alleles usingDNA samples from one randomly selected familial Alzheimer disease patient from each of 30 families and from 91 age-matched unrelated controls showed that the frequency of the APOE-e4 allele in the 30 patients (0.50 ± 0.06) differed significantly from the frequ",
+          "supports": "contexto",
+          "sentence_id": 123,
+          "source": "paper.pdf",
+          "page": 3,
+          "guard": "verificada"
+        }
+      ],
+      "issues": [
+        {
+          "type": "Estadístico Z no coincide con los valores reportados",
+          "severity": "alta",
+          "where": "paper.pdf p.1, Abstract",
+          "quote": "0.5 ± 0.06 vs 0.16 ± 0.03, Z = 2.44",
+          "detail": "Con esos valores Z = |0.5-0.16|/√(0.06²+0.03²) = 5.07 (p ≈ 4e-07), no 2.44. La conclusión (significativo) se mantiene, pero el estadístico reportado no se puede reproducir.",
+          "sentence_id": 11,
+          "source": "paper.pdf",
+          "page": 1,
+          "sentence_text": "The alele frequency of the APOE-e4 in 30 random affected patients, each from a different Azheimer disease family, was 0.50 t 0.06; the aUlele frequency of APOE-e4 in 91 age-matched unrelated controls was 0.16 ± 0.03 (Z = 2.44, P = 0.014)."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "claim": "In the peripheral nervous system, the synthesis of ApoE increases 250- to 350-fold within 3 weeks of sciatic nerve crush, and ApoE constitutes 5% ofthe total soluble extracellular protein (2, 6).",
+      "loc": "paper.pdf p.1, Abstract",
+      "sentence_id": 17,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "1/3 valores encontrados; sin evidencia para: 250, 350.",
+      "evidence": [
+        {
+          "kind": "paper",
+          "loc": "paper.pdf p.2, Fig. 1",
+          "quote": "CSF proteins were visualized by silver-staining (Upper), or CSF ApoE was visualized by immunoreactivity (Lower), after incubation with immobilized ,A4-(12-28) or the even-hydropathy peptide (E.H.; see Fig. 3) and elution with phosphate-buffered saline alone (lanes 1) or containing 5% SDS (lanes 2), ",
+          "supports": "5%",
+          "sentence_id": 93,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        },
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.2, Results",
+          "quote": "This contaminant protein was identified by protein microsequencing to be ApoE.",
+          "supports": "contexto",
+          "sentence_id": 84,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C4",
+      "claim": "We used this assay to screen partially purified serine-protease inhibitors (\"serpins\") for their ability to bind ,1A4 peptide and found that ApoE was a minor protein contaminant that remained tightly bound to ,BA4 peptide.",
+      "loc": "paper.pdf p.1, Abstract",
+      "sentence_id": 31,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.2, Results",
+          "quote": "Using the in vitro assay described here, we found that antithrombin, a related protein, did not bind the fA4 peptide but a contaminant protein did.",
+          "supports": "contexto",
+          "sentence_id": 83,
+          "source": "paper.pdf",
+          "page": 2,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "C5",
+      "claim": "We show here that (i) ApoE in cerebrospinal fluid (CSF) binds with high avidity to immobilized ,BA4 peptide and to small peptide domains of 8A4 peptide; (ii) senile plaques, vascular amyloid, and neurofibrillary tangles in vivo contain ApoE; and (iii) APOE allele frequency analyses in patients with familial Alzheimer disease reveal an unexpected overrepresentation of the APOE-e4 allele in late-onset familial Alzheimer disease compared with age-matched, unrelated controls.",
+      "loc": "paper.pdf p.1, Abstract",
+      "sentence_id": 32,
+      "source": "paper.pdf",
+      "page": 1,
+      "verdict": "Cannot be assessed",
+      "verdict_es": "No evaluable",
+      "confidence": "baja",
+      "reason": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+      "evidence": [
+        {
+          "kind": "passage",
+          "loc": "paper.pdf p.1, Front",
+          "quote": "Apolipoprotein E: High-avidity binding to ,B-amyloid and increased frequency of type 4 allele in late-onset familial Alzheimer disease",
+          "supports": "contexto",
+          "sentence_id": 1,
+          "source": "paper.pdf",
+          "page": 1,
+          "guard": "verificada"
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "data_code_check": {
+    "verified": [
+      "data/table_1_allele_frequencies.csv: frecuencias de 'familial_alzheimers_frequency' suman 1.00 (≈1, OK por redondeo)",
+      "data/table_1_allele_frequencies.csv: frecuencias de 'study_controls_frequency' suman 0.99 (≈1, OK por redondeo)",
+      "data/table_1_allele_frequencies.csv: frecuencias de 'reference_20_controls_frequency' suman 1.00 (≈1, OK por redondeo)",
+      "data/reported_e4_frequency_one_patient_per_family.csv, fila 2: el ± 0.06 coincide con el error estándar √(p(1-p)/2n) (alelos) = 0.065",
+      "data/reported_e4_frequency_one_patient_per_family.csv, fila 3: el ± 0.03 coincide con el error estándar √(p(1-p)/2n) (alelos) = 0.027",
+      "paper.pdf p.1, Abstract: Z = 2.44 → p = 0.0147, consistente con P = 0.014",
+      "5 figuras/tablas indexadas con su leyenda y página; 5 citadas en el texto"
+    ],
+    "failed": [],
+    "not_run": [],
+    "files": [
+      {
+        "file": "data/reported_e4_frequency_one_patient_per_family.csv",
+        "status": "leído",
+        "detail": "1 hoja(s), 2 filas"
+      },
+      {
+        "file": "data/table_1_allele_frequencies.csv",
+        "status": "leído",
+        "detail": "1 hoja(s), 3 filas"
+      }
+    ],
+    "reanalysis": [
+      "data/table_1_allele_frequencies.csv, fila 2 (E2): familial_alzheimers 7/166 vs study_controls 18/182 → χ²(1) = 4.19, p = 0.041, OR = 0.40",
+      "data/table_1_allele_frequencies.csv, fila 3 (E3): familial_alzheimers 73/166 vs study_controls 133/182 → χ²(1) = 30.44, p = 3.4e-08, OR = 0.29",
+      "data/table_1_allele_frequencies.csv, fila 4 (E4): familial_alzheimers 86/166 vs study_controls 29/182 → χ²(1) = 50.49, p = 1.2e-12, OR = 5.67",
+      "data/table_1_allele_frequencies.csv, fila 2 (E2): familial_alzheimers 7/166 vs reference_20_controls 160/2000 → χ²(1) = 3.08, p = 0.079, OR = 0.51",
+      "data/table_1_allele_frequencies.csv, fila 3 (E3): familial_alzheimers 73/166 vs reference_20_controls 1560/2000 → χ²(1) = 95.64, p = 1.4e-22, OR = 0.22",
+      "data/table_1_allele_frequencies.csv, fila 4 (E4): familial_alzheimers 86/166 vs reference_20_controls 280/2000 → χ²(1) = 156.02, p = 8.4e-36, OR = 6.60"
+    ],
+    "pdf_tables": [
+      {
+        "where": "paper.pdf p.4, tabla PDF 1",
+        "rows": 3,
+        "cols": 4,
+        "bbox": [
+          56.5,
+          651.9,
+          261.5,
+          718.6
+        ]
+      }
+    ]
+  },
+  "reporting_gaps": {
+    "documented_problems": [
+      {
+        "type": "Estadístico Z no coincide con los valores reportados",
+        "severity": "alta",
+        "where": "paper.pdf p.1, Abstract",
+        "quote": "0.5 ± 0.06 vs 0.16 ± 0.03, Z = 2.44",
+        "detail": "Con esos valores Z = |0.5-0.16|/√(0.06²+0.03²) = 5.07 (p ≈ 4e-07), no 2.44. La conclusión (significativo) se mantiene, pero el estadístico reportado no se puede reproducir.",
+        "sentence_id": 11,
+        "source": "paper.pdf",
+        "page": 1,
+        "sentence_text": "The alele frequency of the APOE-e4 in 30 random affected patients, each from a different Azheimer disease family, was 0.50 t 0.06; the aUlele frequency of APOE-e4 in 91 age-matched unrelated controls was 0.16 ± 0.03 (Z = 2.44, P = 0.014)."
+      }
+    ],
+    "missing_information": [
+      "Los datos provistos son transcripciones de tablas/figuras publicadas, no datos a nivel de participante: la reproducción es de consistencia, no un re-análisis completo.",
+      "No se proporcionó código de análisis.",
+      "El resumen no reporta intervalos de confianza para sus estimaciones principales."
+    ]
+  },
+  "questions": [
+    "En paper.pdf p.1, Abstract: Con esos valores Z = |0.5-0.16|/√(0.06²+0.03²) = 5.07 (p ≈ 4e-07), no 2.44. La conclusión (significativo) se mantiene, pero el estadístico reportado no se puede reproducir. ¿Pueden aclarar o corregir este valor?",
+    "Para el claim C3 (“In the peripheral nervous system, the synthesis of ApoE increases 250- to 350-fold within …”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "Para el claim C4 (“We used this assay to screen partially purified serine-protease inhibitors (\"serpins\") for…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "Para el claim C5 (“We show here that (i) ApoE in cerebrospinal fluid (CSF) binds with high avidity to immobil…”), ¿pueden compartir los datos o el análisis que lo sustentan?",
+    "¿Pueden publicar el código del análisis para permitir la reproducción completa?"
+  ],
+  "recommendation": {
+    "decision": "Major revision",
+    "confidence": "Media",
+    "reason": "1 claims verificados, 1 contradichos y 3 no evaluables de 5; 1 problemas de severidad alta; sin fe de erratas. La confianza refleja qué fracción de los claims se pudo comprobar con evidencia (40%)."
+  },
+  "datasets": [],
+  "citation_guard": {
+    "checked": 26,
+    "dropped": 0,
+    "kept": 26
+  },
+  "crossref": null,
+  "figures": [
+    {
+      "label": "Figura 1",
+      "page": 2,
+      "source": "paper.pdf",
+      "caption": "FIG. 1. Binding of CSF proteins to immobilized peptides follow- ing elution. CSF proteins were visualized by silver-staining (Upper), or CSF ApoE was visualized by immunoreactivity (Lower), after incubation with immobilized ,A4-(12-28) or the even-hydropathy peptide (E.H.; see Fig. 3) and elution with phosphate-buffered saline alone (lanes 1) or containing 5% SDS (lanes 2), 4 M urea (lanes 3), or 6 M guanidine hydrochloride (lanes 4). Arrows: S, sialylated ApoE; NS, nonsialylated ApoE.",
+      "bbox": [
+        308.0,
+        675.0,
+        548.3,
+        758.9
+      ],
+      "image_bbox": [
+        314.2,
+        388.8,
+        547.9,
+        672.5
+      ],
+      "panels": [],
+      "cited": 4
+    },
+    {
+      "label": "Figura 3",
+      "page": 3,
+      "source": "paper.pdf",
+      "caption": "FIG. 3. Amino acid sequences (one-letter symbols) and hydrop- athy plots of 8A4-(12-28) (Top), 12-28 hydropathic mimic (Middle), and 12-28 even-hydropathy peptide (Bottom). Hydropathic profiles were generated by Kyte-Doolittle analysis with a window of seven amino acids, using the MACVECTOR program.",
+      "bbox": [
+        323.6,
+        332.9,
+        564.2,
+        382.5
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 4
+    },
+    {
+      "label": "Figura 2",
+      "page": 3,
+      "source": "paper.pdf",
+      "caption": "FIG. 2. Binding of CSF proteins to immobilized peptides. CSF proteins were visualized by silver staining (Upper), or CSF ApoE was visualized by immunoreactivity (Lower), after incubation with immobilized SA4-(1-40), ,A4-(1-28), even-hydropathy peptide (E.H.), ethanolamine (Eth), or the hydropathic mimic (H.M.; see Fig. 3) and elution with phosphate-buffered saline containing 5% SDS. Arrows: S, sialylated ApoE; NS, nonsialylated ApoE.",
+      "bbox": [
+        60.1,
+        685.7,
+        300.0,
+        752.8
+      ],
+      "image_bbox": [
+        73.9,
+        407.5,
+        285.8,
+        676.8
+      ],
+      "panels": [],
+      "cited": 3
+    },
+    {
+      "label": "Figura 4",
+      "page": 4,
+      "source": "paper.pdf",
+      "caption": "FIG. 4. Photomicrographs of sections of human and lemur brain stained for immunocytochemical localization of ApoE or for ,BA4 amyloid deposits. All anti-ApoE antibody dilutions were 1:10,000. (A) Control section from section of hippocampus from brain of patient with Alzheimer disease stained with normal goat serum (1:10,000 dilution). (B) Adjacent section to A stained with anti-apoE in parallel and showing staining of plaque and also of glial profiles (arrowhead). (C) Adjacent section to A stained with monoclonal antibody to (3A4 amyloid peptide (4D12, 1:1000 dilution) showing staining ofamylo",
+      "bbox": [
+        39.0,
+        424.6,
+        544.8,
+        518.5
+      ],
+      "image_bbox": [
+        104.2,
+        52.8,
+        480.7,
+        417.4
+      ],
+      "panels": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "cited": 7
+    },
+    {
+      "label": "Tabla 1",
+      "page": 4,
+      "source": "paper.pdf",
+      "caption": "Table 1. APOE alleles of 83 patients in 30 families with familial Alzheimer disease (FAD)",
+      "bbox": [
+        39.4,
+        624.5,
+        272.5,
+        648.2
+      ],
+      "image_bbox": null,
+      "panels": [],
+      "cited": 1
+    }
+  ],
+  "run": {
+    "seconds": 1.3,
+    "cost_usd": 0.0,
+    "llm_calls": 0,
+    "sentences": 219,
+    "data_cells_indexed": 24,
+    "recalculated_values": 38,
+    "seconds_with_annotated_pdf": 1.59
+  },
+  "annotated": [
+    {
+      "source": "paper.pdf",
+      "pages": [
+        {
+          "n": 1,
+          "w": 596.2,
+          "h": 801.6,
+          "annots": [
+            {
+              "type": "claim",
+              "tone": "ok",
+              "label": "C1",
+              "ref": "C1",
+              "title": "C1 · Verificado",
+              "text": "Los 2 valores del claim se reproducen en tablas/resultados del paper.",
+              "rects": [
+                [
+                  246.2,
+                  241.8,
+                  293.4,
+                  256.4
+                ],
+                [
+                  53.8,
+                  251.6,
+                  206.7,
+                  266.8
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C1",
+              "label": "",
+              "title": "28 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  67.5,
+                  252.3,
+                  76.7,
+                  266.8
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C1",
+              "label": "",
+              "title": "12 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  53.8,
+                  252.3,
+                  63.0,
+                  266.8
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "bad",
+              "label": "C2",
+              "ref": "C2",
+              "title": "C2 · Contradicho",
+              "text": "Estadístico Z no coincide con los valores reportados: Con esos valores Z = |0.5-0.16|/√(0.06²+0.03²) = 5.07 (p ≈ 4e-07), no 2.44. La conclusión (significativo) se mantiene, pero el estadístico reportado no se puede reproducir.",
+              "rects": [
+                [
+                  136.0,
+                  324.5,
+                  293.8,
+                  339.0
+                ],
+                [
+                  53.5,
+                  334.1,
+                  206.5,
+                  349.5
+                ],
+                [
+                  73.6,
+                  343.6,
+                  293.8,
+                  360.3
+                ],
+                [
+                  53.6,
+                  354.6,
+                  151.0,
+                  369.7
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C2",
+              "label": "",
+              "title": "0.50 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  226.3,
+                  334.6,
+                  241.3,
+                  349.2
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "bad",
+              "ref": "C2",
+              "label": "",
+              "title": "0.06 · contradicho",
+              "text": "",
+              "rects": [
+                [
+                  253.3,
+                  336.5,
+                  258.0,
+                  348.2
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "bad",
+              "ref": "C2",
+              "label": "",
+              "title": "0.03 · contradicho",
+              "text": "",
+              "rects": [
+                [
+                  134.4,
+                  355.1,
+                  151.0,
+                  369.4
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "bad",
+              "ref": "C2",
+              "label": "",
+              "title": "2.44 · contradicho",
+              "text": "",
+              "rects": [
+                [
+                  175.6,
+                  354.5,
+                  190.7,
+                  369.7
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "bad",
+              "ref": "C2",
+              "label": "",
+              "title": "0.16 · contradicho",
+              "text": "",
+              "rects": [
+                [
+                  104.9,
+                  355.2,
+                  121.4,
+                  369.5
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "bad",
+              "ref": "C2",
+              "label": "",
+              "title": "0.5 · contradicho",
+              "text": "",
+              "rects": [
+                [
+                  226.3,
+                  334.6,
+                  237.2,
+                  349.2
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C2",
+              "label": "",
+              "title": "30 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  149.9,
+                  324.7,
+                  157.3,
+                  338.9
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C2",
+              "label": "",
+              "title": "91 · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  184.0,
+                  345.1,
+                  193.3,
+                  359.3
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C3",
+              "ref": "C3",
+              "title": "C3 · No evaluable",
+              "text": "1/3 valores encontrados; sin evidencia para: 250, 350.",
+              "rects": [
+                [
+                  271.9,
+                  457.2,
+                  294.2,
+                  472.0
+                ],
+                [
+                  54.4,
+                  467.2,
+                  294.1,
+                  482.7
+                ],
+                [
+                  54.5,
+                  477.2,
+                  294.4,
+                  492.4
+                ],
+                [
+                  54.5,
+                  487.3,
+                  294.4,
+                  502.4
+                ],
+                [
+                  54.6,
+                  497.7,
+                  64.4,
+                  512.4
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "na",
+              "ref": "C3",
+              "label": "",
+              "title": "350 · sin evidencia",
+              "text": "",
+              "rects": [
+                [
+                  85.8,
+                  477.5,
+                  97.7,
+                  492.4
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "na",
+              "ref": "C3",
+              "label": "",
+              "title": "250 · sin evidencia",
+              "text": "",
+              "rects": [
+                [
+                  54.5,
+                  477.7,
+                  66.5,
+                  492.2
+                ]
+              ]
+            },
+            {
+              "type": "num",
+              "tone": "ok",
+              "ref": "C3",
+              "label": "",
+              "title": "5% · reproducido",
+              "text": "",
+              "rects": [
+                [
+                  58.5,
+                  477.7,
+                  62.5,
+                  492.2
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C4",
+              "ref": "C4",
+              "title": "C4 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  367.9,
+                  282.6,
+                  558.0,
+                  297.7
+                ],
+                [
+                  317.9,
+                  292.7,
+                  558.1,
+                  308.2
+                ],
+                [
+                  317.7,
+                  302.2,
+                  558.1,
+                  319.8
+                ],
+                [
+                  436.9,
+                  302.4,
+                  465.4,
+                  319.8
+                ],
+                [
+                  317.8,
+                  313.4,
+                  541.9,
+                  329.0
+                ]
+              ]
+            },
+            {
+              "type": "claim",
+              "tone": "na",
+              "label": "C5",
+              "ref": "C5",
+              "title": "C5 · No evaluable",
+              "text": "Claim cualitativo: no hay un valor que recalcular; se cita el pasaje más relevante.",
+              "rects": [
+                [
+                  544.8,
+                  313.7,
+                  558.1,
+                  328.5
+                ],
+                [
+                  318.0,
+                  323.9,
+                  558.2,
+                  338.9
+                ],
+                [
+                  317.8,
+                  334.1,
+                  558.4,
+                  349.2
+                ],
+                [
+                  317.8,
+                  344.3,
+                  558.7,
+                  359.9
+                ],
+                [
+                  317.9,
+                  354.7,
+                  558.2,
+                  369.9
+                ],
+                [
+                  317.9,
+                  365.0,
+                  558.6,
+                  380.2
+                ],
+                [
+                  317.9,
+                  375.0,
+                  558.4,
+                  390.4
+                ],
+                [
+                  318.4,
+                  385.4,
+                  558.6,
+                  400.6
+                ],
+                [
+                  318.1,
+                  395.6,
+                  550.1,
+                  410.9
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C5",
+              "ref": "C5",
+              "title": "Evidencia de C5",
+              "text": "paper.pdf p.1, Front",
+              "rects": [
+                [
+                  52.7,
+                  79.0,
+                  545.6,
+                  104.2
+                ],
+                [
+                  52.7,
+                  95.0,
+                  536.3,
+                  120.1
+                ]
+              ]
+            },
+            {
+              "type": "issue",
+              "tone": "bad",
+              "label": "!",
+              "ref": "issues",
+              "title": "Estadístico Z no coincide con los valores reportados",
+              "text": "Con esos valores Z = |0.5-0.16|/√(0.06²+0.03²) = 5.07 (p ≈ 4e-07), no 2.44. La conclusión (significativo) se mantiene, pero el estadístico reportado no se puede reproducir.",
+              "rects": [
+                [
+                  136.0,
+                  324.5,
+                  293.8,
+                  339.0
+                ],
+                [
+                  53.5,
+                  334.1,
+                  206.5,
+                  349.5
+                ],
+                [
+                  73.6,
+                  343.6,
+                  293.8,
+                  360.3
+                ],
+                [
+                  53.6,
+                  354.6,
+                  151.0,
+                  369.7
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "w": 596.2,
+          "h": 801.6,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 30",
+              "text": "paper.pdf p.2, Materials And Methods",
+              "rects": [
+                [
+                  392.8,
+                  86.1,
+                  543.9,
+                  100.9
+                ],
+                [
+                  508.2,
+                  96.3,
+                  547.4,
+                  110.8
+                ],
+                [
+                  307.4,
+                  106.4,
+                  486.3,
+                  121.0
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 91",
+              "text": "paper.pdf p.2, Materials And Methods",
+              "rects": [
+                [
+                  378.4,
+                  154.6,
+                  547.6,
+                  174.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3 · respalda 5%",
+              "text": "paper.pdf p.2, Fig. 1",
+              "rects": [
+                [
+                  418.7,
+                  695.6,
+                  548.2,
+                  714.5
+                ],
+                [
+                  308.2,
+                  705.5,
+                  364.0,
+                  721.1
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C3",
+              "ref": "C3",
+              "title": "Evidencia de C3",
+              "text": "paper.pdf p.2, Results",
+              "rects": [
+                [
+                  319.4,
+                  276.5,
+                  363.6,
+                  296.8
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C4",
+              "ref": "C4",
+              "title": "Evidencia de C4",
+              "text": "paper.pdf p.2, Results",
+              "rects": [
+                [
+                  454.3,
+                  248.3,
+                  547.6,
+                  263.5
+                ],
+                [
+                  307.6,
+                  256.3,
+                  506.5,
+                  276.0
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "w": 596.2,
+          "h": 801.6,
+          "annots": [
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1 · respalda 12",
+              "text": "paper.pdf p.3, Results",
+              "rects": [
+                [
+                  151.9,
+                  187.8,
+                  299.2,
+                  202.3
+                ],
+                [
+                  59.8,
+                  198.0,
+                  299.6,
+                  212.9
+                ],
+                [
+                  59.6,
+                  208.4,
+                  279.0,
+                  223.0
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1 · respalda 28",
+              "text": "paper.pdf p.3, Results",
+              "rects": [
+                [
+                  151.9,
+                  187.8,
+                  299.2,
+                  202.3
+                ],
+                [
+                  59.8,
+                  198.0,
+                  299.6,
+                  212.9
+                ],
+                [
+                  59.6,
+                  208.4,
+                  279.0,
+                  223.0
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C1",
+              "ref": "C1",
+              "title": "Evidencia de C1",
+              "text": "paper.pdf p.3, Results",
+              "rects": [
+                [
+                  284.2,
+                  146.1,
+                  299.3,
+                  160.4
+                ],
+                [
+                  59.8,
+                  156.2,
+                  299.3,
+                  170.8
+                ],
+                [
+                  59.9,
+                  165.5,
+                  299.4,
+                  182.9
+                ],
+                [
+                  59.8,
+                  177.1,
+                  142.2,
+                  192.0
+                ],
+                [
+                  248.0,
+                  208.5,
+                  279.0,
+                  223.0
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 0.50",
+              "text": "paper.pdf p.3, Results",
+              "rects": [
+                [
+                  323.8,
+                  498.5,
+                  564.5,
+                  513.4
+                ],
+                [
+                  323.8,
+                  508.9,
+                  564.4,
+                  523.7
+                ],
+                [
+                  323.5,
+                  519.0,
+                  564.4,
+                  533.9
+                ],
+                [
+                  323.8,
+                  529.2,
+                  564.2,
+                  544.1
+                ],
+                [
+                  323.8,
+                  538.9,
+                  564.2,
+                  554.5
+                ],
+                [
+                  323.6,
+                  549.6,
+                  345.7,
+                  564.2
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 0.06",
+              "text": "paper.pdf p.3, Results",
+              "rects": [
+                [
+                  323.8,
+                  498.5,
+                  564.5,
+                  513.4
+                ],
+                [
+                  323.8,
+                  508.9,
+                  564.4,
+                  523.7
+                ],
+                [
+                  323.5,
+                  519.0,
+                  564.4,
+                  533.9
+                ],
+                [
+                  323.8,
+                  529.2,
+                  564.2,
+                  544.1
+                ],
+                [
+                  323.8,
+                  538.9,
+                  564.2,
+                  554.5
+                ],
+                [
+                  323.6,
+                  549.6,
+                  345.7,
+                  564.2
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 0.16",
+              "text": "paper.pdf p.3, Results",
+              "rects": [
+                [
+                  323.8,
+                  498.5,
+                  564.5,
+                  513.4
+                ],
+                [
+                  323.8,
+                  508.9,
+                  564.4,
+                  523.7
+                ],
+                [
+                  323.5,
+                  519.0,
+                  564.4,
+                  533.9
+                ],
+                [
+                  323.8,
+                  529.2,
+                  564.2,
+                  544.1
+                ],
+                [
+                  323.8,
+                  538.9,
+                  564.2,
+                  554.5
+                ],
+                [
+                  323.6,
+                  549.6,
+                  345.7,
+                  564.2
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 0.03",
+              "text": "paper.pdf p.3, Results",
+              "rects": [
+                [
+                  323.8,
+                  498.5,
+                  564.5,
+                  513.4
+                ],
+                [
+                  323.8,
+                  508.9,
+                  564.4,
+                  523.7
+                ],
+                [
+                  323.5,
+                  519.0,
+                  564.4,
+                  533.9
+                ],
+                [
+                  323.8,
+                  529.2,
+                  564.2,
+                  544.1
+                ],
+                [
+                  323.8,
+                  538.9,
+                  564.2,
+                  554.5
+                ],
+                [
+                  323.6,
+                  549.6,
+                  345.7,
+                  564.2
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2 · respalda 2.44",
+              "text": "paper.pdf p.3, Results",
+              "rects": [
+                [
+                  323.8,
+                  498.5,
+                  564.5,
+                  513.4
+                ],
+                [
+                  323.8,
+                  508.9,
+                  564.4,
+                  523.7
+                ],
+                [
+                  323.5,
+                  519.0,
+                  564.4,
+                  533.9
+                ],
+                [
+                  323.8,
+                  529.2,
+                  564.2,
+                  544.1
+                ],
+                [
+                  323.8,
+                  538.9,
+                  564.2,
+                  554.5
+                ],
+                [
+                  323.6,
+                  549.6,
+                  345.7,
+                  564.2
+                ]
+              ]
+            },
+            {
+              "type": "evidence",
+              "tone": "ev",
+              "label": "C2",
+              "ref": "C2",
+              "title": "Evidencia de C2",
+              "text": "paper.pdf p.3, Results",
+              "rects": [
+                [
+                  323.8,
+                  498.5,
+                  564.5,
+                  513.4
+                ],
+                [
+                  323.8,
+                  508.9,
+                  564.4,
+                  523.7
+                ],
+                [
+                  323.5,
+                  519.0,
+                  564.4,
+                  533.9
+                ],
+                [
+                  323.8,
+                  529.2,
+                  564.2,
+                  544.1
+                ],
+                [
+                  323.8,
+                  538.9,
+                  564.2,
+                  554.5
+                ],
+                [
+                  323.6,
+                  549.6,
+                  345.7,
+                  564.2
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "n": 4,
+          "w": 596.2,
+          "h": 801.6,
+          "annots": []
+        },
+        {
+          "n": 5,
+          "w": 596.2,
+          "h": 801.6,
+          "annots": []
+        }
+      ]
+    }
+  ],
+  "annotated_pdfs": [
+    "paper_anotado.pdf"
+  ]
+}
